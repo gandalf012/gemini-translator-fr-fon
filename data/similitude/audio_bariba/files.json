@@ -1,0 +1,2590 @@
+[
+    {
+        "path": "audios/bakari/10.wav",
+        "sentence": "wunɔbu ba dabiasia wuna teeru"
+    },
+    {
+        "path": "audios/bakari/100.wav",
+        "sentence": "goobu ba bɔnu kua weeru"
+    },
+    {
+        "path": "audios/bakari/11.wav",
+        "sentence": "goobu ba dabiasia gooba wunɔbu"
+    },
+    {
+        "path": "audios/bakari/12.wav",
+        "sentence": "nɛɛru ba dabiasia nɛɛra wunɔbu"
+    },
+    {
+        "path": "audios/bakari/14.wav",
+        "sentence": "nɔrɔbu ba dabiasia yako"
+    },
+    {
+        "path": "audios/bakari/15.wav",
+        "sentence": "tusuru ba dabiasia nɔra yiru"
+    },
+    {
+        "path": "audios/bakari/16.wav",
+        "sentence": "nɔra yiru ba dabiasia yiru"
+    },
+    {
+        "path": "audios/bakari/17.wav",
+        "sentence": "nɛɛra wunɔbu ba dabiasia nɔɔbu"
+    },
+    {
+        "path": "audios/bakari/18.wav",
+        "sentence": "yako ba dabiasia nɔba tia"
+    },
+    {
+        "path": "audios/bakari/19.wav",
+        "sentence": "nata ba dabiasia wɔkuru"
+    },
+    {
+        "path": "audios/bakari/2.wav",
+        "sentence": "yiru ba dabiasia ita"
+    },
+    {
+        "path": "audios/bakari/20.wav",
+        "sentence": "nɔrɔbu ba dabiasia wɔkura nɔɔbu ka tia"
+    },
+    {
+        "path": "audios/bakari/21.wav",
+        "sentence": "wunɔbu ba dabiasia yɛndu"
+    },
+    {
+        "path": "audios/bakari/23.wav",
+        "sentence": "nɛnɛ ba dabiasia tɛna"
+    },
+    {
+        "path": "audios/bakari/24.wav",
+        "sentence": "wuna teeru ba dabiasia tɛna ka ita"
+    },
+    {
+        "path": "audios/bakari/26.wav",
+        "sentence": "kam ba wiyã tia"
+    },
+    {
+        "path": "audios/bakari/28.wav",
+        "sentence": "nnɛ ba wiyã nɔɔbu"
+    },
+    {
+        "path": "audios/bakari/29.wav",
+        "sentence": "nɔba tia ba wiyã wɔkuru"
+    },
+    {
+        "path": "audios/bakari/3.wav",
+        "sentence": "nnɛ ba dabiasia nɔɔbu"
+    },
+    {
+        "path": "audios/bakari/30.wav",
+        "sentence": "wɔkura nɔɔbu ka tia ba wiyã wɔkura nɔɔbu ka nnɛ"
+    },
+    {
+        "path": "audios/bakari/31.wav",
+        "sentence": "yɛndu ba wiyã yɛnda yiru"
+    },
+    {
+        "path": "audios/bakari/33.wav",
+        "sentence": "weeru ba wiyã werakuru"
+    },
+    {
+        "path": "audios/bakari/34.wav",
+        "sentence": "wata ba wiyã wɛnɛ"
+    },
+    {
+        "path": "audios/bakari/35.wav",
+        "sentence": "wunɔbu ba wiyã wuna teeru"
+    },
+    {
+        "path": "audios/bakari/37.wav",
+        "sentence": "nɛɛru ba wiyã nɛɛra wunɔbu"
+    },
+    {
+        "path": "audios/bakari/38.wav",
+        "sentence": "nata ba wiyã nɛnɛ"
+    },
+    {
+        "path": "audios/bakari/39.wav",
+        "sentence": "nɔrɔbu ba wiyã yako"
+    },
+    {
+        "path": "audios/bakari/4.wav",
+        "sentence": "nɔba tia ba dabiasia wɔkuru"
+    },
+    {
+        "path": "audios/bakari/41.wav",
+        "sentence": "nɔra yiru ba wiyã yiru"
+    },
+    {
+        "path": "audios/bakari/42.wav",
+        "sentence": "nɛɛra wunɔbu ba wiyã nɔɔbu"
+    },
+    {
+        "path": "audios/bakari/44.wav",
+        "sentence": "nata ba wiyã wɔkuru"
+    },
+    {
+        "path": "audios/bakari/46.wav",
+        "sentence": "wunɔbu ba wiyã yɛndu"
+    },
+    {
+        "path": "audios/bakari/47.wav",
+        "sentence": "gooba wunɔbu ba wiyã yɛnda yiru"
+    },
+    {
+        "path": "audios/bakari/48.wav",
+        "sentence": "nɛnɛ ba wiyã tɛna"
+    },
+    {
+        "path": "audios/bakari/49.wav",
+        "sentence": "wuna teeru ba wiyã tɛna ka ita"
+    },
+    {
+        "path": "audios/bakari/5.wav",
+        "sentence": "wɔkura nɔɔbu ka tia ba dabiasia wɔkura nɔɔbu ka nnɛ"
+    },
+    {
+        "path": "audios/bakari/50.wav",
+        "sentence": "goobu ba wiyã weeru"
+    },
+    {
+        "path": "audios/bakari/51.wav",
+        "sentence": "kam ba tia sosi"
+    },
+    {
+        "path": "audios/bakari/52.wav",
+        "sentence": "yiru ba ita sosi"
+    },
+    {
+        "path": "audios/bakari/53.wav",
+        "sentence": "nnɛ ba nɔɔbu sosi"
+    },
+    {
+        "path": "audios/bakari/54.wav",
+        "sentence": "nɔba tia ba wɔkuru sosi"
+    },
+    {
+        "path": "audios/bakari/55.wav",
+        "sentence": "wɔkura nɔɔbu ka tia ba wɔkura nɔɔbu ka nnɛ sosi"
+    },
+    {
+        "path": "audios/bakari/56.wav",
+        "sentence": "yɛndu ba yɛnda yiru sosi"
+    },
+    {
+        "path": "audios/bakari/58.wav",
+        "sentence": "weeru ba werakuru sosi"
+    },
+    {
+        "path": "audios/bakari/59.wav",
+        "sentence": "wata ba wɛnɛ sosi"
+    },
+    {
+        "path": "audios/bakari/6.wav",
+        "sentence": "yɛndu ba dabiasia yɛnda yiru"
+    },
+    {
+        "path": "audios/bakari/60.wav",
+        "sentence": "wunɔbu ba wuna teeru sosi"
+    },
+    {
+        "path": "audios/bakari/61.wav",
+        "sentence": "goobu ba gooba wunɔbu sosi"
+    },
+    {
+        "path": "audios/bakari/62.wav",
+        "sentence": "nɛɛru ba nɛɛra wunɔbu sosi"
+    },
+    {
+        "path": "audios/bakari/63.wav",
+        "sentence": "nata ba nɛnɛ sosi"
+    },
+    {
+        "path": "audios/bakari/64.wav",
+        "sentence": "nɔrɔbu ba yako sosi"
+    },
+    {
+        "path": "audios/bakari/65.wav",
+        "sentence": "tusuru ba nɔra yiru sosi"
+    },
+    {
+        "path": "audios/bakari/66.wav",
+        "sentence": "nɔra yiru ba yiru sosi"
+    },
+    {
+        "path": "audios/bakari/67.wav",
+        "sentence": "nɛɛra wunɔbu ba nɔɔbu sosi"
+    },
+    {
+        "path": "audios/bakari/68.wav",
+        "sentence": "yako ba nɔba tia sosi"
+    },
+    {
+        "path": "audios/bakari/69.wav",
+        "sentence": "nata ba wɔkuru sosi"
+    },
+    {
+        "path": "audios/bakari/7.wav",
+        "sentence": "tɛna ba dabiasia tɛna ka ita"
+    },
+    {
+        "path": "audios/bakari/70.wav",
+        "sentence": "nɔrɔbu ba wɔkura nɔɔbu ka tia sosi"
+    },
+    {
+        "path": "audios/bakari/71.wav",
+        "sentence": "wunɔbu ba yɛndu sosi"
+    },
+    {
+        "path": "audios/bakari/72.wav",
+        "sentence": "gooba wunɔbu ba yɛnda yiru sosi"
+    },
+    {
+        "path": "audios/bakari/73.wav",
+        "sentence": "nɛnɛ ba tɛna sosi"
+    },
+    {
+        "path": "audios/bakari/74.wav",
+        "sentence": "wuna teeru ba tɛna ka ita sosi"
+    },
+    {
+        "path": "audios/bakari/75.wav",
+        "sentence": "goobu ba weeru sosi"
+    },
+    {
+        "path": "audios/bakari/76.wav",
+        "sentence": "kam ba bɔnu kua tia"
+    },
+    {
+        "path": "audios/bakari/77.wav",
+        "sentence": "yiru ba bɔnu kua ita"
+    },
+    {
+        "path": "audios/bakari/78.wav",
+        "sentence": "nnɛ ba bɔnu kua nɔɔbu"
+    },
+    {
+        "path": "audios/bakari/79.wav",
+        "sentence": "nɔba tia ba bɔnu kua wɔkuru"
+    },
+    {
+        "path": "audios/bakari/8.wav",
+        "sentence": "weeru ba dabiasia werakuru"
+    },
+    {
+        "path": "audios/bakari/81.wav",
+        "sentence": "yɛndu ba bɔnu kua yɛnda yiru"
+    },
+    {
+        "path": "audios/bakari/82.wav",
+        "sentence": "tɛna ba bɔnu kua tɛna ka ita"
+    },
+    {
+        "path": "audios/bakari/82a.wav",
+        "sentence": "tɛna ba bɔnu kua tɛna ka ita"
+    },
+    {
+        "path": "audios/bakari/83.wav",
+        "sentence": "weeru ba bɔnu kua werakuru"
+    },
+    {
+        "path": "audios/bakari/84.wav",
+        "sentence": "wata ba bɔnu kua wɛnɛ"
+    },
+    {
+        "path": "audios/bakari/85.wav",
+        "sentence": "wunɔbu ba bɔnu kua wuna teeru"
+    },
+    {
+        "path": "audios/bakari/86.wav",
+        "sentence": "goobu ba bɔnu kua gooba wunɔbu"
+    },
+    {
+        "path": "audios/bakari/87.wav",
+        "sentence": "nɛɛru ba bɔnu kua nɛɛra wunɔbu"
+    },
+    {
+        "path": "audios/bakari/89.wav",
+        "sentence": "nɔrɔbu ba bɔnu kua yako"
+    },
+    {
+        "path": "audios/bakari/9.wav",
+        "sentence": "wata ba dabiasia wɛnɛ"
+    },
+    {
+        "path": "audios/bakari/91.wav",
+        "sentence": "nɔra yiru ba bɔnu kua yiru"
+    },
+    {
+        "path": "audios/bakari/92.wav",
+        "sentence": "nɛɛra wunɔbu ba bɔnu kua nɔɔbu"
+    },
+    {
+        "path": "audios/bakari/94.wav",
+        "sentence": "nata ba bɔnu kua wɔkuru"
+    },
+    {
+        "path": "audios/bakari/95.wav",
+        "sentence": "nɔrɔbu ba bɔnu kua wɔkura nɔɔbu ka tia"
+    },
+    {
+        "path": "audios/bakari/96.wav",
+        "sentence": "wunɔbu ba bɔnu kua yɛndu"
+    },
+    {
+        "path": "audios/bakari/97.wav",
+        "sentence": "gooba wunɔbu ba bɔnu kua yɛnda yiru"
+    },
+    {
+        "path": "audios/bakari/98.wav",
+        "sentence": "nɛnɛ ba bɔnu kua tɛna"
+    },
+    {
+        "path": "audios/bakari/99.wav",
+        "sentence": "wuna teeru ba bɔnu kua tɛna ka ita"
+    },
+    {
+        "path": "audios/blandine/1.wav",
+        "sentence": "kam ba dabiasia tia"
+    },
+    {
+        "path": "audios/blandine/10.wav",
+        "sentence": "wunɔbu ba dabiasia wuna teeru"
+    },
+    {
+        "path": "audios/blandine/11.wav",
+        "sentence": "goobu ba dabiasia gooba wunɔbu"
+    },
+    {
+        "path": "audios/blandine/12.wav",
+        "sentence": "nɛɛru ba dabiasia nɛɛra wunɔbu"
+    },
+    {
+        "path": "audios/blandine/13.wav",
+        "sentence": "nata ba dabiasia nɛnɛ"
+    },
+    {
+        "path": "audios/blandine/14.wav",
+        "sentence": "nɔrɔbu ba dabiasia yako"
+    },
+    {
+        "path": "audios/blandine/15.wav",
+        "sentence": "tusuru ba dabiasia nɔra yiru"
+    },
+    {
+        "path": "audios/blandine/16.wav",
+        "sentence": "nɔra yiru ba dabiasia yiru"
+    },
+    {
+        "path": "audios/blandine/18.wav",
+        "sentence": "yako ba dabiasia nɔba tia"
+    },
+    {
+        "path": "audios/blandine/19.wav",
+        "sentence": "nata ba dabiasia wɔkuru"
+    },
+    {
+        "path": "audios/blandine/2.wav",
+        "sentence": "yiru ba dabiasia ita"
+    },
+    {
+        "path": "audios/blandine/20.wav",
+        "sentence": "nɔrɔbu ba dabiasia wɔkura nɔɔbu ka tia"
+    },
+    {
+        "path": "audios/blandine/21.wav",
+        "sentence": "wunɔbu ba dabiasia yɛndu"
+    },
+    {
+        "path": "audios/blandine/22.wav",
+        "sentence": "gooba wunɔbu ba dabiasia yɛnda yiru"
+    },
+    {
+        "path": "audios/blandine/23.wav",
+        "sentence": "nɛnɛ ba dabiasia tɛna"
+    },
+    {
+        "path": "audios/blandine/24.wav",
+        "sentence": "wuna teeru ba dabiasia tɛna ka ita"
+    },
+    {
+        "path": "audios/blandine/25.wav",
+        "sentence": "goobu ba dabiasia weeru"
+    },
+    {
+        "path": "audios/blandine/26.wav",
+        "sentence": "kam ba wiyã tia"
+    },
+    {
+        "path": "audios/blandine/27.wav",
+        "sentence": "yiru ba wiyã ita"
+    },
+    {
+        "path": "audios/blandine/28.wav",
+        "sentence": "nnɛ ba wiyã nɔɔbu"
+    },
+    {
+        "path": "audios/blandine/29.wav",
+        "sentence": "nɔba tia ba wiyã wɔkuru"
+    },
+    {
+        "path": "audios/blandine/3.wav",
+        "sentence": "nnɛ ba dabiasia nɔɔbu"
+    },
+    {
+        "path": "audios/blandine/30.wav",
+        "sentence": "wɔkura nɔɔbu ka tia ba wiyã wɔkura nɔɔbu ka nnɛ"
+    },
+    {
+        "path": "audios/blandine/31.wav",
+        "sentence": "yɛndu ba wiyã yɛnda yiru"
+    },
+    {
+        "path": "audios/blandine/32.wav",
+        "sentence": "tɛna ba wiyã tɛna ka ita"
+    },
+    {
+        "path": "audios/blandine/33.wav",
+        "sentence": "weeru ba wiyã werakuru"
+    },
+    {
+        "path": "audios/blandine/34.wav",
+        "sentence": "wata ba wiyã wɛnɛ"
+    },
+    {
+        "path": "audios/blandine/35.wav",
+        "sentence": "wunɔbu ba wiyã wuna teeru"
+    },
+    {
+        "path": "audios/blandine/36.wav",
+        "sentence": "goobu ba wiyã gooba wunɔbu"
+    },
+    {
+        "path": "audios/blandine/37.wav",
+        "sentence": "nɛɛru ba wiyã nɛɛra wunɔbu"
+    },
+    {
+        "path": "audios/blandine/38.wav",
+        "sentence": "nata ba wiyã nɛnɛ"
+    },
+    {
+        "path": "audios/blandine/39.wav",
+        "sentence": "nɔrɔbu ba wiyã yako"
+    },
+    {
+        "path": "audios/blandine/4.wav",
+        "sentence": "nɔba tia ba dabiasia wɔkuru"
+    },
+    {
+        "path": "audios/blandine/40.wav",
+        "sentence": "tusuru ba wiyã nɔra yiru"
+    },
+    {
+        "path": "audios/blandine/41.wav",
+        "sentence": "nɔra yiru ba wiyã yiru"
+    },
+    {
+        "path": "audios/blandine/42.wav",
+        "sentence": "nɛɛra wunɔbu ba wiyã nɔɔbu"
+    },
+    {
+        "path": "audios/blandine/43.wav",
+        "sentence": "yako ba wiyã nɔba tia"
+    },
+    {
+        "path": "audios/blandine/44.wav",
+        "sentence": "nata ba wiyã wɔkuru"
+    },
+    {
+        "path": "audios/blandine/45.wav",
+        "sentence": "nɔrɔbu ba wiyã wɔkura nɔɔbu ka tia"
+    },
+    {
+        "path": "audios/blandine/46.wav",
+        "sentence": "wunɔbu ba wiyã yɛndu"
+    },
+    {
+        "path": "audios/blandine/47.wav",
+        "sentence": "gooba wunɔbu ba wiyã yɛnda yiru"
+    },
+    {
+        "path": "audios/blandine/48.wav",
+        "sentence": "nɛnɛ ba wiyã tɛna"
+    },
+    {
+        "path": "audios/blandine/49.wav",
+        "sentence": "wuna teeru ba wiyã tɛna ka ita"
+    },
+    {
+        "path": "audios/blandine/5.wav",
+        "sentence": "wɔkura nɔɔbu ka tia ba dabiasia wɔkura nɔɔbu ka nnɛ"
+    },
+    {
+        "path": "audios/blandine/6.wav",
+        "sentence": "yɛndu ba dabiasia yɛnda yiru"
+    },
+    {
+        "path": "audios/blandine/8.wav",
+        "sentence": "weeru ba dabiasia werakuru"
+    },
+    {
+        "path": "audios/blandine/9.wav",
+        "sentence": "wata ba dabiasia wɛnɛ"
+    },
+    {
+        "path": "audios/fali/1.wav",
+        "sentence": "kam ba dabiasia tia"
+    },
+    {
+        "path": "audios/fali/10.wav",
+        "sentence": "wunɔbu ba dabiasia wuna teeru"
+    },
+    {
+        "path": "audios/fali/100.wav",
+        "sentence": "goobu ba bɔnu kua weeru"
+    },
+    {
+        "path": "audios/fali/11.wav",
+        "sentence": "goobu ba dabiasia gooba wunɔbu"
+    },
+    {
+        "path": "audios/fali/12.wav",
+        "sentence": "nɛɛru ba dabiasia nɛɛra wunɔbu"
+    },
+    {
+        "path": "audios/fali/13.wav",
+        "sentence": "nata ba dabiasia nɛnɛ"
+    },
+    {
+        "path": "audios/fali/14.wav",
+        "sentence": "nɔrɔbu ba dabiasia yako"
+    },
+    {
+        "path": "audios/fali/15.wav",
+        "sentence": "tusuru ba dabiasia nɔra yiru"
+    },
+    {
+        "path": "audios/fali/16.wav",
+        "sentence": "nɔra yiru ba dabiasia yiru"
+    },
+    {
+        "path": "audios/fali/17.wav",
+        "sentence": "nɛɛra wunɔbu ba dabiasia nɔɔbu"
+    },
+    {
+        "path": "audios/fali/18.wav",
+        "sentence": "yako ba dabiasia nɔba tia"
+    },
+    {
+        "path": "audios/fali/19.wav",
+        "sentence": "nata ba dabiasia wɔkuru"
+    },
+    {
+        "path": "audios/fali/2.wav",
+        "sentence": "yiru ba dabiasia ita"
+    },
+    {
+        "path": "audios/fali/20.wav",
+        "sentence": "nɔrɔbu ba dabiasia wɔkura nɔɔbu ka tia"
+    },
+    {
+        "path": "audios/fali/21.wav",
+        "sentence": "wunɔbu ba dabiasia yɛndu"
+    },
+    {
+        "path": "audios/fali/22.wav",
+        "sentence": "gooba wunɔbu ba dabiasia yɛnda yiru"
+    },
+    {
+        "path": "audios/fali/23.wav",
+        "sentence": "nɛnɛ ba dabiasia tɛna"
+    },
+    {
+        "path": "audios/fali/24.wav",
+        "sentence": "wuna teeru ba dabiasia tɛna ka ita"
+    },
+    {
+        "path": "audios/fali/25.wav",
+        "sentence": "goobu ba dabiasia weeru"
+    },
+    {
+        "path": "audios/fali/26.wav",
+        "sentence": "kam ba wiyã tia"
+    },
+    {
+        "path": "audios/fali/27.wav",
+        "sentence": "yiru ba wiyã ita"
+    },
+    {
+        "path": "audios/fali/28.wav",
+        "sentence": "nnɛ ba wiyã nɔɔbu"
+    },
+    {
+        "path": "audios/fali/29.wav",
+        "sentence": "nɔba tia ba wiyã wɔkuru"
+    },
+    {
+        "path": "audios/fali/3.wav",
+        "sentence": "nnɛ ba dabiasia nɔɔbu"
+    },
+    {
+        "path": "audios/fali/30.wav",
+        "sentence": "wɔkura nɔɔbu ka tia ba wiyã wɔkura nɔɔbu ka nnɛ"
+    },
+    {
+        "path": "audios/fali/31.wav",
+        "sentence": "yɛndu ba wiyã yɛnda yiru"
+    },
+    {
+        "path": "audios/fali/32.wav",
+        "sentence": "tɛna ba wiyã tɛna ka ita"
+    },
+    {
+        "path": "audios/fali/33.wav",
+        "sentence": "weeru ba wiyã werakuru"
+    },
+    {
+        "path": "audios/fali/34.wav",
+        "sentence": "wata ba wiyã wɛnɛ"
+    },
+    {
+        "path": "audios/fali/35.wav",
+        "sentence": "wunɔbu ba wiyã wuna teeru"
+    },
+    {
+        "path": "audios/fali/36.wav",
+        "sentence": "goobu ba wiyã gooba wunɔbu"
+    },
+    {
+        "path": "audios/fali/37.wav",
+        "sentence": "nɛɛru ba wiyã nɛɛra wunɔbu"
+    },
+    {
+        "path": "audios/fali/38.wav",
+        "sentence": "nata ba wiyã nɛnɛ"
+    },
+    {
+        "path": "audios/fali/39.wav",
+        "sentence": "nɔrɔbu ba wiyã yako"
+    },
+    {
+        "path": "audios/fali/4.wav",
+        "sentence": "nɔba tia ba dabiasia wɔkuru"
+    },
+    {
+        "path": "audios/fali/40.wav",
+        "sentence": "tusuru ba wiyã nɔra yiru"
+    },
+    {
+        "path": "audios/fali/41.wav",
+        "sentence": "nɔra yiru ba wiyã yiru"
+    },
+    {
+        "path": "audios/fali/42.wav",
+        "sentence": "nɛɛra wunɔbu ba wiyã nɔɔbu"
+    },
+    {
+        "path": "audios/fali/43.wav",
+        "sentence": "yako ba wiyã nɔba tia"
+    },
+    {
+        "path": "audios/fali/44.wav",
+        "sentence": "nata ba wiyã wɔkuru"
+    },
+    {
+        "path": "audios/fali/45.wav",
+        "sentence": "nɔrɔbu ba wiyã wɔkura nɔɔbu ka tia"
+    },
+    {
+        "path": "audios/fali/46.wav",
+        "sentence": "wunɔbu ba wiyã yɛndu"
+    },
+    {
+        "path": "audios/fali/47.wav",
+        "sentence": "gooba wunɔbu ba wiyã yɛnda yiru"
+    },
+    {
+        "path": "audios/fali/48.wav",
+        "sentence": "nɛnɛ ba wiyã tɛna"
+    },
+    {
+        "path": "audios/fali/49.wav",
+        "sentence": "wuna teeru ba wiyã tɛna ka ita"
+    },
+    {
+        "path": "audios/fali/5.wav",
+        "sentence": "wɔkura nɔɔbu ka tia ba dabiasia wɔkura nɔɔbu ka nnɛ"
+    },
+    {
+        "path": "audios/fali/50.wav",
+        "sentence": "goobu ba wiyã weeru"
+    },
+    {
+        "path": "audios/fali/51.wav",
+        "sentence": "kam ba tia sosi"
+    },
+    {
+        "path": "audios/fali/52.wav",
+        "sentence": "yiru ba ita sosi"
+    },
+    {
+        "path": "audios/fali/53.wav",
+        "sentence": "nnɛ ba nɔɔbu sosi"
+    },
+    {
+        "path": "audios/fali/54.wav",
+        "sentence": "nɔba tia ba wɔkuru sosi"
+    },
+    {
+        "path": "audios/fali/55.wav",
+        "sentence": "wɔkura nɔɔbu ka tia ba wɔkura nɔɔbu ka nnɛ sosi"
+    },
+    {
+        "path": "audios/fali/56.wav",
+        "sentence": "yɛndu ba yɛnda yiru sosi"
+    },
+    {
+        "path": "audios/fali/57.wav",
+        "sentence": "tɛna ba tɛna ka ita sosi"
+    },
+    {
+        "path": "audios/fali/58.wav",
+        "sentence": "weeru ba werakuru sosi"
+    },
+    {
+        "path": "audios/fali/59.wav",
+        "sentence": "wata ba wɛnɛ sosi"
+    },
+    {
+        "path": "audios/fali/6.wav",
+        "sentence": "yɛndu ba dabiasia yɛnda yiru"
+    },
+    {
+        "path": "audios/fali/60.wav",
+        "sentence": "wunɔbu ba wuna teeru sosi"
+    },
+    {
+        "path": "audios/fali/61.wav",
+        "sentence": "goobu ba gooba wunɔbu sosi"
+    },
+    {
+        "path": "audios/fali/62.wav",
+        "sentence": "nɛɛru ba nɛɛra wunɔbu sosi"
+    },
+    {
+        "path": "audios/fali/63.wav",
+        "sentence": "nata ba nɛnɛ sosi"
+    },
+    {
+        "path": "audios/fali/64.wav",
+        "sentence": "nɔrɔbu ba yako sosi"
+    },
+    {
+        "path": "audios/fali/65.wav",
+        "sentence": "tusuru ba nɔra yiru sosi"
+    },
+    {
+        "path": "audios/fali/66.wav",
+        "sentence": "nɔra yiru ba yiru sosi"
+    },
+    {
+        "path": "audios/fali/67.wav",
+        "sentence": "nɛɛra wunɔbu ba nɔɔbu sosi"
+    },
+    {
+        "path": "audios/fali/68.wav",
+        "sentence": "yako ba nɔba tia sosi"
+    },
+    {
+        "path": "audios/fali/69.wav",
+        "sentence": "nata ba wɔkuru sosi"
+    },
+    {
+        "path": "audios/fali/7.wav",
+        "sentence": "tɛna ba dabiasia tɛna ka ita"
+    },
+    {
+        "path": "audios/fali/70.wav",
+        "sentence": "nɔrɔbu ba wɔkura nɔɔbu ka tia sosi"
+    },
+    {
+        "path": "audios/fali/71.wav",
+        "sentence": "wunɔbu ba yɛndu sosi"
+    },
+    {
+        "path": "audios/fali/72.wav",
+        "sentence": "gooba wunɔbu ba yɛnda yiru sosi"
+    },
+    {
+        "path": "audios/fali/73.wav",
+        "sentence": "nɛnɛ ba tɛna sosi"
+    },
+    {
+        "path": "audios/fali/74.wav",
+        "sentence": "wuna teeru ba tɛna ka ita sosi"
+    },
+    {
+        "path": "audios/fali/75.wav",
+        "sentence": "goobu ba weeru sosi"
+    },
+    {
+        "path": "audios/fali/76.wav",
+        "sentence": "kam ba bɔnu kua tia"
+    },
+    {
+        "path": "audios/fali/77.wav",
+        "sentence": "yiru ba bɔnu kua ita"
+    },
+    {
+        "path": "audios/fali/78.wav",
+        "sentence": "nnɛ ba bɔnu kua nɔɔbu"
+    },
+    {
+        "path": "audios/fali/79.wav",
+        "sentence": "nɔba tia ba bɔnu kua wɔkuru"
+    },
+    {
+        "path": "audios/fali/8.wav",
+        "sentence": "weeru ba dabiasia werakuru"
+    },
+    {
+        "path": "audios/fali/80.wav",
+        "sentence": "wɔkura nɔɔbu ka tia ba bɔnu kua wɔkura nɔɔbu ka nnɛ"
+    },
+    {
+        "path": "audios/fali/81.wav",
+        "sentence": "yɛndu ba bɔnu kua yɛnda yiru"
+    },
+    {
+        "path": "audios/fali/82.wav",
+        "sentence": "tɛna ba bɔnu kua tɛna ka ita"
+    },
+    {
+        "path": "audios/fali/83.wav",
+        "sentence": "weeru ba bɔnu kua werakuru"
+    },
+    {
+        "path": "audios/fali/84.wav",
+        "sentence": "wata ba bɔnu kua wɛnɛ"
+    },
+    {
+        "path": "audios/fali/85.wav",
+        "sentence": "wunɔbu ba bɔnu kua wuna teeru"
+    },
+    {
+        "path": "audios/fali/86.wav",
+        "sentence": "goobu ba bɔnu kua gooba wunɔbu"
+    },
+    {
+        "path": "audios/fali/87.wav",
+        "sentence": "nɛɛru ba bɔnu kua nɛɛra wunɔbu"
+    },
+    {
+        "path": "audios/fali/88.wav",
+        "sentence": "nata ba bɔnu kua nɛnɛ"
+    },
+    {
+        "path": "audios/fali/89.wav",
+        "sentence": "nɔrɔbu ba bɔnu kua yako"
+    },
+    {
+        "path": "audios/fali/9.wav",
+        "sentence": "wata ba dabiasia wɛnɛ"
+    },
+    {
+        "path": "audios/fali/90.wav",
+        "sentence": "tusuru ba bɔnu kua nɔra yiru"
+    },
+    {
+        "path": "audios/fali/91.wav",
+        "sentence": "nɔra yiru ba bɔnu kua yiru"
+    },
+    {
+        "path": "audios/fali/92.wav",
+        "sentence": "nɛɛra wunɔbu ba bɔnu kua nɔɔbu"
+    },
+    {
+        "path": "audios/fali/93.wav",
+        "sentence": "yako ba bɔnu kua nɔba tia"
+    },
+    {
+        "path": "audios/fali/94.wav",
+        "sentence": "nata ba bɔnu kua wɔkuru"
+    },
+    {
+        "path": "audios/fali/95.wav",
+        "sentence": "nɔrɔbu ba bɔnu kua wɔkura nɔɔbu ka tia"
+    },
+    {
+        "path": "audios/fali/96.wav",
+        "sentence": "wunɔbu ba bɔnu kua yɛndu"
+    },
+    {
+        "path": "audios/fali/97.wav",
+        "sentence": "gooba wunɔbu ba bɔnu kua yɛnda yiru"
+    },
+    {
+        "path": "audios/fali/98.wav",
+        "sentence": "nɛnɛ ba bɔnu kua tɛna"
+    },
+    {
+        "path": "audios/fali/99.wav",
+        "sentence": "wuna teeru ba bɔnu kua tɛna ka ita"
+    },
+    {
+        "path": "audios/kader1/100.wav",
+        "sentence": "goobu ba bɔnu kua weeru"
+    },
+    {
+        "path": "audios/kader1/11.wav",
+        "sentence": "goobu ba dabiasia gooba wunɔbu"
+    },
+    {
+        "path": "audios/kader1/12.wav",
+        "sentence": "nɛɛru ba dabiasia nɛɛra wunɔbu"
+    },
+    {
+        "path": "audios/kader1/13.wav",
+        "sentence": "nata ba dabiasia nɛnɛ"
+    },
+    {
+        "path": "audios/kader1/15.wav",
+        "sentence": "tusuru ba dabiasia nɔra yiru"
+    },
+    {
+        "path": "audios/kader1/16.wav",
+        "sentence": "nɔra yiru ba dabiasia yiru"
+    },
+    {
+        "path": "audios/kader1/23.wav",
+        "sentence": "nɛnɛ ba dabiasia tɛna"
+    },
+    {
+        "path": "audios/kader1/25.wav",
+        "sentence": "goobu ba dabiasia weeru"
+    },
+    {
+        "path": "audios/kader1/26.wav",
+        "sentence": "kam ba wiyã tia"
+    },
+    {
+        "path": "audios/kader1/27.wav",
+        "sentence": "yiru ba wiyã ita"
+    },
+    {
+        "path": "audios/kader1/28.wav",
+        "sentence": "nnɛ ba wiyã nɔɔbu"
+    },
+    {
+        "path": "audios/kader1/29.wav",
+        "sentence": "nɔba tia ba wiyã wɔkuru"
+    },
+    {
+        "path": "audios/kader1/30.wav",
+        "sentence": "wɔkura nɔɔbu ka tia ba wiyã wɔkura nɔɔbu ka nnɛ"
+    },
+    {
+        "path": "audios/kader1/31.wav",
+        "sentence": "yɛndu ba wiyã yɛnda yiru"
+    },
+    {
+        "path": "audios/kader1/32.wav",
+        "sentence": "tɛna ba wiyã tɛna ka ita"
+    },
+    {
+        "path": "audios/kader1/33.wav",
+        "sentence": "weeru ba wiyã werakuru"
+    },
+    {
+        "path": "audios/kader1/36.wav",
+        "sentence": "goobu ba wiyã gooba wunɔbu"
+    },
+    {
+        "path": "audios/kader1/37.wav",
+        "sentence": "nɛɛru ba wiyã nɛɛra wunɔbu"
+    },
+    {
+        "path": "audios/kader1/40.wav",
+        "sentence": "tusuru ba wiyã nɔra yiru"
+    },
+    {
+        "path": "audios/kader1/52.wav",
+        "sentence": "yiru ba ita sosi"
+    },
+    {
+        "path": "audios/kader1/64.wav",
+        "sentence": "nɔrɔbu ba yako sosi"
+    },
+    {
+        "path": "audios/kader1/65.wav",
+        "sentence": "tusuru ba nɔra yiru sosi"
+    },
+    {
+        "path": "audios/kader1/66.wav",
+        "sentence": "nɔra yiru ba yiru sosi"
+    },
+    {
+        "path": "audios/kader1/67.wav",
+        "sentence": "nɛɛra wunɔbu ba nɔɔbu sosi"
+    },
+    {
+        "path": "audios/kader1/68.wav",
+        "sentence": "yako ba nɔba tia sosi"
+    },
+    {
+        "path": "audios/kader1/69.wav",
+        "sentence": "nata ba wɔkuru sosi"
+    },
+    {
+        "path": "audios/kader1/70.wav",
+        "sentence": "nɔrɔbu ba wɔkura nɔɔbu ka tia sosi"
+    },
+    {
+        "path": "audios/kader1/71.wav",
+        "sentence": "wunɔbu ba yɛndu sosi"
+    },
+    {
+        "path": "audios/kader1/72.wav",
+        "sentence": "gooba wunɔbu ba yɛnda yiru sosi"
+    },
+    {
+        "path": "audios/kader1/73.wav",
+        "sentence": "nɛnɛ ba tɛna sosi"
+    },
+    {
+        "path": "audios/kader1/74.wav",
+        "sentence": "wuna teeru ba tɛna ka ita sosi"
+    },
+    {
+        "path": "audios/kader1/75.wav",
+        "sentence": "goobu ba weeru sosi"
+    },
+    {
+        "path": "audios/kader1/76.wav",
+        "sentence": "kam ba bɔnu kua tia"
+    },
+    {
+        "path": "audios/kader1/77.wav",
+        "sentence": "yiru ba bɔnu kua ita"
+    },
+    {
+        "path": "audios/kader1/78.wav",
+        "sentence": "nnɛ ba bɔnu kua nɔɔbu"
+    },
+    {
+        "path": "audios/kader1/79.wav",
+        "sentence": "nɔba tia ba bɔnu kua wɔkuru"
+    },
+    {
+        "path": "audios/kader1/80.wav",
+        "sentence": "wɔkura nɔɔbu ka tia ba bɔnu kua wɔkura nɔɔbu ka nnɛ"
+    },
+    {
+        "path": "audios/kader1/81.wav",
+        "sentence": "yɛndu ba bɔnu kua yɛnda yiru"
+    },
+    {
+        "path": "audios/kader1/82.wav",
+        "sentence": "tɛna ba bɔnu kua tɛna ka ita"
+    },
+    {
+        "path": "audios/kader1/83.wav",
+        "sentence": "weeru ba bɔnu kua werakuru"
+    },
+    {
+        "path": "audios/kader1/84.wav",
+        "sentence": "wata ba bɔnu kua wɛnɛ"
+    },
+    {
+        "path": "audios/kader1/85.wav",
+        "sentence": "wunɔbu ba bɔnu kua wuna teeru"
+    },
+    {
+        "path": "audios/kader1/86.wav",
+        "sentence": "goobu ba bɔnu kua gooba wunɔbu"
+    },
+    {
+        "path": "audios/kader1/87.wav",
+        "sentence": "nɛɛru ba bɔnu kua nɛɛra wunɔbu"
+    },
+    {
+        "path": "audios/kader1/88.wav",
+        "sentence": "nata ba bɔnu kua nɛnɛ"
+    },
+    {
+        "path": "audios/kader1/89.wav",
+        "sentence": "nɔrɔbu ba bɔnu kua yako"
+    },
+    {
+        "path": "audios/kader1/90.wav",
+        "sentence": "tusuru ba bɔnu kua nɔra yiru"
+    },
+    {
+        "path": "audios/kader1/92.wav",
+        "sentence": "nɛɛra wunɔbu ba bɔnu kua nɔɔbu"
+    },
+    {
+        "path": "audios/kader1/93.wav",
+        "sentence": "yako ba bɔnu kua nɔba tia"
+    },
+    {
+        "path": "audios/kader1/94.wav",
+        "sentence": "nata ba bɔnu kua wɔkuru"
+    },
+    {
+        "path": "audios/kader1/95.wav",
+        "sentence": "nɔrɔbu ba bɔnu kua wɔkura nɔɔbu ka tia"
+    },
+    {
+        "path": "audios/kader1/96.wav",
+        "sentence": "wunɔbu ba bɔnu kua yɛndu"
+    },
+    {
+        "path": "audios/kader1/97.wav",
+        "sentence": "gooba wunɔbu ba bɔnu kua yɛnda yiru"
+    },
+    {
+        "path": "audios/kader1/98.wav",
+        "sentence": "nɛnɛ ba bɔnu kua tɛna"
+    },
+    {
+        "path": "audios/kader1/99.wav",
+        "sentence": "wuna teeru ba bɔnu kua tɛna ka ita"
+    },
+    {
+        "path": "audios/kpera/1.wav",
+        "sentence": "kam ba dabiasia tia"
+    },
+    {
+        "path": "audios/kpera/10.wav",
+        "sentence": "wunɔbu ba dabiasia wuna teeru"
+    },
+    {
+        "path": "audios/kpera/100.wav",
+        "sentence": "goobu ba bɔnu kua weeru"
+    },
+    {
+        "path": "audios/kpera/11.wav",
+        "sentence": "goobu ba dabiasia gooba wunɔbu"
+    },
+    {
+        "path": "audios/kpera/12.wav",
+        "sentence": "nɛɛru ba dabiasia nɛɛra wunɔbu"
+    },
+    {
+        "path": "audios/kpera/13.wav",
+        "sentence": "nata ba dabiasia nɛnɛ"
+    },
+    {
+        "path": "audios/kpera/14.wav",
+        "sentence": "nɔrɔbu ba dabiasia yako"
+    },
+    {
+        "path": "audios/kpera/15.wav",
+        "sentence": "tusuru ba dabiasia nɔra yiru"
+    },
+    {
+        "path": "audios/kpera/16.wav",
+        "sentence": "nɔra yiru ba dabiasia yiru"
+    },
+    {
+        "path": "audios/kpera/17.wav",
+        "sentence": "nɛɛra wunɔbu ba dabiasia nɔɔbu"
+    },
+    {
+        "path": "audios/kpera/18.wav",
+        "sentence": "yako ba dabiasia nɔba tia"
+    },
+    {
+        "path": "audios/kpera/19.wav",
+        "sentence": "nata ba dabiasia wɔkuru"
+    },
+    {
+        "path": "audios/kpera/2.wav",
+        "sentence": "yiru ba dabiasia ita"
+    },
+    {
+        "path": "audios/kpera/20.wav",
+        "sentence": "nɔrɔbu ba dabiasia wɔkura nɔɔbu ka tia"
+    },
+    {
+        "path": "audios/kpera/21.wav",
+        "sentence": "wunɔbu ba dabiasia yɛndu"
+    },
+    {
+        "path": "audios/kpera/22.wav",
+        "sentence": "gooba wunɔbu ba dabiasia yɛnda yiru"
+    },
+    {
+        "path": "audios/kpera/23.wav",
+        "sentence": "nɛnɛ ba dabiasia tɛna"
+    },
+    {
+        "path": "audios/kpera/24.wav",
+        "sentence": "wuna teeru ba dabiasia tɛna ka ita"
+    },
+    {
+        "path": "audios/kpera/25.wav",
+        "sentence": "goobu ba dabiasia weeru"
+    },
+    {
+        "path": "audios/kpera/26.wav",
+        "sentence": "kam ba wiyã tia"
+    },
+    {
+        "path": "audios/kpera/27.wav",
+        "sentence": "yiru ba wiyã ita"
+    },
+    {
+        "path": "audios/kpera/28.wav",
+        "sentence": "nnɛ ba wiyã nɔɔbu"
+    },
+    {
+        "path": "audios/kpera/29.wav",
+        "sentence": "nɔba tia ba wiyã wɔkuru"
+    },
+    {
+        "path": "audios/kpera/3.wav",
+        "sentence": "nnɛ ba dabiasia nɔɔbu"
+    },
+    {
+        "path": "audios/kpera/30.wav",
+        "sentence": "wɔkura nɔɔbu ka tia ba wiyã wɔkura nɔɔbu ka nnɛ"
+    },
+    {
+        "path": "audios/kpera/31.wav",
+        "sentence": "yɛndu ba wiyã yɛnda yiru"
+    },
+    {
+        "path": "audios/kpera/32.wav",
+        "sentence": "tɛna ba wiyã tɛna ka ita"
+    },
+    {
+        "path": "audios/kpera/33.wav",
+        "sentence": "weeru ba wiyã werakuru"
+    },
+    {
+        "path": "audios/kpera/34.wav",
+        "sentence": "wata ba wiyã wɛnɛ"
+    },
+    {
+        "path": "audios/kpera/35.wav",
+        "sentence": "wunɔbu ba wiyã wuna teeru"
+    },
+    {
+        "path": "audios/kpera/36.wav",
+        "sentence": "goobu ba wiyã gooba wunɔbu"
+    },
+    {
+        "path": "audios/kpera/37.wav",
+        "sentence": "nɛɛru ba wiyã nɛɛra wunɔbu"
+    },
+    {
+        "path": "audios/kpera/38.wav",
+        "sentence": "nata ba wiyã nɛnɛ"
+    },
+    {
+        "path": "audios/kpera/39.wav",
+        "sentence": "nɔrɔbu ba wiyã yako"
+    },
+    {
+        "path": "audios/kpera/4.wav",
+        "sentence": "nɔba tia ba dabiasia wɔkuru"
+    },
+    {
+        "path": "audios/kpera/40.wav",
+        "sentence": "tusuru ba wiyã nɔra yiru"
+    },
+    {
+        "path": "audios/kpera/41.wav",
+        "sentence": "nɔra yiru ba wiyã yiru"
+    },
+    {
+        "path": "audios/kpera/42.wav",
+        "sentence": "nɛɛra wunɔbu ba wiyã nɔɔbu"
+    },
+    {
+        "path": "audios/kpera/43.wav",
+        "sentence": "yako ba wiyã nɔba tia"
+    },
+    {
+        "path": "audios/kpera/44.wav",
+        "sentence": "nata ba wiyã wɔkuru"
+    },
+    {
+        "path": "audios/kpera/45.wav",
+        "sentence": "nɔrɔbu ba wiyã wɔkura nɔɔbu ka tia"
+    },
+    {
+        "path": "audios/kpera/46.wav",
+        "sentence": "wunɔbu ba wiyã yɛndu"
+    },
+    {
+        "path": "audios/kpera/47.wav",
+        "sentence": "gooba wunɔbu ba wiyã yɛnda yiru"
+    },
+    {
+        "path": "audios/kpera/48.wav",
+        "sentence": "nɛnɛ ba wiyã tɛna"
+    },
+    {
+        "path": "audios/kpera/49.wav",
+        "sentence": "wuna teeru ba wiyã tɛna ka ita"
+    },
+    {
+        "path": "audios/kpera/5.wav",
+        "sentence": "wɔkura nɔɔbu ka tia ba dabiasia wɔkura nɔɔbu ka nnɛ"
+    },
+    {
+        "path": "audios/kpera/50.wav",
+        "sentence": "goobu ba wiyã weeru"
+    },
+    {
+        "path": "audios/kpera/51.wav",
+        "sentence": "kam ba tia sosi"
+    },
+    {
+        "path": "audios/kpera/52.wav",
+        "sentence": "yiru ba ita sosi"
+    },
+    {
+        "path": "audios/kpera/53.wav",
+        "sentence": "nnɛ ba nɔɔbu sosi"
+    },
+    {
+        "path": "audios/kpera/54.wav",
+        "sentence": "nɔba tia ba wɔkuru sosi"
+    },
+    {
+        "path": "audios/kpera/55.wav",
+        "sentence": "wɔkura nɔɔbu ka tia ba wɔkura nɔɔbu ka nnɛ sosi"
+    },
+    {
+        "path": "audios/kpera/56.wav",
+        "sentence": "yɛndu ba yɛnda yiru sosi"
+    },
+    {
+        "path": "audios/kpera/57.wav",
+        "sentence": "tɛna ba tɛna ka ita sosi"
+    },
+    {
+        "path": "audios/kpera/58.wav",
+        "sentence": "weeru ba werakuru sosi"
+    },
+    {
+        "path": "audios/kpera/59.wav",
+        "sentence": "wata ba wɛnɛ sosi"
+    },
+    {
+        "path": "audios/kpera/6.wav",
+        "sentence": "yɛndu ba dabiasia yɛnda yiru"
+    },
+    {
+        "path": "audios/kpera/60.wav",
+        "sentence": "wunɔbu ba wuna teeru sosi"
+    },
+    {
+        "path": "audios/kpera/61.wav",
+        "sentence": "goobu ba gooba wunɔbu sosi"
+    },
+    {
+        "path": "audios/kpera/62.wav",
+        "sentence": "nɛɛru ba nɛɛra wunɔbu sosi"
+    },
+    {
+        "path": "audios/kpera/63.wav",
+        "sentence": "nata ba nɛnɛ sosi"
+    },
+    {
+        "path": "audios/kpera/64.wav",
+        "sentence": "nɔrɔbu ba yako sosi"
+    },
+    {
+        "path": "audios/kpera/65.wav",
+        "sentence": "tusuru ba nɔra yiru sosi"
+    },
+    {
+        "path": "audios/kpera/66.wav",
+        "sentence": "nɔra yiru ba yiru sosi"
+    },
+    {
+        "path": "audios/kpera/67.wav",
+        "sentence": "nɛɛra wunɔbu ba nɔɔbu sosi"
+    },
+    {
+        "path": "audios/kpera/68.wav",
+        "sentence": "yako ba nɔba tia sosi"
+    },
+    {
+        "path": "audios/kpera/69.wav",
+        "sentence": "nata ba wɔkuru sosi"
+    },
+    {
+        "path": "audios/kpera/7.wav",
+        "sentence": "tɛna ba dabiasia tɛna ka ita"
+    },
+    {
+        "path": "audios/kpera/70.wav",
+        "sentence": "nɔrɔbu ba wɔkura nɔɔbu ka tia sosi"
+    },
+    {
+        "path": "audios/kpera/71.wav",
+        "sentence": "wunɔbu ba yɛndu sosi"
+    },
+    {
+        "path": "audios/kpera/72.wav",
+        "sentence": "gooba wunɔbu ba yɛnda yiru sosi"
+    },
+    {
+        "path": "audios/kpera/73.wav",
+        "sentence": "nɛnɛ ba tɛna sosi"
+    },
+    {
+        "path": "audios/kpera/74.wav",
+        "sentence": "wuna teeru ba tɛna ka ita sosi"
+    },
+    {
+        "path": "audios/kpera/75.wav",
+        "sentence": "goobu ba weeru sosi"
+    },
+    {
+        "path": "audios/kpera/76.wav",
+        "sentence": "kam ba bɔnu kua tia"
+    },
+    {
+        "path": "audios/kpera/77.wav",
+        "sentence": "yiru ba bɔnu kua ita"
+    },
+    {
+        "path": "audios/kpera/78.wav",
+        "sentence": "nnɛ ba bɔnu kua nɔɔbu"
+    },
+    {
+        "path": "audios/kpera/79.wav",
+        "sentence": "nɔba tia ba bɔnu kua wɔkuru"
+    },
+    {
+        "path": "audios/kpera/8.wav",
+        "sentence": "weeru ba dabiasia werakuru"
+    },
+    {
+        "path": "audios/kpera/80.wav",
+        "sentence": "wɔkura nɔɔbu ka tia ba bɔnu kua wɔkura nɔɔbu ka nnɛ"
+    },
+    {
+        "path": "audios/kpera/81.wav",
+        "sentence": "yɛndu ba bɔnu kua yɛnda yiru"
+    },
+    {
+        "path": "audios/kpera/82.wav",
+        "sentence": "tɛna ba bɔnu kua tɛna ka ita"
+    },
+    {
+        "path": "audios/kpera/83.wav",
+        "sentence": "weeru ba bɔnu kua werakuru"
+    },
+    {
+        "path": "audios/kpera/84.wav",
+        "sentence": "wata ba bɔnu kua wɛnɛ"
+    },
+    {
+        "path": "audios/kpera/85.wav",
+        "sentence": "wunɔbu ba bɔnu kua wuna teeru"
+    },
+    {
+        "path": "audios/kpera/86.wav",
+        "sentence": "goobu ba bɔnu kua gooba wunɔbu"
+    },
+    {
+        "path": "audios/kpera/87.wav",
+        "sentence": "nɛɛru ba bɔnu kua nɛɛra wunɔbu"
+    },
+    {
+        "path": "audios/kpera/89.wav",
+        "sentence": "nɔrɔbu ba bɔnu kua yako"
+    },
+    {
+        "path": "audios/kpera/9.wav",
+        "sentence": "wata ba dabiasia wɛnɛ"
+    },
+    {
+        "path": "audios/kpera/90.wav",
+        "sentence": "tusuru ba bɔnu kua nɔra yiru"
+    },
+    {
+        "path": "audios/kpera/91.wav",
+        "sentence": "nɔra yiru ba bɔnu kua yiru"
+    },
+    {
+        "path": "audios/kpera/92.wav",
+        "sentence": "nɛɛra wunɔbu ba bɔnu kua nɔɔbu"
+    },
+    {
+        "path": "audios/kpera/93.wav",
+        "sentence": "yako ba bɔnu kua nɔba tia"
+    },
+    {
+        "path": "audios/kpera/94.wav",
+        "sentence": "nata ba bɔnu kua wɔkuru"
+    },
+    {
+        "path": "audios/kpera/95.wav",
+        "sentence": "nɔrɔbu ba bɔnu kua wɔkura nɔɔbu ka tia"
+    },
+    {
+        "path": "audios/kpera/96.wav",
+        "sentence": "wunɔbu ba bɔnu kua yɛndu"
+    },
+    {
+        "path": "audios/kpera/97.wav",
+        "sentence": "gooba wunɔbu ba bɔnu kua yɛnda yiru"
+    },
+    {
+        "path": "audios/kpera/98.wav",
+        "sentence": "nɛnɛ ba bɔnu kua tɛna"
+    },
+    {
+        "path": "audios/kpera/99.wav",
+        "sentence": "wuna teeru ba bɔnu kua tɛna ka ita"
+    },
+    {
+        "path": "audios/me/10.wav",
+        "sentence": "wunɔbu ba dabiasia wuna teeru"
+    },
+    {
+        "path": "audios/me/100.wav",
+        "sentence": "goobu ba bɔnu kua weeru"
+    },
+    {
+        "path": "audios/me/11.wav",
+        "sentence": "goobu ba dabiasia gooba wunɔbu"
+    },
+    {
+        "path": "audios/me/12.wav",
+        "sentence": "nɛɛru ba dabiasia nɛɛra wunɔbu"
+    },
+    {
+        "path": "audios/me/13.wav",
+        "sentence": "nata ba dabiasia nɛnɛ"
+    },
+    {
+        "path": "audios/me/14.wav",
+        "sentence": "nɔrɔbu ba dabiasia yako"
+    },
+    {
+        "path": "audios/me/15.wav",
+        "sentence": "tusuru ba dabiasia nɔra yiru"
+    },
+    {
+        "path": "audios/me/16.wav",
+        "sentence": "nɔra yiru ba dabiasia yiru"
+    },
+    {
+        "path": "audios/me/17.wav",
+        "sentence": "nɛɛra wunɔbu ba dabiasia nɔɔbu"
+    },
+    {
+        "path": "audios/me/18.wav",
+        "sentence": "yako ba dabiasia nɔba tia"
+    },
+    {
+        "path": "audios/me/19.wav",
+        "sentence": "nata ba dabiasia wɔkuru"
+    },
+    {
+        "path": "audios/me/2.wav",
+        "sentence": "yiru ba dabiasia ita"
+    },
+    {
+        "path": "audios/me/20.wav",
+        "sentence": "nɔrɔbu ba dabiasia wɔkura nɔɔbu ka tia"
+    },
+    {
+        "path": "audios/me/21.wav",
+        "sentence": "wunɔbu ba dabiasia yɛndu"
+    },
+    {
+        "path": "audios/me/22.wav",
+        "sentence": "gooba wunɔbu ba dabiasia yɛnda yiru"
+    },
+    {
+        "path": "audios/me/23.wav",
+        "sentence": "nɛnɛ ba dabiasia tɛna"
+    },
+    {
+        "path": "audios/me/24.wav",
+        "sentence": "wuna teeru ba dabiasia tɛna ka ita"
+    },
+    {
+        "path": "audios/me/25.wav",
+        "sentence": "goobu ba dabiasia weeru"
+    },
+    {
+        "path": "audios/me/26.wav",
+        "sentence": "kam ba wiyã tia"
+    },
+    {
+        "path": "audios/me/27.wav",
+        "sentence": "yiru ba wiyã ita"
+    },
+    {
+        "path": "audios/me/28.wav",
+        "sentence": "nnɛ ba wiyã nɔɔbu"
+    },
+    {
+        "path": "audios/me/29.wav",
+        "sentence": "nɔba tia ba wiyã wɔkuru"
+    },
+    {
+        "path": "audios/me/3.wav",
+        "sentence": "nnɛ ba dabiasia nɔɔbu"
+    },
+    {
+        "path": "audios/me/30.wav",
+        "sentence": "wɔkura nɔɔbu ka tia ba wiyã wɔkura nɔɔbu ka nnɛ"
+    },
+    {
+        "path": "audios/me/31.wav",
+        "sentence": "yɛndu ba wiyã yɛnda yiru"
+    },
+    {
+        "path": "audios/me/32.wav",
+        "sentence": "tɛna ba wiyã tɛna ka ita"
+    },
+    {
+        "path": "audios/me/33.wav",
+        "sentence": "weeru ba wiyã werakuru"
+    },
+    {
+        "path": "audios/me/34.wav",
+        "sentence": "wata ba wiyã wɛnɛ"
+    },
+    {
+        "path": "audios/me/35.wav",
+        "sentence": "wunɔbu ba wiyã wuna teeru"
+    },
+    {
+        "path": "audios/me/36.wav",
+        "sentence": "goobu ba wiyã gooba wunɔbu"
+    },
+    {
+        "path": "audios/me/37.wav",
+        "sentence": "nɛɛru ba wiyã nɛɛra wunɔbu"
+    },
+    {
+        "path": "audios/me/38.wav",
+        "sentence": "nata ba wiyã nɛnɛ"
+    },
+    {
+        "path": "audios/me/39.wav",
+        "sentence": "nɔrɔbu ba wiyã yako"
+    },
+    {
+        "path": "audios/me/4.wav",
+        "sentence": "nɔba tia ba dabiasia wɔkuru"
+    },
+    {
+        "path": "audios/me/40.wav",
+        "sentence": "tusuru ba wiyã nɔra yiru"
+    },
+    {
+        "path": "audios/me/41.wav",
+        "sentence": "nɔra yiru ba wiyã yiru"
+    },
+    {
+        "path": "audios/me/42.wav",
+        "sentence": "nɛɛra wunɔbu ba wiyã nɔɔbu"
+    },
+    {
+        "path": "audios/me/43.wav",
+        "sentence": "yako ba wiyã nɔba tia"
+    },
+    {
+        "path": "audios/me/44.wav",
+        "sentence": "nata ba wiyã wɔkuru"
+    },
+    {
+        "path": "audios/me/45.wav",
+        "sentence": "nɔrɔbu ba wiyã wɔkura nɔɔbu ka tia"
+    },
+    {
+        "path": "audios/me/46.wav",
+        "sentence": "wunɔbu ba wiyã yɛndu"
+    },
+    {
+        "path": "audios/me/47.wav",
+        "sentence": "gooba wunɔbu ba wiyã yɛnda yiru"
+    },
+    {
+        "path": "audios/me/48.wav",
+        "sentence": "nɛnɛ ba wiyã tɛna"
+    },
+    {
+        "path": "audios/me/49.wav",
+        "sentence": "wuna teeru ba wiyã tɛna ka ita"
+    },
+    {
+        "path": "audios/me/5.wav",
+        "sentence": "wɔkura nɔɔbu ka tia ba dabiasia wɔkura nɔɔbu ka nnɛ"
+    },
+    {
+        "path": "audios/me/50.wav",
+        "sentence": "goobu ba wiyã weeru"
+    },
+    {
+        "path": "audios/me/53.wav",
+        "sentence": "nnɛ ba nɔɔbu sosi"
+    },
+    {
+        "path": "audios/me/54.wav",
+        "sentence": "nɔba tia ba wɔkuru sosi"
+    },
+    {
+        "path": "audios/me/55.wav",
+        "sentence": "wɔkura nɔɔbu ka tia ba wɔkura nɔɔbu ka nnɛ sosi"
+    },
+    {
+        "path": "audios/me/56.wav",
+        "sentence": "yɛndu ba yɛnda yiru sosi"
+    },
+    {
+        "path": "audios/me/57.wav",
+        "sentence": "tɛna ba tɛna ka ita sosi"
+    },
+    {
+        "path": "audios/me/58.wav",
+        "sentence": "weeru ba werakuru sosi"
+    },
+    {
+        "path": "audios/me/59.wav",
+        "sentence": "wata ba wɛnɛ sosi"
+    },
+    {
+        "path": "audios/me/6.wav",
+        "sentence": "yɛndu ba dabiasia yɛnda yiru"
+    },
+    {
+        "path": "audios/me/60.wav",
+        "sentence": "wunɔbu ba wuna teeru sosi"
+    },
+    {
+        "path": "audios/me/61.wav",
+        "sentence": "goobu ba gooba wunɔbu sosi"
+    },
+    {
+        "path": "audios/me/62.wav",
+        "sentence": "nɛɛru ba nɛɛra wunɔbu sosi"
+    },
+    {
+        "path": "audios/me/63.wav",
+        "sentence": "nata ba nɛnɛ sosi"
+    },
+    {
+        "path": "audios/me/64.wav",
+        "sentence": "nɔrɔbu ba yako sosi"
+    },
+    {
+        "path": "audios/me/65.wav",
+        "sentence": "tusuru ba nɔra yiru sosi"
+    },
+    {
+        "path": "audios/me/66.wav",
+        "sentence": "nɔra yiru ba yiru sosi"
+    },
+    {
+        "path": "audios/me/67.wav",
+        "sentence": "nɛɛra wunɔbu ba nɔɔbu sosi"
+    },
+    {
+        "path": "audios/me/68.wav",
+        "sentence": "yako ba nɔba tia sosi"
+    },
+    {
+        "path": "audios/me/69.wav",
+        "sentence": "nata ba wɔkuru sosi"
+    },
+    {
+        "path": "audios/me/7.wav",
+        "sentence": "tɛna ba dabiasia tɛna ka ita"
+    },
+    {
+        "path": "audios/me/70.wav",
+        "sentence": "nɔrɔbu ba wɔkura nɔɔbu ka tia sosi"
+    },
+    {
+        "path": "audios/me/72.wav",
+        "sentence": "gooba wunɔbu ba yɛnda yiru sosi"
+    },
+    {
+        "path": "audios/me/73.wav",
+        "sentence": "nɛnɛ ba tɛna sosi"
+    },
+    {
+        "path": "audios/me/74.wav",
+        "sentence": "wuna teeru ba tɛna ka ita sosi"
+    },
+    {
+        "path": "audios/me/75.wav",
+        "sentence": "goobu ba weeru sosi"
+    },
+    {
+        "path": "audios/me/76.wav",
+        "sentence": "kam ba bɔnu kua tia"
+    },
+    {
+        "path": "audios/me/77.wav",
+        "sentence": "yiru ba bɔnu kua ita"
+    },
+    {
+        "path": "audios/me/78.wav",
+        "sentence": "nnɛ ba bɔnu kua nɔɔbu"
+    },
+    {
+        "path": "audios/me/79.wav",
+        "sentence": "nɔba tia ba bɔnu kua wɔkuru"
+    },
+    {
+        "path": "audios/me/8.wav",
+        "sentence": "weeru ba dabiasia werakuru"
+    },
+    {
+        "path": "audios/me/80.wav",
+        "sentence": "wɔkura nɔɔbu ka tia ba bɔnu kua wɔkura nɔɔbu ka nnɛ"
+    },
+    {
+        "path": "audios/me/81.wav",
+        "sentence": "yɛndu ba bɔnu kua yɛnda yiru"
+    },
+    {
+        "path": "audios/me/82.wav",
+        "sentence": "tɛna ba bɔnu kua tɛna ka ita"
+    },
+    {
+        "path": "audios/me/83.wav",
+        "sentence": "weeru ba bɔnu kua werakuru"
+    },
+    {
+        "path": "audios/me/84.wav",
+        "sentence": "wata ba bɔnu kua wɛnɛ"
+    },
+    {
+        "path": "audios/me/85.wav",
+        "sentence": "wunɔbu ba bɔnu kua wuna teeru"
+    },
+    {
+        "path": "audios/me/86.wav",
+        "sentence": "goobu ba bɔnu kua gooba wunɔbu"
+    },
+    {
+        "path": "audios/me/87.wav",
+        "sentence": "nɛɛru ba bɔnu kua nɛɛra wunɔbu"
+    },
+    {
+        "path": "audios/me/88.wav",
+        "sentence": "nata ba bɔnu kua nɛnɛ"
+    },
+    {
+        "path": "audios/me/89.wav",
+        "sentence": "nɔrɔbu ba bɔnu kua yako"
+    },
+    {
+        "path": "audios/me/9.wav",
+        "sentence": "wata ba dabiasia wɛnɛ"
+    },
+    {
+        "path": "audios/me/90.wav",
+        "sentence": "tusuru ba bɔnu kua nɔra yiru"
+    },
+    {
+        "path": "audios/me/91.wav",
+        "sentence": "nɔra yiru ba bɔnu kua yiru"
+    },
+    {
+        "path": "audios/me/93.wav",
+        "sentence": "yako ba bɔnu kua nɔba tia"
+    },
+    {
+        "path": "audios/me/96.wav",
+        "sentence": "wunɔbu ba bɔnu kua yɛndu"
+    },
+    {
+        "path": "audios/me/97.wav",
+        "sentence": "gooba wunɔbu ba bɔnu kua yɛnda yiru"
+    },
+    {
+        "path": "audios/me/98.wav",
+        "sentence": "nɛnɛ ba bɔnu kua tɛna"
+    },
+    {
+        "path": "audios/me/99.wav",
+        "sentence": "wuna teeru ba bɔnu kua tɛna ka ita"
+    },
+    {
+        "path": "audios/speciaux/1.wav",
+        "sentence": "wunɔbu"
+    },
+    {
+        "path": "audios/speciaux/10.wav",
+        "sentence": "ba wiyã nɔba tia"
+    },
+    {
+        "path": "audios/speciaux/11.wav",
+        "sentence": "tɛna ba tɛna ka tia sosi"
+    },
+    {
+        "path": "audios/speciaux/12.wav",
+        "sentence": "wɔkura nɔɔbu ka ita ba bɔnu kua wɔkura nɔɔbu ka nnɛ"
+    },
+    {
+        "path": "audios/speciaux/13.wav",
+        "sentence": "ba bɔnu kua nɛnɛ"
+    },
+    {
+        "path": "audios/speciaux/14.wav",
+        "sentence": "ba bɔnu kua nɔra yiru"
+    },
+    {
+        "path": "audios/speciaux/15.wav",
+        "sentence": "ba bɔnu kua nɔba tia"
+    },
+    {
+        "path": "audios/speciaux/16.wav",
+        "sentence": "wuna teeru ba tɛna ka tia"
+    },
+    {
+        "path": "audios/speciaux/17.wav",
+        "sentence": "nɔrɔbu ba yɛndu sosi"
+    },
+    {
+        "path": "audios/speciaux/18.wav",
+        "sentence": "ba bɔnu kua nɛnɛ"
+    },
+    {
+        "path": "audios/speciaux/19.wav",
+        "sentence": "wɔkura nɔba ka tia"
+    },
+    {
+        "path": "audios/speciaux/2.wav",
+        "sentence": "tɛna ba dabiasia tɛna ka tia"
+    },
+    {
+        "path": "audios/speciaux/20.wav",
+        "sentence": "nɛɛra ba dabiasia"
+    },
+    {
+        "path": "audios/speciaux/21.wav",
+        "sentence": "nɛnɛ ba wiyã"
+    },
+    {
+        "path": "audios/speciaux/22.wav",
+        "sentence": "nɛɛra ba bɔnu kua nɔɔbu"
+    },
+    {
+        "path": "audios/speciaux/3.wav",
+        "sentence": "nɛɛra wunɔbu ba dabiasia nɔɔbu"
+    },
+    {
+        "path": "audios/speciaux/4.wav",
+        "sentence": "kam ba dabiasia ita"
+    },
+    {
+        "path": "audios/speciaux/5.wav",
+        "sentence": "gooba nɔrɔbu ba dabiasia yɛnda yiru"
+    },
+    {
+        "path": "audios/speciaux/6.wav",
+        "sentence": "tɛna ba wiyã tɛna ka tia"
+    },
+    {
+        "path": "audios/speciaux/7.wav",
+        "sentence": "goobu ba wiyã gooba wunɔbu"
+    },
+    {
+        "path": "audios/speciaux/8.wav",
+        "sentence": "nɔrɔbu ba wiyã wɔkura nɔɔbu ka ita"
+    },
+    {
+        "path": "audios/speciaux/9.wav",
+        "sentence": "ba wiyã nɔra yiru"
+    },
+    {
+        "path": "audios/tisserou/1.wav",
+        "sentence": "kam ba dabiasia tia"
+    },
+    {
+        "path": "audios/tisserou/10.wav",
+        "sentence": "wunɔbu ba dabiasia wuna teeru"
+    },
+    {
+        "path": "audios/tisserou/100.wav",
+        "sentence": "goobu ba bɔnu kua weeru"
+    },
+    {
+        "path": "audios/tisserou/11.wav",
+        "sentence": "goobu ba dabiasia gooba wunɔbu"
+    },
+    {
+        "path": "audios/tisserou/12.wav",
+        "sentence": "nɛɛru ba dabiasia nɛɛra wunɔbu"
+    },
+    {
+        "path": "audios/tisserou/13.wav",
+        "sentence": "nata ba dabiasia nɛnɛ"
+    },
+    {
+        "path": "audios/tisserou/14.wav",
+        "sentence": "nɔrɔbu ba dabiasia yako"
+    },
+    {
+        "path": "audios/tisserou/15.wav",
+        "sentence": "tusuru ba dabiasia nɔra yiru"
+    },
+    {
+        "path": "audios/tisserou/16.wav",
+        "sentence": "nɔra yiru ba dabiasia yiru"
+    },
+    {
+        "path": "audios/tisserou/17.wav",
+        "sentence": "nɛɛra wunɔbu ba dabiasia nɔɔbu"
+    },
+    {
+        "path": "audios/tisserou/18.wav",
+        "sentence": "yako ba dabiasia nɔba tia"
+    },
+    {
+        "path": "audios/tisserou/19.wav",
+        "sentence": "nata ba dabiasia wɔkuru"
+    },
+    {
+        "path": "audios/tisserou/2.wav",
+        "sentence": "yiru ba dabiasia ita"
+    },
+    {
+        "path": "audios/tisserou/20.wav",
+        "sentence": "nɔrɔbu ba dabiasia wɔkura nɔɔbu ka tia"
+    },
+    {
+        "path": "audios/tisserou/22.wav",
+        "sentence": "gooba wunɔbu ba dabiasia yɛnda yiru"
+    },
+    {
+        "path": "audios/tisserou/23.wav",
+        "sentence": "nɛnɛ ba dabiasia tɛna"
+    },
+    {
+        "path": "audios/tisserou/24.wav",
+        "sentence": "wuna teeru ba dabiasia tɛna ka ita"
+    },
+    {
+        "path": "audios/tisserou/25.wav",
+        "sentence": "goobu ba dabiasia weeru"
+    },
+    {
+        "path": "audios/tisserou/26.wav",
+        "sentence": "kam ba wiyã tia"
+    },
+    {
+        "path": "audios/tisserou/27.wav",
+        "sentence": "yiru ba wiyã ita"
+    },
+    {
+        "path": "audios/tisserou/28.wav",
+        "sentence": "nnɛ ba wiyã nɔɔbu"
+    },
+    {
+        "path": "audios/tisserou/29.wav",
+        "sentence": "nɔba tia ba wiyã wɔkuru"
+    },
+    {
+        "path": "audios/tisserou/3.wav",
+        "sentence": "nnɛ ba dabiasia nɔɔbu"
+    },
+    {
+        "path": "audios/tisserou/30.wav",
+        "sentence": "wɔkura nɔɔbu ka tia ba wiyã wɔkura nɔɔbu ka nnɛ"
+    },
+    {
+        "path": "audios/tisserou/31.wav",
+        "sentence": "yɛndu ba wiyã yɛnda yiru"
+    },
+    {
+        "path": "audios/tisserou/32.wav",
+        "sentence": "tɛna ba wiyã tɛna ka ita"
+    },
+    {
+        "path": "audios/tisserou/33.wav",
+        "sentence": "weeru ba wiyã werakuru"
+    },
+    {
+        "path": "audios/tisserou/34.wav",
+        "sentence": "wata ba wiyã wɛnɛ"
+    },
+    {
+        "path": "audios/tisserou/35.wav",
+        "sentence": "wunɔbu ba wiyã wuna teeru"
+    },
+    {
+        "path": "audios/tisserou/36.wav",
+        "sentence": "goobu ba wiyã gooba wunɔbu"
+    },
+    {
+        "path": "audios/tisserou/37.wav",
+        "sentence": "nɛɛru ba wiyã nɛɛra wunɔbu"
+    },
+    {
+        "path": "audios/tisserou/38.wav",
+        "sentence": "nata ba wiyã nɛnɛ"
+    },
+    {
+        "path": "audios/tisserou/39.wav",
+        "sentence": "nɔrɔbu ba wiyã yako"
+    },
+    {
+        "path": "audios/tisserou/4.wav",
+        "sentence": "nɔba tia ba dabiasia wɔkuru"
+    },
+    {
+        "path": "audios/tisserou/40.wav",
+        "sentence": "tusuru ba wiyã nɔra yiru"
+    },
+    {
+        "path": "audios/tisserou/41.wav",
+        "sentence": "nɔra yiru ba wiyã yiru"
+    },
+    {
+        "path": "audios/tisserou/42.wav",
+        "sentence": "nɛɛra wunɔbu ba wiyã nɔɔbu"
+    },
+    {
+        "path": "audios/tisserou/43.wav",
+        "sentence": "yako ba wiyã nɔba tia"
+    },
+    {
+        "path": "audios/tisserou/44.wav",
+        "sentence": "nata ba wiyã wɔkuru"
+    },
+    {
+        "path": "audios/tisserou/45.wav",
+        "sentence": "nɔrɔbu ba wiyã wɔkura nɔɔbu ka tia"
+    },
+    {
+        "path": "audios/tisserou/46.wav",
+        "sentence": "wunɔbu ba wiyã yɛndu"
+    },
+    {
+        "path": "audios/tisserou/47.wav",
+        "sentence": "gooba wunɔbu ba wiyã yɛnda yiru"
+    },
+    {
+        "path": "audios/tisserou/48.wav",
+        "sentence": "nɛnɛ ba wiyã tɛna"
+    },
+    {
+        "path": "audios/tisserou/49.wav",
+        "sentence": "wuna teeru ba wiyã tɛna ka ita"
+    },
+    {
+        "path": "audios/tisserou/5.wav",
+        "sentence": "wɔkura nɔɔbu ka tia ba dabiasia wɔkura nɔɔbu ka nnɛ"
+    },
+    {
+        "path": "audios/tisserou/50.wav",
+        "sentence": "goobu ba wiyã weeru"
+    },
+    {
+        "path": "audios/tisserou/51.wav",
+        "sentence": "kam ba tia sosi"
+    },
+    {
+        "path": "audios/tisserou/52.wav",
+        "sentence": "yiru ba ita sosi"
+    },
+    {
+        "path": "audios/tisserou/53.wav",
+        "sentence": "nnɛ ba nɔɔbu sosi"
+    },
+    {
+        "path": "audios/tisserou/54.wav",
+        "sentence": "nɔba tia ba wɔkuru sosi"
+    },
+    {
+        "path": "audios/tisserou/55.wav",
+        "sentence": "wɔkura nɔɔbu ka tia ba wɔkura nɔɔbu ka nnɛ sosi"
+    },
+    {
+        "path": "audios/tisserou/56.wav",
+        "sentence": "yɛndu ba yɛnda yiru sosi"
+    },
+    {
+        "path": "audios/tisserou/57.wav",
+        "sentence": "tɛna ba tɛna ka ita sosi"
+    },
+    {
+        "path": "audios/tisserou/58.wav",
+        "sentence": "weeru ba werakuru sosi"
+    },
+    {
+        "path": "audios/tisserou/59.wav",
+        "sentence": "wata ba wɛnɛ sosi"
+    },
+    {
+        "path": "audios/tisserou/6.wav",
+        "sentence": "yɛndu ba dabiasia yɛnda yiru"
+    },
+    {
+        "path": "audios/tisserou/60.wav",
+        "sentence": "wunɔbu ba wuna teeru sosi"
+    },
+    {
+        "path": "audios/tisserou/61.wav",
+        "sentence": "goobu ba gooba wunɔbu sosi"
+    },
+    {
+        "path": "audios/tisserou/62.wav",
+        "sentence": "nɛɛru ba nɛɛra wunɔbu sosi"
+    },
+    {
+        "path": "audios/tisserou/63.wav",
+        "sentence": "nata ba nɛnɛ sosi"
+    },
+    {
+        "path": "audios/tisserou/64.wav",
+        "sentence": "nɔrɔbu ba yako sosi"
+    },
+    {
+        "path": "audios/tisserou/65.wav",
+        "sentence": "tusuru ba nɔra yiru sosi"
+    },
+    {
+        "path": "audios/tisserou/66.wav",
+        "sentence": "nɔra yiru ba yiru sosi"
+    },
+    {
+        "path": "audios/tisserou/67.wav",
+        "sentence": "nɛɛra wunɔbu ba nɔɔbu sosi"
+    },
+    {
+        "path": "audios/tisserou/68.wav",
+        "sentence": "yako ba nɔba tia sosi"
+    },
+    {
+        "path": "audios/tisserou/69.wav",
+        "sentence": "nata ba wɔkuru sosi"
+    },
+    {
+        "path": "audios/tisserou/7.wav",
+        "sentence": "tɛna ba dabiasia tɛna ka ita"
+    },
+    {
+        "path": "audios/tisserou/70.wav",
+        "sentence": "nɔrɔbu ba wɔkura nɔɔbu ka tia sosi"
+    },
+    {
+        "path": "audios/tisserou/71.wav",
+        "sentence": "wunɔbu ba yɛndu sosi"
+    },
+    {
+        "path": "audios/tisserou/72.wav",
+        "sentence": "gooba wunɔbu ba yɛnda yiru sosi"
+    },
+    {
+        "path": "audios/tisserou/73.wav",
+        "sentence": "nɛnɛ ba tɛna sosi"
+    },
+    {
+        "path": "audios/tisserou/74.wav",
+        "sentence": "wuna teeru ba tɛna ka ita sosi"
+    },
+    {
+        "path": "audios/tisserou/75.wav",
+        "sentence": "goobu ba weeru sosi"
+    },
+    {
+        "path": "audios/tisserou/76.wav",
+        "sentence": "kam ba bɔnu kua tia"
+    },
+    {
+        "path": "audios/tisserou/77.wav",
+        "sentence": "yiru ba bɔnu kua ita"
+    },
+    {
+        "path": "audios/tisserou/78.wav",
+        "sentence": "nnɛ ba bɔnu kua nɔɔbu"
+    },
+    {
+        "path": "audios/tisserou/79.wav",
+        "sentence": "nɔba tia ba bɔnu kua wɔkuru"
+    },
+    {
+        "path": "audios/tisserou/8.wav",
+        "sentence": "weeru ba dabiasia werakuru"
+    },
+    {
+        "path": "audios/tisserou/80.wav",
+        "sentence": "wɔkura nɔɔbu ka tia ba bɔnu kua wɔkura nɔɔbu ka nnɛ"
+    },
+    {
+        "path": "audios/tisserou/81.wav",
+        "sentence": "yɛndu ba bɔnu kua yɛnda yiru"
+    },
+    {
+        "path": "audios/tisserou/82.wav",
+        "sentence": "tɛna ba bɔnu kua tɛna ka ita"
+    },
+    {
+        "path": "audios/tisserou/83.wav",
+        "sentence": "weeru ba bɔnu kua werakuru"
+    },
+    {
+        "path": "audios/tisserou/84.wav",
+        "sentence": "wata ba bɔnu kua wɛnɛ"
+    },
+    {
+        "path": "audios/tisserou/85.wav",
+        "sentence": "wunɔbu ba bɔnu kua wuna teeru"
+    },
+    {
+        "path": "audios/tisserou/86.wav",
+        "sentence": "goobu ba bɔnu kua gooba wunɔbu"
+    },
+    {
+        "path": "audios/tisserou/87.wav",
+        "sentence": "nɛɛru ba bɔnu kua nɛɛra wunɔbu"
+    },
+    {
+        "path": "audios/tisserou/88.wav",
+        "sentence": "nata ba bɔnu kua nɛnɛ"
+    },
+    {
+        "path": "audios/tisserou/89.wav",
+        "sentence": "nɔrɔbu ba bɔnu kua yako"
+    },
+    {
+        "path": "audios/tisserou/9.wav",
+        "sentence": "wata ba dabiasia wɛnɛ"
+    },
+    {
+        "path": "audios/tisserou/90.wav",
+        "sentence": "tusuru ba bɔnu kua nɔra yiru"
+    },
+    {
+        "path": "audios/tisserou/91.wav",
+        "sentence": "nɔra yiru ba bɔnu kua yiru"
+    },
+    {
+        "path": "audios/tisserou/92.wav",
+        "sentence": "nɛɛra wunɔbu ba bɔnu kua nɔɔbu"
+    },
+    {
+        "path": "audios/tisserou/93.wav",
+        "sentence": "yako ba bɔnu kua nɔba tia"
+    },
+    {
+        "path": "audios/tisserou/94.wav",
+        "sentence": "nata ba bɔnu kua wɔkuru"
+    },
+    {
+        "path": "audios/tisserou/95.wav",
+        "sentence": "nɔrɔbu ba bɔnu kua wɔkura nɔɔbu ka tia"
+    },
+    {
+        "path": "audios/tisserou/96.wav",
+        "sentence": "wunɔbu ba bɔnu kua yɛndu"
+    },
+    {
+        "path": "audios/tisserou/97.wav",
+        "sentence": "gooba wunɔbu ba bɔnu kua yɛnda yiru"
+    },
+    {
+        "path": "audios/tisserou/98.wav",
+        "sentence": "nɛnɛ ba bɔnu kua tɛna"
+    },
+    {
+        "path": "audios/tisserou/99.wav",
+        "sentence": "wuna teeru ba bɔnu kua tɛna ka ita"
+    },
+    {
+        "path": "audios/yacouba/10y.wav",
+        "sentence": "goobu ba dabiasia gooba wunɔbu ya kua nata"
+    },
+    {
+        "path": "audios/yacouba/11y.wav",
+        "sentence": "wata ba dabiasia wɛnɛ ya kua nɔra nnɛ ka wunɔbu nɔba ita"
+    },
+    {
+        "path": "audios/yacouba/12y.wav",
+        "sentence": "wunɔbu ba dabiasia wuna teeru ya kua nɔra wɔkura yiru"
+    },
+    {
+        "path": "audios/yacouba/13y.wav",
+        "sentence": "nɛɛru ba dabiasia nɛɛra wunɔbu ya kua nɔra nata ka yɛndu"
+    },
+    {
+        "path": "audios/yacouba/14y.wav",
+        "sentence": "nata ba dabiasia nɛnɛ ya kua nɔra goobu ka weeru"
+    },
+    {
+        "path": "audios/yacouba/15y.wav",
+        "sentence": "nɔrɔbu ba dabiasia yako ya kua yako nɔrɔbu"
+    },
+    {
+        "path": "audios/yacouba/16y.wav",
+        "sentence": "tusuru ba dabiasia nɔra yiru ya kua tusuru nɔra yiru"
+    },
+    {
+        "path": "audios/yacouba/17y.wav",
+        "sentence": "nɛɛru nɛɛra wunɔbu ba dabiasia nɔɔbu ya kua nɔra werakuru"
+    },
+    {
+        "path": "audios/yacouba/18y.wav",
+        "sentence": "nɔra yiru ba dabiasia yiru ya kua nɔra nnɛ"
+    },
+    {
+        "path": "audios/yacouba/19y.wav",
+        "sentence": "yako ba dabiasia nɔba tia ya kua yako nɔba tia"
+    },
+    {
+        "path": "audios/yacouba/1y.wav",
+        "sentence": "kam ba dabiasia tia ya kua kam"
+    },
+    {
+        "path": "audios/yacouba/20y.wav",
+        "sentence": "nata ba dabiasia wɔkuru ya kua nɔra nɔba tia"
+    },
+    {
+        "path": "audios/yacouba/21y.wav",
+        "sentence": "nɔrɔbu ba dabiasia wɔkura nɔɔbu ka tia ya kua nɔra wɔkura nɔɔbu"
+    },
+    {
+        "path": "audios/yacouba/22y.wav",
+        "sentence": "nɔrɔbu ba dabiasia wɔkura nɔɔbu ka tia ya kua nɔra wɔkura nɔɔbu"
+    },
+    {
+        "path": "audios/yacouba/23y.wav",
+        "sentence": "ka nɛɛra wunɔbu ka nɔba ita"
+    },
+    {
+        "path": "audios/yacouba/24y.wav",
+        "sentence": "wunɔbu ba dabiasia yɛndu ya kua nɔra yiru"
+    },
+    {
+        "path": "audios/yacouba/25y.wav",
+        "sentence": "gooba wunɔbu ba dabiasia yɛnda yiru ya kua nɔra nɔba tia ka nata"
+    },
+    {
+        "path": "audios/yacouba/26y.wav",
+        "sentence": "nɛnɛ ba dabiasia tɛna ya kua nɔra wɔkura yiru"
+    },
+    {
+        "path": "audios/yacouba/27y.wav",
+        "sentence": "goobu ba dabiasia weeru ya kua nɛɛru"
+    },
+    {
+        "path": "audios/yacouba/28y.wav",
+        "sentence": "wuna teeru ba dabiasia tɛna ka ita ya kua nɔra ita ka nɛɛru ka wunɔbu ka wata"
+    },
+    {
+        "path": "audios/yacouba/29y.wav",
+        "sentence": "kam ba wiyã tia dibu tie tia"
+    },
+    {
+        "path": "audios/yacouba/2y.wav",
+        "sentence": "yiru ba dabiasia ita ya kua nɔba tia"
+    },
+    {
+        "path": "audios/yacouba/30y.wav",
+        "sentence": "yiru ba wiyã ita dibu tie tia"
+    },
+    {
+        "path": "audios/yacouba/31y.wav",
+        "sentence": "nnɛ ba wiyã nɔɔbu dibu tie tia"
+    },
+    {
+        "path": "audios/yacouba/32y.wav",
+        "sentence": "nɔba tia ba wiyã wɔkuru dibu tie nnɛ"
+    },
+    {
+        "path": "audios/yacouba/33y.wav",
+        "sentence": "wɔkura nɔɔbu ka tia ba wiyã wɔkura nɔɔbu ka nnɛ dibu tie ita"
+    },
+    {
+        "path": "audios/yacouba/34y.wav",
+        "sentence": "yɛndu ba wiyã yɛnda yiru dibu tie yiru"
+    },
+    {
+        "path": "audios/yacouba/35y.wav",
+        "sentence": "tɛna ba wiyã tɛna ka ita dibu tie ita"
+    },
+    {
+        "path": "audios/yacouba/36y.wav",
+        "sentence": "weeru ba wiyã werakuru dibu tie wɔkuru"
+    },
+    {
+        "path": "audios/yacouba/37y.wav",
+        "sentence": "wata ba wiyã wɛnɛ dibu tie yɛndu"
+    },
+    {
+        "path": "audios/yacouba/38y.wav",
+        "sentence": "wunɔbu ba wiyã wuna teeru dibu tie yɛndu"
+    },
+    {
+        "path": "audios/yacouba/39y.wav",
+        "sentence": "goobu ba wiyã gooba wunɔbu dibu tie wunɔbu"
+    },
+    {
+        "path": "audios/yacouba/3y.wav",
+        "sentence": "nnɛ ba dabiasia nɔɔbu ya kua yɛndu"
+    },
+    {
+        "path": "audios/yacouba/40y.wav",
+        "sentence": "nɛɛru ba wiyã nɛɛra wunɔbu dibu tie wunɔbu"
+    },
+    {
+        "path": "audios/yacouba/41y.wav",
+        "sentence": "nata ba wiyã yako dibu tie nɛnɛ"
+    },
+    {
+        "path": "audios/yacouba/42y.wav",
+        "sentence": "nɔrɔbu ba wiyã yako dibu tie nɔra nɔba nnɛ ka nɛɛra wunɔbu ka nɔba nnɛ"
+    },
+    {
+        "path": "audios/yacouba/43y.wav",
+        "sentence": "tusuru ba wiyã nɔra yiru dibu tie yako nɔra nɔba nnɛ"
+    },
+    {
+        "path": "audios/yacouba/44y.wav",
+        "sentence": "ka nɛɛra wunɔbu ka nɔba nnɛ ka nɔra"
+    },
+    {
+        "path": "audios/yacouba/45y.wav",
+        "sentence": "tusuru ba wiyã nɔra yiru dibu tie yako nɔra nɔba nnɛ"
+    },
+    {
+        "path": "audios/yacouba/46y.wav",
+        "sentence": "ka nɛɛra wunɔbu ka nɔba nnɛ ka nɔra nɔba nnɛ"
+    },
+    {
+        "path": "audios/yacouba/4y.wav",
+        "sentence": "wɔkura nɔɔbu ka tia ba dabiasia wɔkura nɔɔbu ka nnɛ ya kua goobu ka wunɔbu ka nnɛ"
+    },
+    {
+        "path": "audios/yacouba/5y.wav",
+        "sentence": "nɔba tia ba dabiasia wɔkuru ya kua wata"
+    },
+    {
+        "path": "audios/yacouba/6y.wav",
+        "sentence": "tɛna ba dabiasia tɛna ka ita ya kua wunɔbu nɔba nnɛ ka wɛnɛ ka wɔkuru"
+    },
+    {
+        "path": "audios/yacouba/7y.wav",
+        "sentence": "yɛndu ba dabiasia yɛnda yiru ya kua gooba yiru ka weeru"
+    },
+    {
+        "path": "audios/yacouba/8y.wav",
+        "sentence": "weeru ba dabiasia werakuru ya kua nɔra yiru"
+    },
+    {
+        "path": "audios/yacouba/9y.wav",
+        "sentence": "wata ba dabiasia wɛnɛ ya kua nɔra nnɛ ka wunɔbu nɔba ita nɔra nnɛ"
+    }
+]

@@ -1,0 +1,72 @@
+{"carrier": "Le stock finit le ⟦D⟧ juillet ⟦Y⟧.", "domain": "commerce", "slot": "date", "length": "court"}
+{"carrier": "Le ⟦D⟧ mai ⟦Y⟧, payez tout.", "domain": "commerce", "slot": "date", "length": "court"}
+{"carrier": "Arrivage de pagnes le ⟦D⟧ décembre.", "domain": "commerce", "slot": "date", "length": "court"}
+{"carrier": "J'attends le nouveau stock de pagnes vers le ⟦D⟧ octobre à Dantokpa.", "domain": "commerce", "slot": "date", "length": "moyen"}
+{"carrier": "La cliente doit solder tout son crédit avant le ⟦D⟧ avril ⟦Y⟧.", "domain": "commerce", "slot": "date", "length": "moyen"}
+{"carrier": "Cette boutique de prêt-à-porter fera une grande promotion le ⟦D⟧ septembre ⟦Y⟧.", "domain": "commerce", "slot": "date", "length": "moyen"}
+{"carrier": "Le grossiste a promis de livrer les sacs de riz bientôt. La commande devrait arriver le ⟦D⟧ octobre ⟦Y⟧.", "domain": "commerce", "slot": "date", "length": "long"}
+{"carrier": "Ma nouvelle boutique au marché Dantokpa ouvrira ses portes le ⟦D⟧ décembre. Je dois encore finir d'installer les étagères pour les pagnes.", "domain": "commerce", "slot": "date", "length": "long"}
+{"carrier": "La dame qui vend le gari a dit que le prix va baisser. Elle attend sa livraison pour le ⟦D⟧ juillet ⟦Y⟧.", "domain": "commerce", "slot": "date", "length": "long"}
+{"carrier": "Le sac coûte cher ce ⟦D⟧ août.", "domain": "marche", "slot": "date", "length": "court"}
+{"carrier": "Prends cette mesure ⟦D⟧ septembre.", "domain": "marche", "slot": "date", "length": "court"}
+{"carrier": "Ce ⟦D⟧ mars ⟦Y⟧, remplis l'étal.", "domain": "marche", "slot": "date", "length": "court"}
+{"carrier": "Ce grossiste videra tout son stock de haricots le ⟦D⟧ mars ⟦Y⟧.", "domain": "marche", "slot": "date", "length": "moyen"}
+{"carrier": "Maman apporte ses mesures de riz au marché dès le ⟦D⟧ août.", "domain": "marche", "slot": "date", "length": "moyen"}
+{"carrier": "Les bonnes dames préparent les sacs de piment pour le ⟦D⟧ juin ⟦Y⟧.", "domain": "marche", "slot": "date", "length": "moyen"}
+{"carrier": "Le prix du tas de tomates a triplé sur l'étal de la vieille. Elle n'avait pas vu une telle hausse depuis le ⟦D⟧ mars ⟦Y⟧.", "domain": "marche", "slot": "date", "length": "long"}
+{"carrier": "Range bien ces dix sacs de charbon derrière la boutique. Le camion de livraison passera les chercher le ⟦D⟧ novembre.", "domain": "marche", "slot": "date", "length": "long"}
+{"carrier": "Cette bassine sert de mesure standard pour vendre le gari au détail. Le comité de gestion du marché l'a homologuée le ⟦D⟧ août ⟦Y⟧.", "domain": "marche", "slot": "date", "length": "long"}
+{"carrier": "On sème le maïs le ⟦D⟧ avril.", "domain": "agriculture", "slot": "date", "length": "court"}
+{"carrier": "Vendez le coton le ⟦D⟧ janvier ⟦Y⟧.", "domain": "agriculture", "slot": "date", "length": "court"}
+{"carrier": "Récoltez les ignames le ⟦D⟧ novembre.", "domain": "agriculture", "slot": "date", "length": "court"}
+{"carrier": "On va finir de récolter tout le maïs le ⟦D⟧ août prochain.", "domain": "agriculture", "slot": "date", "length": "moyen"}
+{"carrier": "Les semences pour l'igname seront mises en terre le ⟦D⟧ mars ⟦Y⟧.", "domain": "agriculture", "slot": "date", "length": "moyen"}
+{"carrier": "La foire au bétail de Parakou s'ouvrira le ⟦D⟧ décembre ⟦Y⟧.", "domain": "agriculture", "slot": "date", "length": "moyen"}
+{"carrier": "Le champ est prêt pour la grande saison. Nous prévoyons de mettre les semences de maïs en terre le ⟦D⟧ mai ⟦Y⟧.", "domain": "agriculture", "slot": "date", "length": "long"}
+{"carrier": "Les cossettes d'igname sèchent déjà sur le toit de la case. La coopérative passera ramasser les sacs le ⟦D⟧ janvier.", "domain": "agriculture", "slot": "date", "length": "long"}
+{"carrier": "Mon oncle a acheté de nouveaux géniteurs pour son élevage de porcs. La livraison au village est prévue pour le ⟦D⟧ septembre ⟦Y⟧.", "domain": "agriculture", "slot": "date", "length": "long"}
+{"carrier": "Paye ta tontine le ⟦D⟧ juillet.", "domain": "argent", "slot": "date", "length": "court"}
+{"carrier": "Ma monnaie arrive le ⟦D⟧ octobre.", "domain": "argent", "slot": "date", "length": "court"}
+{"carrier": "Solde ta dette le ⟦D⟧ août ⟦Y⟧.", "domain": "argent", "slot": "date", "length": "court"}
+{"carrier": "Le prix du gari a augmenté depuis le ⟦D⟧ avril ⟦Y⟧ au marché Dantokpa.", "domain": "argent", "slot": "date", "length": "moyen"}
+{"carrier": "Tu dois verser cet argent de tontine avant le ⟦D⟧ juillet sans faute.", "domain": "argent", "slot": "date", "length": "moyen"}
+{"carrier": "Je vais débloquer mon prêt à la banque le ⟦D⟧ décembre ⟦Y⟧ matin.", "domain": "argent", "slot": "date", "length": "moyen"}
+{"carrier": "Passe à la boutique pour régler ta dette le ⟦D⟧ mai ⟦Y⟧. Le gérant a dit qu'il ne fera plus de crédit à personne.", "domain": "argent", "slot": "date", "length": "long"}
+{"carrier": "On doit ramasser la tontine de ce mois le ⟦D⟧ août. C'est ton tour de prendre la totalité de la somme pour tes projets.", "domain": "argent", "slot": "date", "length": "long"}
+{"carrier": "Le prix du ciment a encore changé depuis le ⟦D⟧ décembre ⟦Y⟧. On ne peut plus avancer les travaux de la maison avec ce manque de monnaie.", "domain": "argent", "slot": "date", "length": "long"}
+{"carrier": "Je suis né le ⟦D⟧ octobre ⟦Y⟧.", "domain": "age", "slot": "date", "length": "court"}
+{"carrier": "Elle est née le ⟦D⟧ septembre.", "domain": "age", "slot": "date", "length": "court"}
+{"carrier": "C'est son anniversaire le ⟦D⟧ juin.", "domain": "age", "slot": "date", "length": "court"}
+{"carrier": "Toute la famille se réunit le ⟦D⟧ janvier pour fêter son bel anniversaire.", "domain": "age", "slot": "date", "length": "moyen"}
+{"carrier": "Maman dit toujours que je suis né le ⟦D⟧ mai ⟦Y⟧ à Porto-Novo.", "domain": "age", "slot": "date", "length": "moyen"}
+{"carrier": "Le petit frère deviendra enfin un homme majeur le ⟦D⟧ août ⟦Y⟧ prochain.", "domain": "age", "slot": "date", "length": "moyen"}
+{"carrier": "Mon petit frère fêtera son anniversaire le ⟦D⟧ octobre prochain. Toute la famille se réunira à Cotonou pour manger le riz gras.", "domain": "age", "slot": "date", "length": "long"}
+{"carrier": "Le vieux Kossi a pris sa retraite le ⟦D⟧ mai ⟦Y⟧. Il passe désormais ses journées à discuter tranquillement sous l'apatam du quartier.", "domain": "age", "slot": "date", "length": "long"}
+{"carrier": "Ma fille est née à la maternité de Porto-Novo le ⟦D⟧ août ⟦Y⟧. Elle a déjà bien grandi et elle fêtera bientôt sa première bougie.", "domain": "age", "slot": "date", "length": "long"}
+{"carrier": "Zémidjan réservé pour le ⟦D⟧ mars.", "domain": "transport", "slot": "date", "length": "court"}
+{"carrier": "Le taxi part le ⟦D⟧ juin ⟦Y⟧.", "domain": "transport", "slot": "date", "length": "court"}
+{"carrier": "Départ pour Cotonou le ⟦D⟧ août ⟦Y⟧.", "domain": "transport", "slot": "date", "length": "court"}
+{"carrier": "Le ⟦D⟧ mars ⟦Y⟧, j'ai négocié le prix du zémidjan pour traverser tout Cotonou.", "domain": "transport", "slot": "date", "length": "moyen"}
+{"carrier": "Ce taxi collectif partira avec plusieurs passagers le ⟦D⟧ juillet pour rejoindre la capitale.", "domain": "transport", "slot": "date", "length": "moyen"}
+{"carrier": "Nous prévoyons de parcourir cette longue distance le ⟦D⟧ octobre ⟦Y⟧ en voiture.", "domain": "transport", "slot": "date", "length": "moyen"}
+{"carrier": "Le conducteur de zémidjan m'a déposé au grand carrefour de Cotonou pour éviter les embouteillages. Il doit renouveler son gilet officiel le ⟦D⟧ août ⟦Y⟧.", "domain": "transport", "slot": "date", "length": "long"}
+{"carrier": "Le taxi pour Porto-Novo est déjà rempli de passagers pressés de partir avant la pluie. Le prix du trajet a été officiellement fixé le ⟦D⟧ mars.", "domain": "transport", "slot": "date", "length": "long"}
+{"carrier": "Nous avons parcouru une longue distance sous la chaleur accablante avant d'arriver à la gare routière. Mon cousin a commencé ce travail de chauffeur de bus le ⟦D⟧ novembre ⟦Y⟧.", "domain": "transport", "slot": "date", "length": "long"}
+{"carrier": "Rends tes cahiers le ⟦D⟧ mars.", "domain": "ecole", "slot": "date", "length": "court"}
+{"carrier": "Sortie des notes le ⟦D⟧ juillet ⟦Y⟧.", "domain": "ecole", "slot": "date", "length": "court"}
+{"carrier": "Vérifie ton effectif le ⟦D⟧ décembre ⟦Y⟧.", "domain": "ecole", "slot": "date", "length": "court"}
+{"carrier": "Le maître va afficher les notes de l'examen le ⟦D⟧ juillet ⟦Y⟧.", "domain": "ecole", "slot": "date", "length": "moyen"}
+{"carrier": "Nous devons acheter les nouveaux cahiers de classe le ⟦D⟧ octobre.", "domain": "ecole", "slot": "date", "length": "moyen"}
+{"carrier": "L'effectif de notre classe a beaucoup augmenté depuis le ⟦D⟧ janvier ⟦Y⟧.", "domain": "ecole", "slot": "date", "length": "moyen"}
+{"carrier": "Le maître a fini de corriger toutes nos copies de mathématiques. Les résultats définitifs seront affichés le ⟦D⟧ juillet ⟦Y⟧.", "domain": "ecole", "slot": "date", "length": "long"}
+{"carrier": "L'effectif de notre classe dépasse soixante élèves cette année. Les inscriptions ont pourtant commencé depuis le ⟦D⟧ septembre.", "domain": "ecole", "slot": "date", "length": "long"}
+{"carrier": "Mon père doit encore m'acheter des cahiers de cent pages et des stylos. La foire scolaire se termine le ⟦D⟧ octobre ⟦Y⟧.", "domain": "ecole", "slot": "date", "length": "long"}
+{"carrier": "On finit le riz le ⟦D⟧ juin.", "domain": "cuisine", "slot": "date", "length": "court"}
+{"carrier": "Ce ⟦D⟧ mai ⟦Y⟧ prépare la pâte.", "domain": "cuisine", "slot": "date", "length": "court"}
+{"carrier": "Achète du piment ⟦D⟧ décembre ⟦Y⟧.", "domain": "cuisine", "slot": "date", "length": "court"}
+{"carrier": "J'ai acheté plusieurs mesures de gari le ⟦D⟧ avril ⟦Y⟧ au marché de Dantokpa.", "domain": "cuisine", "slot": "date", "length": "moyen"}
+{"carrier": "Préparez votre pâte de maïs fermentée le ⟦D⟧ octobre pour nourrir toute la famille.", "domain": "cuisine", "slot": "date", "length": "moyen"}
+{"carrier": "Le ⟦D⟧ juillet ⟦Y⟧, nous préparerons enfin cette délicieuse igname pilée pour l'invité.", "domain": "cuisine", "slot": "date", "length": "moyen"}
+{"carrier": "Pense à acheter du fromage peul pour accompagner la friture ce soir. Le vendeur passera nous voir le ⟦D⟧ novembre ⟦Y⟧.", "domain": "cuisine", "slot": "date", "length": "long"}
+{"carrier": "Le ⟦D⟧ mars, la récolte de haricot arrive enfin au marché pour le atassi. Maman a déjà commencé à trier les graines.", "domain": "cuisine", "slot": "date", "length": "long"}
+{"carrier": "Verse assez d'huile rouge pour que la sauce de légumes soit bien brillante. La livraison des bidons est prévue pour le ⟦D⟧ juin ⟦Y⟧.", "domain": "cuisine", "slot": "date", "length": "long"}

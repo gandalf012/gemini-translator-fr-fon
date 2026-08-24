@@ -1,0 +1,814 @@
+{"int": 0, "fon": "", "fr": "zéro", "band": "0-20", "reversible": true}
+{"int": 1, "fon": "ɖokpó", "fr": "un", "band": "0-20", "reversible": true}
+{"int": 2, "fon": "we", "fr": "deux", "band": "0-20", "reversible": true}
+{"int": 3, "fon": "atɔn", "fr": "trois", "band": "0-20", "reversible": true}
+{"int": 4, "fon": "ɛnɛ", "fr": "quatre", "band": "0-20", "reversible": true}
+{"int": 5, "fon": "atɔ́ɔ́n", "fr": "cinq", "band": "0-20", "reversible": true}
+{"int": 6, "fon": "ayizɛ́n", "fr": "six", "band": "0-20", "reversible": true}
+{"int": 7, "fon": "tɛ́nwe", "fr": "sept", "band": "0-20", "reversible": true}
+{"int": 8, "fon": "tántɔn", "fr": "huit", "band": "0-20", "reversible": true}
+{"int": 9, "fon": "tɛ́nnɛ", "fr": "neuf", "band": "0-20", "reversible": true}
+{"int": 10, "fon": "wǒ", "fr": "dix", "band": "0-20", "reversible": true}
+{"int": 11, "fon": "wǒ-ɖokpó", "fr": "onze", "band": "0-20", "reversible": true}
+{"int": 12, "fon": "wěwe", "fr": "douze", "band": "0-20", "reversible": true}
+{"int": 13, "fon": "wǎtɔn", "fr": "treize", "band": "0-20", "reversible": true}
+{"int": 14, "fon": "wɛnɛ", "fr": "quatorze", "band": "0-20", "reversible": true}
+{"int": 15, "fon": "afɔtɔn", "fr": "quinze", "band": "0-20", "reversible": true}
+{"int": 16, "fon": "afɔtɔn ɖokpó", "fr": "seize", "band": "0-20", "reversible": true}
+{"int": 17, "fon": "afɔtɔn we", "fr": "dix-sept", "band": "0-20", "reversible": true}
+{"int": 18, "fon": "afɔtɔn atɔn", "fr": "dix-huit", "band": "0-20", "reversible": true}
+{"int": 19, "fon": "afɔtɔn ɛnɛ", "fr": "dix-neuf", "band": "0-20", "reversible": true}
+{"int": 20, "fon": "ko", "fr": "vingt", "band": "0-20", "reversible": true}
+{"int": 21, "fon": "ko ɖokpó", "fr": "vingt et un", "band": "21-99", "reversible": true}
+{"int": 22, "fon": "ko we", "fr": "vingt-deux", "band": "21-99", "reversible": true}
+{"int": 23, "fon": "ko atɔn", "fr": "vingt-trois", "band": "21-99", "reversible": true}
+{"int": 24, "fon": "ko ɛnɛ", "fr": "vingt-quatre", "band": "21-99", "reversible": true}
+{"int": 25, "fon": "koatɔ́n", "fr": "vingt-cinq", "band": "21-99", "reversible": true}
+{"int": 26, "fon": "koatɔ́n ɖokpó", "fr": "vingt-six", "band": "21-99", "reversible": true}
+{"int": 27, "fon": "koatɔ́n we", "fr": "vingt-sept", "band": "21-99", "reversible": true}
+{"int": 28, "fon": "koatɔ́n atɔn", "fr": "vingt-huit", "band": "21-99", "reversible": true}
+{"int": 29, "fon": "koatɔ́n ɛnɛ", "fr": "vingt-neuf", "band": "21-99", "reversible": true}
+{"int": 30, "fon": "gban", "fr": "trente", "band": "21-99", "reversible": true}
+{"int": 31, "fon": "gban ɖokpó", "fr": "trente et un", "band": "21-99", "reversible": true}
+{"int": 32, "fon": "gban we", "fr": "trente-deux", "band": "21-99", "reversible": true}
+{"int": 33, "fon": "gban atɔn", "fr": "trente-trois", "band": "21-99", "reversible": true}
+{"int": 34, "fon": "gban ɛnɛ", "fr": "trente-quatre", "band": "21-99", "reversible": true}
+{"int": 35, "fon": "gbantɔ́n", "fr": "trente-cinq", "band": "21-99", "reversible": true}
+{"int": 36, "fon": "gbantɔ́n ɖokpó", "fr": "trente-six", "band": "21-99", "reversible": true}
+{"int": 37, "fon": "gbantɔ́n we", "fr": "trente-sept", "band": "21-99", "reversible": true}
+{"int": 38, "fon": "gbantɔ́n atɔn", "fr": "trente-huit", "band": "21-99", "reversible": true}
+{"int": 39, "fon": "gbantɔ́n ɛnɛ", "fr": "trente-neuf", "band": "21-99", "reversible": true}
+{"int": 40, "fon": "kanɖé", "fr": "quarante", "band": "21-99", "reversible": true}
+{"int": 41, "fon": "kanɖé ɖokpó", "fr": "quarante et un", "band": "21-99", "reversible": true}
+{"int": 42, "fon": "kanɖé we", "fr": "quarante-deux", "band": "21-99", "reversible": true}
+{"int": 43, "fon": "kanɖé atɔn", "fr": "quarante-trois", "band": "21-99", "reversible": true}
+{"int": 44, "fon": "kanɖé ɛnɛ", "fr": "quarante-quatre", "band": "21-99", "reversible": true}
+{"int": 45, "fon": "kanɖé atɔ́ɔ́n", "fr": "quarante-cinq", "band": "21-99", "reversible": true}
+{"int": 46, "fon": "kanɖé ayizɛ́n", "fr": "quarante-six", "band": "21-99", "reversible": true}
+{"int": 47, "fon": "kanɖé tɛ́nwe", "fr": "quarante-sept", "band": "21-99", "reversible": true}
+{"int": 48, "fon": "kanɖé tántɔn", "fr": "quarante-huit", "band": "21-99", "reversible": true}
+{"int": 49, "fon": "kanɖé tɛ́nnɛ", "fr": "quarante-neuf", "band": "21-99", "reversible": true}
+{"int": 50, "fon": "kanɖé wǒ", "fr": "cinquante", "band": "21-99", "reversible": true}
+{"int": 51, "fon": "kanɖé wǒ-ɖokpó", "fr": "cinquante et un", "band": "21-99", "reversible": true}
+{"int": 52, "fon": "kanɖé wěwe", "fr": "cinquante-deux", "band": "21-99", "reversible": true}
+{"int": 53, "fon": "kanɖé wǎtɔn", "fr": "cinquante-trois", "band": "21-99", "reversible": true}
+{"int": 54, "fon": "kanɖé wɛnɛ", "fr": "cinquante-quatre", "band": "21-99", "reversible": true}
+{"int": 55, "fon": "kanɖé afɔtɔn", "fr": "cinquante-cinq", "band": "21-99", "reversible": true}
+{"int": 56, "fon": "kanɖé afɔtɔn ɖokpó", "fr": "cinquante-six", "band": "21-99", "reversible": true}
+{"int": 57, "fon": "kanɖé afɔtɔn we", "fr": "cinquante-sept", "band": "21-99", "reversible": true}
+{"int": 58, "fon": "kanɖé afɔtɔn atɔn", "fr": "cinquante-huit", "band": "21-99", "reversible": true}
+{"int": 59, "fon": "kanɖé afɔtɔn ɛnɛ", "fr": "cinquante-neuf", "band": "21-99", "reversible": true}
+{"int": 60, "fon": "kanɖé ko", "fr": "soixante", "band": "21-99", "reversible": true}
+{"int": 61, "fon": "kanɖé ko ɖokpó", "fr": "soixante et un", "band": "21-99", "reversible": true}
+{"int": 62, "fon": "kanɖé ko we", "fr": "soixante-deux", "band": "21-99", "reversible": true}
+{"int": 63, "fon": "kanɖé ko atɔn", "fr": "soixante-trois", "band": "21-99", "reversible": true}
+{"int": 64, "fon": "kanɖé ko ɛnɛ", "fr": "soixante-quatre", "band": "21-99", "reversible": true}
+{"int": 65, "fon": "kanɖé koatɔ́n", "fr": "soixante-cinq", "band": "21-99", "reversible": true}
+{"int": 66, "fon": "kanɖé koatɔ́n ɖokpó", "fr": "soixante-six", "band": "21-99", "reversible": true}
+{"int": 67, "fon": "kanɖé koatɔ́n we", "fr": "soixante-sept", "band": "21-99", "reversible": true}
+{"int": 68, "fon": "kanɖé koatɔ́n atɔn", "fr": "soixante-huit", "band": "21-99", "reversible": true}
+{"int": 69, "fon": "kanɖé koatɔ́n ɛnɛ", "fr": "soixante-neuf", "band": "21-99", "reversible": true}
+{"int": 70, "fon": "kanɖé gban", "fr": "soixante-dix", "band": "21-99", "reversible": true}
+{"int": 71, "fon": "kanɖé gban ɖokpó", "fr": "soixante et onze", "band": "21-99", "reversible": true}
+{"int": 72, "fon": "kanɖé gban we", "fr": "soixante-douze", "band": "21-99", "reversible": true}
+{"int": 73, "fon": "kanɖé gban atɔn", "fr": "soixante-treize", "band": "21-99", "reversible": true}
+{"int": 74, "fon": "kanɖé gban ɛnɛ", "fr": "soixante-quatorze", "band": "21-99", "reversible": true}
+{"int": 75, "fon": "kanɖé gbantɔ́n", "fr": "soixante-quinze", "band": "21-99", "reversible": true}
+{"int": 76, "fon": "kanɖé gbantɔ́n ɖokpó", "fr": "soixante-seize", "band": "21-99", "reversible": true}
+{"int": 77, "fon": "kanɖé gbantɔ́n we", "fr": "soixante-dix-sept", "band": "21-99", "reversible": true}
+{"int": 78, "fon": "kanɖé gbantɔ́n atɔn", "fr": "soixante-dix-huit", "band": "21-99", "reversible": true}
+{"int": 79, "fon": "kanɖé gbantɔ́n ɛnɛ", "fr": "soixante-dix-neuf", "band": "21-99", "reversible": true}
+{"int": 80, "fon": "kanwe", "fr": "quatre-vingts", "band": "21-99", "reversible": true}
+{"int": 81, "fon": "kanwe ɖokpó", "fr": "quatre-vingt-un", "band": "21-99", "reversible": true}
+{"int": 82, "fon": "kanwe we", "fr": "quatre-vingt-deux", "band": "21-99", "reversible": true}
+{"int": 83, "fon": "kanwe atɔn", "fr": "quatre-vingt-trois", "band": "21-99", "reversible": true}
+{"int": 84, "fon": "kanwe ɛnɛ", "fr": "quatre-vingt-quatre", "band": "21-99", "reversible": true}
+{"int": 85, "fon": "kanwe atɔ́ɔ́n", "fr": "quatre-vingt-cinq", "band": "21-99", "reversible": true}
+{"int": 86, "fon": "kanwe ayizɛ́n", "fr": "quatre-vingt-six", "band": "21-99", "reversible": true}
+{"int": 87, "fon": "kanwe tɛ́nwe", "fr": "quatre-vingt-sept", "band": "21-99", "reversible": true}
+{"int": 88, "fon": "kanwe tántɔn", "fr": "quatre-vingt-huit", "band": "21-99", "reversible": true}
+{"int": 89, "fon": "kanwe tɛ́nnɛ", "fr": "quatre-vingt-neuf", "band": "21-99", "reversible": true}
+{"int": 90, "fon": "kanwe wǒ", "fr": "quatre-vingt-dix", "band": "21-99", "reversible": true}
+{"int": 91, "fon": "kanwe wǒ-ɖokpó", "fr": "quatre-vingt-onze", "band": "21-99", "reversible": true}
+{"int": 92, "fon": "kanwe wěwe", "fr": "quatre-vingt-douze", "band": "21-99", "reversible": true}
+{"int": 93, "fon": "kanwe wǎtɔn", "fr": "quatre-vingt-treize", "band": "21-99", "reversible": true}
+{"int": 94, "fon": "kanwe wɛnɛ", "fr": "quatre-vingt-quatorze", "band": "21-99", "reversible": true}
+{"int": 95, "fon": "kanwe afɔtɔn", "fr": "quatre-vingt-quinze", "band": "21-99", "reversible": true}
+{"int": 96, "fon": "kanwe afɔtɔn ɖokpó", "fr": "quatre-vingt-seize", "band": "21-99", "reversible": true}
+{"int": 97, "fon": "kanwe afɔtɔn we", "fr": "quatre-vingt-dix-sept", "band": "21-99", "reversible": true}
+{"int": 98, "fon": "kanwe afɔtɔn atɔn", "fr": "quatre-vingt-dix-huit", "band": "21-99", "reversible": true}
+{"int": 99, "fon": "kanwe afɔtɔn ɛnɛ", "fr": "quatre-vingt-dix-neuf", "band": "21-99", "reversible": true}
+{"int": 103, "fon": "kanwe ko atɔn", "fr": "cent trois", "band": "100-999", "reversible": true}
+{"int": 111, "fon": "kanwe gban ɖokpó", "fr": "cent onze", "band": "100-999", "reversible": true}
+{"int": 119, "fon": "kanwe gbantɔ́n ɛnɛ", "fr": "cent dix-neuf", "band": "100-999", "reversible": true}
+{"int": 120, "fon": "kantɔn", "fr": "cent vingt", "band": "100-999", "reversible": true}
+{"int": 121, "fon": "kantɔn ɖokpó", "fr": "cent vingt et un", "band": "100-999", "reversible": true}
+{"int": 125, "fon": "kantɔn atɔ́ɔ́n", "fr": "cent vingt-cinq", "band": "100-999", "reversible": true}
+{"int": 130, "fon": "kantɔn wǒ", "fr": "cent trente", "band": "100-999", "reversible": true}
+{"int": 137, "fon": "kantɔn afɔtɔn we", "fr": "cent trente-sept", "band": "100-999", "reversible": true}
+{"int": 143, "fon": "kantɔn ko atɔn", "fr": "cent quarante-trois", "band": "100-999", "reversible": true}
+{"int": 148, "fon": "kantɔn koatɔ́n atɔn", "fr": "cent quarante-huit", "band": "100-999", "reversible": true}
+{"int": 159, "fon": "kantɔn gbantɔ́n ɛnɛ", "fr": "cent cinquante-neuf", "band": "100-999", "reversible": true}
+{"int": 160, "fon": "kɛnnɛ", "fr": "cent soixante", "band": "100-999", "reversible": true}
+{"int": 161, "fon": "kɛnnɛ ɖokpó", "fr": "cent soixante et un", "band": "100-999", "reversible": true}
+{"int": 165, "fon": "kɛnnɛ atɔ́ɔ́n", "fr": "cent soixante-cinq", "band": "100-999", "reversible": true}
+{"int": 170, "fon": "kɛnnɛ wǒ", "fr": "cent soixante-dix", "band": "100-999", "reversible": true}
+{"int": 177, "fon": "kɛnnɛ afɔtɔn we", "fr": "cent soixante-dix-sept", "band": "100-999", "reversible": true}
+{"int": 183, "fon": "kɛnnɛ ko atɔn", "fr": "cent quatre-vingt-trois", "band": "100-999", "reversible": true}
+{"int": 193, "fon": "kɛnnɛ gban atɔn", "fr": "cent quatre-vingt-treize", "band": "100-999", "reversible": true}
+{"int": 199, "fon": "kɛnnɛ gbantɔ́n ɛnɛ", "fr": "cent quatre-vingt-dix-neuf", "band": "100-999", "reversible": true}
+{"int": 200, "fon": "afɔɖé", "fr": "deux cents", "band": "100-999", "reversible": true}
+{"int": 201, "fon": "afɔɖé ɖokpó", "fr": "deux cent un", "band": "100-999", "reversible": true}
+{"int": 205, "fon": "afɔɖé atɔ́ɔ́n", "fr": "deux cent cinq", "band": "100-999", "reversible": true}
+{"int": 208, "fon": "afɔɖé tántɔn", "fr": "deux cent huit", "band": "100-999", "reversible": true}
+{"int": 210, "fon": "afɔɖé wǒ", "fr": "deux cent dix", "band": "100-999", "reversible": true}
+{"int": 212, "fon": "afɔɖé wěwe", "fr": "deux cent douze", "band": "100-999", "reversible": true}
+{"int": 214, "fon": "afɔɖé wɛnɛ", "fr": "deux cent quatorze", "band": "100-999", "reversible": true}
+{"int": 217, "fon": "afɔɖé afɔtɔn we", "fr": "deux cent dix-sept", "band": "100-999", "reversible": true}
+{"int": 223, "fon": "afɔɖé ko atɔn", "fr": "deux cent vingt-trois", "band": "100-999", "reversible": true}
+{"int": 241, "fon": "afɔɖé kanɖé ɖokpó", "fr": "deux cent quarante et un", "band": "100-999", "reversible": true}
+{"int": 242, "fon": "afɔɖé kanɖé we", "fr": "deux cent quarante-deux", "band": "100-999", "reversible": true}
+{"int": 246, "fon": "afɔɖé kanɖé ayizɛ́n", "fr": "deux cent quarante-six", "band": "100-999", "reversible": true}
+{"int": 256, "fon": "afɔɖé kanɖé afɔtɔn ɖokpó", "fr": "deux cent cinquante-six", "band": "100-999", "reversible": true}
+{"int": 261, "fon": "afɔɖé kanɖé ko ɖokpó", "fr": "deux cent soixante et un", "band": "100-999", "reversible": true}
+{"int": 263, "fon": "afɔɖé kanɖé ko atɔn", "fr": "deux cent soixante-trois", "band": "100-999", "reversible": true}
+{"int": 282, "fon": "afɔɖé kanwe we", "fr": "deux cent quatre-vingt-deux", "band": "100-999", "reversible": true}
+{"int": 317, "fon": "afɔɖé kanwe gbantɔ́n we", "fr": "trois cent dix-sept", "band": "100-999", "reversible": true}
+{"int": 324, "fon": "afɔɖé kantɔn ɛnɛ", "fr": "trois cent vingt-quatre", "band": "100-999", "reversible": true}
+{"int": 352, "fon": "afɔɖé kantɔn gban we", "fr": "trois cent cinquante-deux", "band": "100-999", "reversible": true}
+{"int": 357, "fon": "afɔɖé kantɔn gbantɔ́n we", "fr": "trois cent cinquante-sept", "band": "100-999", "reversible": true}
+{"int": 369, "fon": "afɔɖé kɛnnɛ tɛ́nnɛ", "fr": "trois cent soixante-neuf", "band": "100-999", "reversible": true}
+{"int": 371, "fon": "afɔɖé kɛnnɛ wǒ-ɖokpó", "fr": "trois cent soixante et onze", "band": "100-999", "reversible": true}
+{"int": 373, "fon": "afɔɖé kɛnnɛ wǎtɔn", "fr": "trois cent soixante-treize", "band": "100-999", "reversible": true}
+{"int": 399, "fon": "afɔɖé kɛnnɛ gbantɔ́n ɛnɛ", "fr": "trois cent quatre-vingt-dix-neuf", "band": "100-999", "reversible": true}
+{"int": 400, "fon": "afɔwe", "fr": "quatre cents", "band": "100-999", "reversible": true}
+{"int": 401, "fon": "afɔwe ɖokpó", "fr": "quatre cent un", "band": "100-999", "reversible": true}
+{"int": 405, "fon": "afɔwe atɔ́ɔ́n", "fr": "quatre cent cinq", "band": "100-999", "reversible": true}
+{"int": 410, "fon": "afɔwe wǒ", "fr": "quatre cent dix", "band": "100-999", "reversible": true}
+{"int": 417, "fon": "afɔwe afɔtɔn we", "fr": "quatre cent dix-sept", "band": "100-999", "reversible": true}
+{"int": 422, "fon": "afɔwe ko we", "fr": "quatre cent vingt-deux", "band": "100-999", "reversible": true}
+{"int": 423, "fon": "afɔwe ko atɔn", "fr": "quatre cent vingt-trois", "band": "100-999", "reversible": true}
+{"int": 448, "fon": "afɔwe kanɖé tántɔn", "fr": "quatre cent quarante-huit", "band": "100-999", "reversible": true}
+{"int": 470, "fon": "afɔwe kanɖé gban", "fr": "quatre cent soixante-dix", "band": "100-999", "reversible": true}
+{"int": 490, "fon": "afɔwe kanwe wǒ", "fr": "quatre cent quatre-vingt-dix", "band": "100-999", "reversible": true}
+{"int": 494, "fon": "afɔwe kanwe wɛnɛ", "fr": "quatre cent quatre-vingt-quatorze", "band": "100-999", "reversible": true}
+{"int": 505, "fon": "afɔwe kanwe koatɔ́n", "fr": "cinq cent cinq", "band": "100-999", "reversible": true}
+{"int": 508, "fon": "afɔwe kanwe koatɔ́n atɔn", "fr": "cinq cent huit", "band": "100-999", "reversible": true}
+{"int": 532, "fon": "afɔwe kantɔn wěwe", "fr": "cinq cent trente-deux", "band": "100-999", "reversible": true}
+{"int": 538, "fon": "afɔwe kantɔn afɔtɔn atɔn", "fr": "cinq cent trente-huit", "band": "100-999", "reversible": true}
+{"int": 545, "fon": "afɔwe kantɔn koatɔ́n", "fr": "cinq cent quarante-cinq", "band": "100-999", "reversible": true}
+{"int": 564, "fon": "afɔwe kɛnnɛ ɛnɛ", "fr": "cinq cent soixante-quatre", "band": "100-999", "reversible": true}
+{"int": 569, "fon": "afɔwe kɛnnɛ tɛ́nnɛ", "fr": "cinq cent soixante-neuf", "band": "100-999", "reversible": true}
+{"int": 579, "fon": "afɔwe kɛnnɛ afɔtɔn ɛnɛ", "fr": "cinq cent soixante-dix-neuf", "band": "100-999", "reversible": true}
+{"int": 599, "fon": "afɔwe kɛnnɛ gbantɔ́n ɛnɛ", "fr": "cinq cent quatre-vingt-dix-neuf", "band": "100-999", "reversible": true}
+{"int": 600, "fon": "nǔwɔntɔn", "fr": "six cents", "band": "100-999", "reversible": true}
+{"int": 601, "fon": "nǔwɔntɔn ɖokpó", "fr": "six cent un", "band": "100-999", "reversible": true}
+{"int": 605, "fon": "nǔwɔntɔn atɔ́ɔ́n", "fr": "six cent cinq", "band": "100-999", "reversible": true}
+{"int": 610, "fon": "nǔwɔntɔn wǒ", "fr": "six cent dix", "band": "100-999", "reversible": true}
+{"int": 611, "fon": "nǔwɔntɔn wǒ-ɖokpó", "fr": "six cent onze", "band": "100-999", "reversible": true}
+{"int": 612, "fon": "nǔwɔntɔn wěwe", "fr": "six cent douze", "band": "100-999", "reversible": true}
+{"int": 617, "fon": "nǔwɔntɔn afɔtɔn we", "fr": "six cent dix-sept", "band": "100-999", "reversible": true}
+{"int": 619, "fon": "nǔwɔntɔn afɔtɔn ɛnɛ", "fr": "six cent dix-neuf", "band": "100-999", "reversible": true}
+{"int": 621, "fon": "nǔwɔntɔn ko ɖokpó", "fr": "six cent vingt et un", "band": "100-999", "reversible": true}
+{"int": 623, "fon": "nǔwɔntɔn ko atɔn", "fr": "six cent vingt-trois", "band": "100-999", "reversible": true}
+{"int": 641, "fon": "nǔwɔntɔn kanɖé ɖokpó", "fr": "six cent quarante et un", "band": "100-999", "reversible": true}
+{"int": 649, "fon": "nǔwɔntɔn kanɖé tɛ́nnɛ", "fr": "six cent quarante-neuf", "band": "100-999", "reversible": true}
+{"int": 651, "fon": "nǔwɔntɔn kanɖé wǒ-ɖokpó", "fr": "six cent cinquante et un", "band": "100-999", "reversible": true}
+{"int": 666, "fon": "nǔwɔntɔn kanɖé koatɔ́n ɖokpó", "fr": "six cent soixante-six", "band": "100-999", "reversible": true}
+{"int": 674, "fon": "nǔwɔntɔn kanɖé gban ɛnɛ", "fr": "six cent soixante-quatorze", "band": "100-999", "reversible": true}
+{"int": 680, "fon": "nǔwɔntɔn kanwe", "fr": "six cent quatre-vingts", "band": "100-999", "reversible": true}
+{"int": 697, "fon": "nǔwɔntɔn kanwe afɔtɔn we", "fr": "six cent quatre-vingt-dix-sept", "band": "100-999", "reversible": true}
+{"int": 698, "fon": "nǔwɔntɔn kanwe afɔtɔn atɔn", "fr": "six cent quatre-vingt-dix-huit", "band": "100-999", "reversible": true}
+{"int": 710, "fon": "nǔwɔntɔn kanwe gban", "fr": "sept cent dix", "band": "100-999", "reversible": true}
+{"int": 740, "fon": "nǔwɔntɔn kantɔn ko", "fr": "sept cent quarante", "band": "100-999", "reversible": true}
+{"int": 742, "fon": "nǔwɔntɔn kantɔn ko we", "fr": "sept cent quarante-deux", "band": "100-999", "reversible": true}
+{"int": 754, "fon": "nǔwɔntɔn kantɔn gban ɛnɛ", "fr": "sept cent cinquante-quatre", "band": "100-999", "reversible": true}
+{"int": 756, "fon": "nǔwɔntɔn kantɔn gbantɔ́n ɖokpó", "fr": "sept cent cinquante-six", "band": "100-999", "reversible": true}
+{"int": 758, "fon": "nǔwɔntɔn kantɔn gbantɔ́n atɔn", "fr": "sept cent cinquante-huit", "band": "100-999", "reversible": true}
+{"int": 771, "fon": "nǔwɔntɔn kɛnnɛ wǒ-ɖokpó", "fr": "sept cent soixante et onze", "band": "100-999", "reversible": true}
+{"int": 796, "fon": "nǔwɔntɔn kɛnnɛ gbantɔ́n ɖokpó", "fr": "sept cent quatre-vingt-seize", "band": "100-999", "reversible": true}
+{"int": 798, "fon": "nǔwɔntɔn kɛnnɛ gbantɔ́n atɔn", "fr": "sept cent quatre-vingt-dix-huit", "band": "100-999", "reversible": true}
+{"int": 799, "fon": "nǔwɔntɔn kɛnnɛ gbantɔ́n ɛnɛ", "fr": "sept cent quatre-vingt-dix-neuf", "band": "100-999", "reversible": true}
+{"int": 800, "fon": "afɛnɛ", "fr": "huit cents", "band": "100-999", "reversible": true}
+{"int": 801, "fon": "afɛnɛ ɖokpó", "fr": "huit cent un", "band": "100-999", "reversible": true}
+{"int": 805, "fon": "afɛnɛ atɔ́ɔ́n", "fr": "huit cent cinq", "band": "100-999", "reversible": true}
+{"int": 810, "fon": "afɛnɛ wǒ", "fr": "huit cent dix", "band": "100-999", "reversible": true}
+{"int": 817, "fon": "afɛnɛ afɔtɔn we", "fr": "huit cent dix-sept", "band": "100-999", "reversible": true}
+{"int": 823, "fon": "afɛnɛ ko atɔn", "fr": "huit cent vingt-trois", "band": "100-999", "reversible": true}
+{"int": 835, "fon": "afɛnɛ gbantɔ́n", "fr": "huit cent trente-cinq", "band": "100-999", "reversible": true}
+{"int": 836, "fon": "afɛnɛ gbantɔ́n ɖokpó", "fr": "huit cent trente-six", "band": "100-999", "reversible": true}
+{"int": 838, "fon": "afɛnɛ gbantɔ́n atɔn", "fr": "huit cent trente-huit", "band": "100-999", "reversible": true}
+{"int": 839, "fon": "afɛnɛ gbantɔ́n ɛnɛ", "fr": "huit cent trente-neuf", "band": "100-999", "reversible": true}
+{"int": 862, "fon": "afɛnɛ kanɖé ko we", "fr": "huit cent soixante-deux", "band": "100-999", "reversible": true}
+{"int": 864, "fon": "afɛnɛ kanɖé ko ɛnɛ", "fr": "huit cent soixante-quatre", "band": "100-999", "reversible": true}
+{"int": 868, "fon": "afɛnɛ kanɖé koatɔ́n atɔn", "fr": "huit cent soixante-huit", "band": "100-999", "reversible": true}
+{"int": 873, "fon": "afɛnɛ kanɖé gban atɔn", "fr": "huit cent soixante-treize", "band": "100-999", "reversible": true}
+{"int": 880, "fon": "afɛnɛ kanwe", "fr": "huit cent quatre-vingts", "band": "100-999", "reversible": true}
+{"int": 887, "fon": "afɛnɛ kanwe tɛ́nwe", "fr": "huit cent quatre-vingt-sept", "band": "100-999", "reversible": true}
+{"int": 911, "fon": "afɛnɛ kanwe gban ɖokpó", "fr": "neuf cent onze", "band": "100-999", "reversible": true}
+{"int": 961, "fon": "afɛnɛ kɛnnɛ ɖokpó", "fr": "neuf cent soixante et un", "band": "100-999", "reversible": true}
+{"int": 981, "fon": "afɛnɛ kɛnnɛ ko ɖokpó", "fr": "neuf cent quatre-vingt-un", "band": "100-999", "reversible": true}
+{"int": 991, "fon": "afɛnɛ kɛnnɛ gban ɖokpó", "fr": "neuf cent quatre-vingt-onze", "band": "100-999", "reversible": true}
+{"int": 996, "fon": "afɛnɛ kɛnnɛ gbantɔ́n ɖokpó", "fr": "neuf cent quatre-vingt-seize", "band": "100-999", "reversible": true}
+{"int": 997, "fon": "afɛnɛ kɛnnɛ gbantɔ́n we", "fr": "neuf cent quatre-vingt-dix-sept", "band": "100-999", "reversible": true}
+{"int": 999, "fon": "afɛnɛ kɛnnɛ gbantɔ́n ɛnɛ", "fr": "neuf cent quatre-vingt-dix-neuf", "band": "100-999", "reversible": true}
+{"int": 1000, "fon": "afatɔ́n", "fr": "mille", "band": "1k-9k", "reversible": true}
+{"int": 1001, "fon": "afatɔ́n ɖokpó", "fr": "mille un", "band": "1k-9k", "reversible": true}
+{"int": 1009, "fon": "afatɔ́n tɛ́nnɛ", "fr": "mille neuf", "band": "1k-9k", "reversible": true}
+{"int": 1117, "fon": "afatɔ́n kanwe gbantɔ́n we", "fr": "mille cent dix-sept", "band": "1k-9k", "reversible": true}
+{"int": 1199, "fon": "afatɔ́n kɛnnɛ gbantɔ́n ɛnɛ", "fr": "mille cent quatre-vingt-dix-neuf", "band": "1k-9k", "reversible": true}
+{"int": 1200, "fon": "afayizɛ́n", "fr": "mille deux cents", "band": "1k-9k", "reversible": true}
+{"int": 1201, "fon": "afayizɛ́n ɖokpó", "fr": "mille deux cent un", "band": "1k-9k", "reversible": true}
+{"int": 1241, "fon": "afayizɛ́n kanɖé ɖokpó", "fr": "mille deux cent quarante et un", "band": "1k-9k", "reversible": true}
+{"int": 1319, "fon": "afayizɛ́n kanwe gbantɔ́n ɛnɛ", "fr": "mille trois cent dix-neuf", "band": "1k-9k", "reversible": true}
+{"int": 1344, "fon": "afayizɛ́n kantɔn ko ɛnɛ", "fr": "mille trois cent quarante-quatre", "band": "1k-9k", "reversible": true}
+{"int": 1399, "fon": "afayizɛ́n kɛnnɛ gbantɔ́n ɛnɛ", "fr": "mille trois cent quatre-vingt-dix-neuf", "band": "1k-9k", "reversible": true}
+{"int": 1400, "fon": "afɔtɛ́nwe", "fr": "mille quatre cents", "band": "1k-9k", "reversible": true}
+{"int": 1401, "fon": "afɔtɛ́nwe ɖokpó", "fr": "mille quatre cent un", "band": "1k-9k", "reversible": true}
+{"int": 1514, "fon": "afɔtɛ́nwe kanwe gban ɛnɛ", "fr": "mille cinq cent quatorze", "band": "1k-9k", "reversible": true}
+{"int": 1599, "fon": "afɔtɛ́nwe kɛnnɛ gbantɔ́n ɛnɛ", "fr": "mille cinq cent quatre-vingt-dix-neuf", "band": "1k-9k", "reversible": true}
+{"int": 1600, "fon": "afɔtántɔn", "fr": "mille six cents", "band": "1k-9k", "reversible": true}
+{"int": 1601, "fon": "afɔtántɔn ɖokpó", "fr": "mille six cent un", "band": "1k-9k", "reversible": true}
+{"int": 1799, "fon": "afɔtántɔn kɛnnɛ gbantɔ́n ɛnɛ", "fr": "mille sept cent quatre-vingt-dix-neuf", "band": "1k-9k", "reversible": true}
+{"int": 1800, "fon": "afɔtɛ́nnɛ", "fr": "mille huit cents", "band": "1k-9k", "reversible": true}
+{"int": 1801, "fon": "afɔtɛ́nnɛ ɖokpó", "fr": "mille huit cent un", "band": "1k-9k", "reversible": true}
+{"int": 1828, "fon": "afɔtɛ́nnɛ koatɔ́n atɔn", "fr": "mille huit cent vingt-huit", "band": "1k-9k", "reversible": true}
+{"int": 1887, "fon": "afɔtɛ́nnɛ kanwe tɛ́nwe", "fr": "mille huit cent quatre-vingt-sept", "band": "1k-9k", "reversible": true}
+{"int": 1949, "fon": "afɔtɛ́nnɛ kantɔn koatɔ́n ɛnɛ", "fr": "mille neuf cent quarante-neuf", "band": "1k-9k", "reversible": true}
+{"int": 1964, "fon": "afɔtɛ́nnɛ kɛnnɛ ɛnɛ", "fr": "mille neuf cent soixante-quatre", "band": "1k-9k", "reversible": true}
+{"int": 1993, "fon": "afɔtɛ́nnɛ kɛnnɛ gban atɔn", "fr": "mille neuf cent quatre-vingt-treize", "band": "1k-9k", "reversible": true}
+{"int": 1999, "fon": "afɔtɛ́nnɛ kɛnnɛ gbantɔ́n ɛnɛ", "fr": "mille neuf cent quatre-vingt-dix-neuf", "band": "1k-9k", "reversible": true}
+{"int": 2000, "fon": "afɔwó", "fr": "deux mille", "band": "1k-9k", "reversible": true}
+{"int": 2001, "fon": "afɔwó ɖokpó", "fr": "deux mille un", "band": "1k-9k", "reversible": true}
+{"int": 2049, "fon": "afɔwó kanɖé tɛ́nnɛ", "fr": "deux mille quarante-neuf", "band": "1k-9k", "reversible": true}
+{"int": 2104, "fon": "afɔwó kanwe ko ɛnɛ", "fr": "deux mille cent quatre", "band": "1k-9k", "reversible": true}
+{"int": 2133, "fon": "afɔwó kantɔn wǎtɔn", "fr": "deux mille cent trente-trois", "band": "1k-9k", "reversible": true}
+{"int": 2160, "fon": "afɔwó kɛnnɛ", "fr": "deux mille cent soixante", "band": "1k-9k", "reversible": true}
+{"int": 2163, "fon": "afɔwó kɛnnɛ atɔn", "fr": "deux mille cent soixante-trois", "band": "1k-9k", "reversible": true}
+{"int": 2235, "fon": "afɔwó afɔɖé gbantɔ́n", "fr": "deux mille deux cent trente-cinq", "band": "1k-9k", "reversible": true}
+{"int": 2290, "fon": "afɔwó afɔɖé kanwe wǒ", "fr": "deux mille deux cent quatre-vingt-dix", "band": "1k-9k", "reversible": true}
+{"int": 2403, "fon": "afɔwó afɔwe atɔn", "fr": "deux mille quatre cent trois", "band": "1k-9k", "reversible": true}
+{"int": 2528, "fon": "afɔwó afɔwe kantɔn tántɔn", "fr": "deux mille cinq cent vingt-huit", "band": "1k-9k", "reversible": true}
+{"int": 2545, "fon": "afɔwó afɔwe kantɔn koatɔ́n", "fr": "deux mille cinq cent quarante-cinq", "band": "1k-9k", "reversible": true}
+{"int": 2588, "fon": "afɔwó afɔwe kɛnnɛ koatɔ́n atɔn", "fr": "deux mille cinq cent quatre-vingt-huit", "band": "1k-9k", "reversible": true}
+{"int": 2604, "fon": "afɔwó nǔwɔntɔn ɛnɛ", "fr": "deux mille six cent quatre", "band": "1k-9k", "reversible": true}
+{"int": 2612, "fon": "afɔwó nǔwɔntɔn wěwe", "fr": "deux mille six cent douze", "band": "1k-9k", "reversible": true}
+{"int": 2790, "fon": "afɔwó nǔwɔntɔn kɛnnɛ gban", "fr": "deux mille sept cent quatre-vingt-dix", "band": "1k-9k", "reversible": true}
+{"int": 2832, "fon": "afɔwó afɛnɛ gban we", "fr": "deux mille huit cent trente-deux", "band": "1k-9k", "reversible": true}
+{"int": 2982, "fon": "afɔwó afɛnɛ kɛnnɛ ko we", "fr": "deux mille neuf cent quatre-vingt-deux", "band": "1k-9k", "reversible": true}
+{"int": 3060, "fon": "afɔwó afatɔ́n kanɖé ko", "fr": "trois mille soixante", "band": "1k-9k", "reversible": true}
+{"int": 3103, "fon": "afɔwó afatɔ́n kanwe ko atɔn", "fr": "trois mille cent trois", "band": "1k-9k", "reversible": true}
+{"int": 3167, "fon": "afɔwó afatɔ́n kɛnnɛ tɛ́nwe", "fr": "trois mille cent soixante-sept", "band": "1k-9k", "reversible": true}
+{"int": 3296, "fon": "afɔwó afayizɛ́n kanwe afɔtɔn ɖokpó", "fr": "trois mille deux cent quatre-vingt-seize", "band": "1k-9k", "reversible": true}
+{"int": 3504, "fon": "afɔwó afɔtɛ́nwe kanwe ko ɛnɛ", "fr": "trois mille cinq cent quatre", "band": "1k-9k", "reversible": true}
+{"int": 3646, "fon": "afɔwó afɔtántɔn kanɖé ayizɛ́n", "fr": "trois mille six cent quarante-six", "band": "1k-9k", "reversible": true}
+{"int": 3705, "fon": "afɔwó afɔtántɔn kanwe koatɔ́n", "fr": "trois mille sept cent cinq", "band": "1k-9k", "reversible": true}
+{"int": 3724, "fon": "afɔwó afɔtántɔn kantɔn ɛnɛ", "fr": "trois mille sept cent vingt-quatre", "band": "1k-9k", "reversible": true}
+{"int": 3999, "fon": "afɔwó afɔtɛ́nnɛ kɛnnɛ gbantɔ́n ɛnɛ", "fr": "trois mille neuf cent quatre-vingt-dix-neuf", "band": "1k-9k", "reversible": true}
+{"int": 4000, "fon": "děgba ɖokpó", "fr": "quatre mille", "band": "1k-9k", "reversible": false}
+{"int": 4001, "fon": "děgba ɖokpó ɖokpó", "fr": "quatre mille un", "band": "1k-9k", "reversible": false}
+{"int": 4006, "fon": "děgba ɖokpó ayizɛ́n", "fr": "quatre mille six", "band": "1k-9k", "reversible": false}
+{"int": 4116, "fon": "děgba ɖokpó kanwe gbantɔ́n ɖokpó", "fr": "quatre mille cent seize", "band": "1k-9k", "reversible": false}
+{"int": 4119, "fon": "děgba ɖokpó kanwe gbantɔ́n ɛnɛ", "fr": "quatre mille cent dix-neuf", "band": "1k-9k", "reversible": false}
+{"int": 4139, "fon": "děgba ɖokpó kantɔn afɔtɔn ɛnɛ", "fr": "quatre mille cent trente-neuf", "band": "1k-9k", "reversible": false}
+{"int": 4258, "fon": "děgba ɖokpó afɔɖé kanɖé afɔtɔn atɔn", "fr": "quatre mille deux cent cinquante-huit", "band": "1k-9k", "reversible": false}
+{"int": 4295, "fon": "děgba ɖokpó afɔɖé kanwe afɔtɔn", "fr": "quatre mille deux cent quatre-vingt-quinze", "band": "1k-9k", "reversible": false}
+{"int": 4470, "fon": "děgba ɖokpó afɔwe kanɖé gban", "fr": "quatre mille quatre cent soixante-dix", "band": "1k-9k", "reversible": false}
+{"int": 4510, "fon": "děgba ɖokpó afɔwe kanwe gban", "fr": "quatre mille cinq cent dix", "band": "1k-9k", "reversible": false}
+{"int": 4608, "fon": "děgba ɖokpó nǔwɔntɔn tántɔn", "fr": "quatre mille six cent huit", "band": "1k-9k", "reversible": false}
+{"int": 4681, "fon": "děgba ɖokpó nǔwɔntɔn kanwe ɖokpó", "fr": "quatre mille six cent quatre-vingt-un", "band": "1k-9k", "reversible": false}
+{"int": 4750, "fon": "děgba ɖokpó nǔwɔntɔn kantɔn gban", "fr": "quatre mille sept cent cinquante", "band": "1k-9k", "reversible": false}
+{"int": 4770, "fon": "děgba ɖokpó nǔwɔntɔn kɛnnɛ wǒ", "fr": "quatre mille sept cent soixante-dix", "band": "1k-9k", "reversible": false}
+{"int": 4872, "fon": "děgba ɖokpó afɛnɛ kanɖé gban we", "fr": "quatre mille huit cent soixante-douze", "band": "1k-9k", "reversible": false}
+{"int": 4899, "fon": "děgba ɖokpó afɛnɛ kanwe afɔtɔn ɛnɛ", "fr": "quatre mille huit cent quatre-vingt-dix-neuf", "band": "1k-9k", "reversible": false}
+{"int": 4923, "fon": "děgba ɖokpó afɛnɛ kantɔn atɔn", "fr": "quatre mille neuf cent vingt-trois", "band": "1k-9k", "reversible": false}
+{"int": 4946, "fon": "děgba ɖokpó afɛnɛ kantɔn koatɔ́n ɖokpó", "fr": "quatre mille neuf cent quarante-six", "band": "1k-9k", "reversible": false}
+{"int": 4981, "fon": "děgba ɖokpó afɛnɛ kɛnnɛ ko ɖokpó", "fr": "quatre mille neuf cent quatre-vingt-un", "band": "1k-9k", "reversible": false}
+{"int": 5061, "fon": "děgba ɖokpó afatɔ́n kanɖé ko ɖokpó", "fr": "cinq mille soixante et un", "band": "1k-9k", "reversible": false}
+{"int": 5073, "fon": "děgba ɖokpó afatɔ́n kanɖé gban atɔn", "fr": "cinq mille soixante-treize", "band": "1k-9k", "reversible": false}
+{"int": 5092, "fon": "děgba ɖokpó afatɔ́n kanwe wěwe", "fr": "cinq mille quatre-vingt-douze", "band": "1k-9k", "reversible": false}
+{"int": 5342, "fon": "děgba ɖokpó afayizɛ́n kantɔn ko we", "fr": "cinq mille trois cent quarante-deux", "band": "1k-9k", "reversible": false}
+{"int": 5562, "fon": "děgba ɖokpó afɔtɛ́nwe kɛnnɛ we", "fr": "cinq mille cinq cent soixante-deux", "band": "1k-9k", "reversible": false}
+{"int": 5563, "fon": "děgba ɖokpó afɔtɛ́nwe kɛnnɛ atɔn", "fr": "cinq mille cinq cent soixante-trois", "band": "1k-9k", "reversible": false}
+{"int": 6038, "fon": "děgba ɖokpó afɔwó gbantɔ́n atɔn", "fr": "six mille trente-huit", "band": "1k-9k", "reversible": false}
+{"int": 6107, "fon": "děgba ɖokpó afɔwó kanwe koatɔ́n we", "fr": "six mille cent sept", "band": "1k-9k", "reversible": false}
+{"int": 6310, "fon": "děgba ɖokpó afɔwó afɔɖé kanwe gban", "fr": "six mille trois cent dix", "band": "1k-9k", "reversible": false}
+{"int": 6413, "fon": "děgba ɖokpó afɔwó afɔwe wǎtɔn", "fr": "six mille quatre cent treize", "band": "1k-9k", "reversible": false}
+{"int": 6539, "fon": "děgba ɖokpó afɔwó afɔwe kantɔn afɔtɔn ɛnɛ", "fr": "six mille cinq cent trente-neuf", "band": "1k-9k", "reversible": false}
+{"int": 6559, "fon": "děgba ɖokpó afɔwó afɔwe kantɔn gbantɔ́n ɛnɛ", "fr": "six mille cinq cent cinquante-neuf", "band": "1k-9k", "reversible": false}
+{"int": 6804, "fon": "děgba ɖokpó afɔwó afɛnɛ ɛnɛ", "fr": "six mille huit cent quatre", "band": "1k-9k", "reversible": false}
+{"int": 6947, "fon": "děgba ɖokpó afɔwó afɛnɛ kantɔn koatɔ́n we", "fr": "six mille neuf cent quarante-sept", "band": "1k-9k", "reversible": false}
+{"int": 7118, "fon": "děgba ɖokpó afɔwó afatɔ́n kanwe gbantɔ́n atɔn", "fr": "sept mille cent dix-huit", "band": "1k-9k", "reversible": false}
+{"int": 7126, "fon": "děgba ɖokpó afɔwó afatɔ́n kantɔn ayizɛ́n", "fr": "sept mille cent vingt-six", "band": "1k-9k", "reversible": false}
+{"int": 7537, "fon": "děgba ɖokpó afɔwó afɔtɛ́nwe kantɔn afɔtɔn we", "fr": "sept mille cinq cent trente-sept", "band": "1k-9k", "reversible": false}
+{"int": 7596, "fon": "děgba ɖokpó afɔwó afɔtɛ́nwe kɛnnɛ gbantɔ́n ɖokpó", "fr": "sept mille cinq cent quatre-vingt-seize", "band": "1k-9k", "reversible": false}
+{"int": 7669, "fon": "děgba ɖokpó afɔwó afɔtántɔn kanɖé koatɔ́n ɛnɛ", "fr": "sept mille six cent soixante-neuf", "band": "1k-9k", "reversible": false}
+{"int": 7735, "fon": "děgba ɖokpó afɔwó afɔtántɔn kantɔn afɔtɔn", "fr": "sept mille sept cent trente-cinq", "band": "1k-9k", "reversible": false}
+{"int": 7912, "fon": "děgba ɖokpó afɔwó afɔtɛ́nnɛ kanwe gban we", "fr": "sept mille neuf cent douze", "band": "1k-9k", "reversible": false}
+{"int": 7932, "fon": "děgba ɖokpó afɔwó afɔtɛ́nnɛ kantɔn wěwe", "fr": "sept mille neuf cent trente-deux", "band": "1k-9k", "reversible": false}
+{"int": 7939, "fon": "děgba ɖokpó afɔwó afɔtɛ́nnɛ kantɔn afɔtɔn ɛnɛ", "fr": "sept mille neuf cent trente-neuf", "band": "1k-9k", "reversible": false}
+{"int": 8000, "fon": "děgba we", "fr": "huit mille", "band": "1k-9k", "reversible": false}
+{"int": 8062, "fon": "děgba we kanɖé ko we", "fr": "huit mille soixante-deux", "band": "1k-9k", "reversible": false}
+{"int": 8177, "fon": "děgba we kɛnnɛ afɔtɔn we", "fr": "huit mille cent soixante-dix-sept", "band": "1k-9k", "reversible": false}
+{"int": 8260, "fon": "děgba we afɔɖé kanɖé ko", "fr": "huit mille deux cent soixante", "band": "1k-9k", "reversible": false}
+{"int": 8350, "fon": "děgba we afɔɖé kantɔn gban", "fr": "huit mille trois cent cinquante", "band": "1k-9k", "reversible": false}
+{"int": 8397, "fon": "děgba we afɔɖé kɛnnɛ gbantɔ́n we", "fr": "huit mille trois cent quatre-vingt-dix-sept", "band": "1k-9k", "reversible": false}
+{"int": 8579, "fon": "děgba we afɔwe kɛnnɛ afɔtɔn ɛnɛ", "fr": "huit mille cinq cent soixante-dix-neuf", "band": "1k-9k", "reversible": false}
+{"int": 8651, "fon": "děgba we nǔwɔntɔn kanɖé wǒ-ɖokpó", "fr": "huit mille six cent cinquante et un", "band": "1k-9k", "reversible": false}
+{"int": 8744, "fon": "děgba we nǔwɔntɔn kantɔn ko ɛnɛ", "fr": "huit mille sept cent quarante-quatre", "band": "1k-9k", "reversible": false}
+{"int": 8749, "fon": "děgba we nǔwɔntɔn kantɔn koatɔ́n ɛnɛ", "fr": "huit mille sept cent quarante-neuf", "band": "1k-9k", "reversible": false}
+{"int": 8787, "fon": "děgba we nǔwɔntɔn kɛnnɛ koatɔ́n we", "fr": "huit mille sept cent quatre-vingt-sept", "band": "1k-9k", "reversible": false}
+{"int": 8953, "fon": "děgba we afɛnɛ kantɔn gban atɔn", "fr": "huit mille neuf cent cinquante-trois", "band": "1k-9k", "reversible": false}
+{"int": 8962, "fon": "děgba we afɛnɛ kɛnnɛ we", "fr": "huit mille neuf cent soixante-deux", "band": "1k-9k", "reversible": false}
+{"int": 9005, "fon": "děgba we afatɔ́n atɔ́ɔ́n", "fr": "neuf mille cinq", "band": "1k-9k", "reversible": false}
+{"int": 9317, "fon": "děgba we afayizɛ́n kanwe gbantɔ́n we", "fr": "neuf mille trois cent dix-sept", "band": "1k-9k", "reversible": false}
+{"int": 9423, "fon": "děgba we afɔtɛ́nwe ko atɔn", "fr": "neuf mille quatre cent vingt-trois", "band": "1k-9k", "reversible": false}
+{"int": 9479, "fon": "děgba we afɔtɛ́nwe kanɖé gbantɔ́n ɛnɛ", "fr": "neuf mille quatre cent soixante-dix-neuf", "band": "1k-9k", "reversible": false}
+{"int": 9645, "fon": "děgba we afɔtántɔn kanɖé atɔ́ɔ́n", "fr": "neuf mille six cent quarante-cinq", "band": "1k-9k", "reversible": false}
+{"int": 9689, "fon": "děgba we afɔtántɔn kanwe tɛ́nnɛ", "fr": "neuf mille six cent quatre-vingt-neuf", "band": "1k-9k", "reversible": false}
+{"int": 9727, "fon": "děgba we afɔtántɔn kantɔn tɛ́nwe", "fr": "neuf mille sept cent vingt-sept", "band": "1k-9k", "reversible": false}
+{"int": 9786, "fon": "děgba we afɔtántɔn kɛnnɛ koatɔ́n ɖokpó", "fr": "neuf mille sept cent quatre-vingt-six", "band": "1k-9k", "reversible": false}
+{"int": 9834, "fon": "děgba we afɔtɛ́nnɛ gban ɛnɛ", "fr": "neuf mille huit cent trente-quatre", "band": "1k-9k", "reversible": false}
+{"int": 9835, "fon": "děgba we afɔtɛ́nnɛ gbantɔ́n", "fr": "neuf mille huit cent trente-cinq", "band": "1k-9k", "reversible": false}
+{"int": 9837, "fon": "děgba we afɔtɛ́nnɛ gbantɔ́n we", "fr": "neuf mille huit cent trente-sept", "band": "1k-9k", "reversible": false}
+{"int": 9856, "fon": "děgba we afɔtɛ́nnɛ kanɖé afɔtɔn ɖokpó", "fr": "neuf mille huit cent cinquante-six", "band": "1k-9k", "reversible": false}
+{"int": 10282, "fon": "děgba we afɔwó afɔɖé kanwe we", "fr": "dix mille deux cent quatre-vingt-deux", "band": "10k-99k", "reversible": false}
+{"int": 11025, "fon": "děgba we afɔwó afatɔ́n koatɔ́n", "fr": "onze mille vingt-cinq", "band": "10k-99k", "reversible": false}
+{"int": 11220, "fon": "děgba we afɔwó afayizɛ́n ko", "fr": "onze mille deux cent vingt", "band": "10k-99k", "reversible": false}
+{"int": 12000, "fon": "děgba atɔn", "fr": "douze mille", "band": "10k-99k", "reversible": false}
+{"int": 15209, "fon": "děgba atɔn afɔwó afayizɛ́n tɛ́nnɛ", "fr": "quinze mille deux cent neuf", "band": "10k-99k", "reversible": false}
+{"int": 16572, "fon": "děgba ɛnɛ afɔwe kɛnnɛ wěwe", "fr": "seize mille cinq cent soixante-douze", "band": "10k-99k", "reversible": false}
+{"int": 17455, "fon": "děgba ɛnɛ afɔtɛ́nwe kanɖé afɔtɔn", "fr": "dix-sept mille quatre cent cinquante-cinq", "band": "10k-99k", "reversible": false}
+{"int": 17492, "fon": "děgba ɛnɛ afɔtɛ́nwe kanwe wěwe", "fr": "dix-sept mille quatre cent quatre-vingt-douze", "band": "10k-99k", "reversible": false}
+{"int": 17665, "fon": "děgba ɛnɛ afɔtántɔn kanɖé koatɔ́n", "fr": "dix-sept mille six cent soixante-cinq", "band": "10k-99k", "reversible": false}
+{"int": 17685, "fon": "děgba ɛnɛ afɔtántɔn kanwe atɔ́ɔ́n", "fr": "dix-sept mille six cent quatre-vingt-cinq", "band": "10k-99k", "reversible": false}
+{"int": 17989, "fon": "děgba ɛnɛ afɔtɛ́nnɛ kɛnnɛ koatɔ́n ɛnɛ", "fr": "dix-sept mille neuf cent quatre-vingt-neuf", "band": "10k-99k", "reversible": false}
+{"int": 18907, "fon": "děgba ɛnɛ afɔwó afɛnɛ kanwe koatɔ́n we", "fr": "dix-huit mille neuf cent sept", "band": "10k-99k", "reversible": false}
+{"int": 18981, "fon": "děgba ɛnɛ afɔwó afɛnɛ kɛnnɛ ko ɖokpó", "fr": "dix-huit mille neuf cent quatre-vingt-un", "band": "10k-99k", "reversible": false}
+{"int": 19016, "fon": "děgba ɛnɛ afɔwó afatɔ́n afɔtɔn ɖokpó", "fr": "dix-neuf mille seize", "band": "10k-99k", "reversible": false}
+{"int": 19508, "fon": "děgba ɛnɛ afɔwó afɔtɛ́nwe kanwe koatɔ́n atɔn", "fr": "dix-neuf mille cinq cent huit", "band": "10k-99k", "reversible": false}
+{"int": 19602, "fon": "děgba ɛnɛ afɔwó afɔtántɔn we", "fr": "dix-neuf mille six cent deux", "band": "10k-99k", "reversible": false}
+{"int": 19999, "fon": "děgba ɛnɛ afɔwó afɔtɛ́nnɛ kɛnnɛ gbantɔ́n ɛnɛ", "fr": "dix-neuf mille neuf cent quatre-vingt-dix-neuf", "band": "10k-99k", "reversible": false}
+{"int": 20000, "fon": "adɔ̌kpo ɖokpó", "fr": "vingt mille", "band": "10k-99k", "reversible": false}
+{"int": 20001, "fon": "adɔ̌kpo ɖokpó ɖokpó", "fr": "vingt mille un", "band": "10k-99k", "reversible": false}
+{"int": 20500, "fon": "adɔ̌kpo ɖokpó afɔwe kanwe ko", "fr": "vingt mille cinq cents", "band": "10k-99k", "reversible": false}
+{"int": 20745, "fon": "adɔ̌kpo ɖokpó nǔwɔntɔn kantɔn koatɔ́n", "fr": "vingt mille sept cent quarante-cinq", "band": "10k-99k", "reversible": false}
+{"int": 23104, "fon": "adɔ̌kpo ɖokpó afɔwó afatɔ́n kanwe ko ɛnɛ", "fr": "vingt-trois mille cent quatre", "band": "10k-99k", "reversible": false}
+{"int": 23577, "fon": "adɔ̌kpo ɖokpó afɔwó afɔtɛ́nwe kɛnnɛ afɔtɔn we", "fr": "vingt-trois mille cinq cent soixante-dix-sept", "band": "10k-99k", "reversible": false}
+{"int": 24029, "fon": "adɔ̌kpo ɖokpó děgba ɖokpó koatɔ́n ɛnɛ", "fr": "vingt-quatre mille vingt-neuf", "band": "10k-99k", "reversible": false}
+{"int": 25129, "fon": "adɔ̌kpo ɖokpó děgba ɖokpó afatɔ́n kantɔn tɛ́nnɛ", "fr": "vingt-cinq mille cent vingt-neuf", "band": "10k-99k", "reversible": false}
+{"int": 25713, "fon": "adɔ̌kpo ɖokpó děgba ɖokpó afɔtántɔn kanwe gban atɔn", "fr": "vingt-cinq mille sept cent treize", "band": "10k-99k", "reversible": false}
+{"int": 27154, "fon": "adɔ̌kpo ɖokpó děgba ɖokpó afɔwó afatɔ́n kantɔn gban ɛnɛ", "fr": "vingt-sept mille cent cinquante-quatre", "band": "10k-99k", "reversible": false}
+{"int": 27361, "fon": "adɔ̌kpo ɖokpó děgba ɖokpó afɔwó afayizɛ́n kɛnnɛ ɖokpó", "fr": "vingt-sept mille trois cent soixante et un", "band": "10k-99k", "reversible": false}
+{"int": 27601, "fon": "adɔ̌kpo ɖokpó děgba ɖokpó afɔwó afɔtántɔn ɖokpó", "fr": "vingt-sept mille six cent un", "band": "10k-99k", "reversible": false}
+{"int": 30289, "fon": "adɔ̌kpo ɖokpó děgba we afɔwó afɔɖé kanwe tɛ́nnɛ", "fr": "trente mille deux cent quatre-vingt-neuf", "band": "10k-99k", "reversible": false}
+{"int": 30374, "fon": "adɔ̌kpo ɖokpó děgba we afɔwó afɔɖé kɛnnɛ wɛnɛ", "fr": "trente mille trois cent soixante-quatorze", "band": "10k-99k", "reversible": false}
+{"int": 30635, "fon": "adɔ̌kpo ɖokpó děgba we afɔwó nǔwɔntɔn gbantɔ́n", "fr": "trente mille six cent trente-cinq", "band": "10k-99k", "reversible": false}
+{"int": 30676, "fon": "adɔ̌kpo ɖokpó děgba we afɔwó nǔwɔntɔn kanɖé gbantɔ́n ɖokpó", "fr": "trente mille six cent soixante-seize", "band": "10k-99k", "reversible": false}
+{"int": 31579, "fon": "adɔ̌kpo ɖokpó děgba we afɔwó afɔtɛ́nwe kɛnnɛ afɔtɔn ɛnɛ", "fr": "trente et un mille cinq cent soixante-dix-neuf", "band": "10k-99k", "reversible": false}
+{"int": 34356, "fon": "adɔ̌kpo ɖokpó děgba atɔn afɔwó afɔɖé kantɔn gbantɔ́n ɖokpó", "fr": "trente-quatre mille trois cent cinquante-six", "band": "10k-99k", "reversible": false}
+{"int": 34890, "fon": "adɔ̌kpo ɖokpó děgba atɔn afɔwó afɛnɛ kanwe wǒ", "fr": "trente-quatre mille huit cent quatre-vingt-dix", "band": "10k-99k", "reversible": false}
+{"int": 36685, "fon": "adɔ̌kpo ɖokpó děgba ɛnɛ nǔwɔntɔn kanwe atɔ́ɔ́n", "fr": "trente-six mille six cent quatre-vingt-cinq", "band": "10k-99k", "reversible": false}
+{"int": 36772, "fon": "adɔ̌kpo ɖokpó děgba ɛnɛ nǔwɔntɔn kɛnnɛ wěwe", "fr": "trente-six mille sept cent soixante-douze", "band": "10k-99k", "reversible": false}
+{"int": 37607, "fon": "adɔ̌kpo ɖokpó děgba ɛnɛ afɔtántɔn tɛ́nwe", "fr": "trente-sept mille six cent sept", "band": "10k-99k", "reversible": false}
+{"int": 37938, "fon": "adɔ̌kpo ɖokpó děgba ɛnɛ afɔtɛ́nnɛ kantɔn afɔtɔn atɔn", "fr": "trente-sept mille neuf cent trente-huit", "band": "10k-99k", "reversible": false}
+{"int": 38016, "fon": "adɔ̌kpo ɖokpó děgba ɛnɛ afɔwó afɔtɔn ɖokpó", "fr": "trente-huit mille seize", "band": "10k-99k", "reversible": false}
+{"int": 38534, "fon": "adɔ̌kpo ɖokpó děgba ɛnɛ afɔwó afɔwe kantɔn wɛnɛ", "fr": "trente-huit mille cinq cent trente-quatre", "band": "10k-99k", "reversible": false}
+{"int": 40000, "fon": "adɔ̌kpo we", "fr": "quarante mille", "band": "10k-99k", "reversible": false}
+{"int": 40828, "fon": "adɔ̌kpo we afɛnɛ koatɔ́n atɔn", "fr": "quarante mille huit cent vingt-huit", "band": "10k-99k", "reversible": false}
+{"int": 41285, "fon": "adɔ̌kpo we afayizɛ́n kanwe atɔ́ɔ́n", "fr": "quarante et un mille deux cent quatre-vingt-cinq", "band": "10k-99k", "reversible": false}
+{"int": 42018, "fon": "adɔ̌kpo we afɔwó afɔtɔn atɔn", "fr": "quarante-deux mille dix-huit", "band": "10k-99k", "reversible": false}
+{"int": 42271, "fon": "adɔ̌kpo we afɔwó afɔɖé kanɖé gban ɖokpó", "fr": "quarante-deux mille deux cent soixante et onze", "band": "10k-99k", "reversible": false}
+{"int": 44179, "fon": "adɔ̌kpo we děgba ɖokpó kɛnnɛ afɔtɔn ɛnɛ", "fr": "quarante-quatre mille cent soixante-dix-neuf", "band": "10k-99k", "reversible": false}
+{"int": 44600, "fon": "adɔ̌kpo we děgba ɖokpó nǔwɔntɔn", "fr": "quarante-quatre mille six cents", "band": "10k-99k", "reversible": false}
+{"int": 44664, "fon": "adɔ̌kpo we děgba ɖokpó nǔwɔntɔn kanɖé ko ɛnɛ", "fr": "quarante-quatre mille six cent soixante-quatre", "band": "10k-99k", "reversible": false}
+{"int": 44760, "fon": "adɔ̌kpo we děgba ɖokpó nǔwɔntɔn kɛnnɛ", "fr": "quarante-quatre mille sept cent soixante", "band": "10k-99k", "reversible": false}
+{"int": 44814, "fon": "adɔ̌kpo we děgba ɖokpó afɛnɛ wɛnɛ", "fr": "quarante-quatre mille huit cent quatorze", "band": "10k-99k", "reversible": false}
+{"int": 45697, "fon": "adɔ̌kpo we děgba ɖokpó afɔtántɔn kanwe afɔtɔn we", "fr": "quarante-cinq mille six cent quatre-vingt-dix-sept", "band": "10k-99k", "reversible": false}
+{"int": 46930, "fon": "adɔ̌kpo we děgba ɖokpó afɔwó afɛnɛ kantɔn wǒ", "fr": "quarante-six mille neuf cent trente", "band": "10k-99k", "reversible": false}
+{"int": 47353, "fon": "adɔ̌kpo we děgba ɖokpó afɔwó afayizɛ́n kantɔn gban atɔn", "fr": "quarante-sept mille trois cent cinquante-trois", "band": "10k-99k", "reversible": false}
+{"int": 47388, "fon": "adɔ̌kpo we děgba ɖokpó afɔwó afayizɛ́n kɛnnɛ koatɔ́n atɔn", "fr": "quarante-sept mille trois cent quatre-vingt-huit", "band": "10k-99k", "reversible": false}
+{"int": 48890, "fon": "adɔ̌kpo we děgba we afɛnɛ kanwe wǒ", "fr": "quarante-huit mille huit cent quatre-vingt-dix", "band": "10k-99k", "reversible": false}
+{"int": 49240, "fon": "adɔ̌kpo we děgba we afayizɛ́n kanɖé", "fr": "quarante-neuf mille deux cent quarante", "band": "10k-99k", "reversible": false}
+{"int": 49321, "fon": "adɔ̌kpo we děgba we afayizɛ́n kantɔn ɖokpó", "fr": "quarante-neuf mille trois cent vingt et un", "band": "10k-99k", "reversible": false}
+{"int": 49651, "fon": "adɔ̌kpo we děgba we afɔtántɔn kanɖé wǒ-ɖokpó", "fr": "quarante-neuf mille six cent cinquante et un", "band": "10k-99k", "reversible": false}
+{"int": 51104, "fon": "adɔ̌kpo we děgba we afɔwó afatɔ́n kanwe ko ɛnɛ", "fr": "cinquante et un mille cent quatre", "band": "10k-99k", "reversible": false}
+{"int": 51180, "fon": "adɔ̌kpo we děgba we afɔwó afatɔ́n kɛnnɛ ko", "fr": "cinquante et un mille cent quatre-vingts", "band": "10k-99k", "reversible": false}
+{"int": 51441, "fon": "adɔ̌kpo we děgba we afɔwó afɔtɛ́nwe kanɖé ɖokpó", "fr": "cinquante et un mille quatre cent quarante et un", "band": "10k-99k", "reversible": false}
+{"int": 51467, "fon": "adɔ̌kpo we děgba we afɔwó afɔtɛ́nwe kanɖé koatɔ́n we", "fr": "cinquante et un mille quatre cent soixante-sept", "band": "10k-99k", "reversible": false}
+{"int": 54942, "fon": "adɔ̌kpo we děgba atɔn afɔwó afɛnɛ kantɔn ko we", "fr": "cinquante-quatre mille neuf cent quarante-deux", "band": "10k-99k", "reversible": false}
+{"int": 55745, "fon": "adɔ̌kpo we děgba atɔn afɔwó afɔtántɔn kantɔn koatɔ́n", "fr": "cinquante-cinq mille sept cent quarante-cinq", "band": "10k-99k", "reversible": false}
+{"int": 58434, "fon": "adɔ̌kpo we děgba ɛnɛ afɔwó afɔwe gban ɛnɛ", "fr": "cinquante-huit mille quatre cent trente-quatre", "band": "10k-99k", "reversible": false}
+{"int": 59672, "fon": "adɔ̌kpo we děgba ɛnɛ afɔwó afɔtántɔn kanɖé gban we", "fr": "cinquante-neuf mille six cent soixante-douze", "band": "10k-99k", "reversible": false}
+{"int": 60000, "fon": "adɔ̌kpo atɔn", "fr": "soixante mille", "band": "10k-99k", "reversible": false}
+{"int": 61173, "fon": "adɔ̌kpo atɔn afatɔ́n kɛnnɛ wǎtɔn", "fr": "soixante et un mille cent soixante-treize", "band": "10k-99k", "reversible": false}
+{"int": 61876, "fon": "adɔ̌kpo atɔn afɔtɛ́nnɛ kanɖé gbantɔ́n ɖokpó", "fr": "soixante et un mille huit cent soixante-seize", "band": "10k-99k", "reversible": false}
+{"int": 62565, "fon": "adɔ̌kpo atɔn afɔwó afɔwe kɛnnɛ atɔ́ɔ́n", "fr": "soixante-deux mille cinq cent soixante-cinq", "band": "10k-99k", "reversible": false}
+{"int": 62923, "fon": "adɔ̌kpo atɔn afɔwó afɛnɛ kantɔn atɔn", "fr": "soixante-deux mille neuf cent vingt-trois", "band": "10k-99k", "reversible": false}
+{"int": 63269, "fon": "adɔ̌kpo atɔn afɔwó afayizɛ́n kanɖé koatɔ́n ɛnɛ", "fr": "soixante-trois mille deux cent soixante-neuf", "band": "10k-99k", "reversible": false}
+{"int": 64948, "fon": "adɔ̌kpo atɔn děgba ɖokpó afɛnɛ kantɔn koatɔ́n atɔn", "fr": "soixante-quatre mille neuf cent quarante-huit", "band": "10k-99k", "reversible": false}
+{"int": 65444, "fon": "adɔ̌kpo atɔn děgba ɖokpó afɔtɛ́nwe kanɖé ɛnɛ", "fr": "soixante-cinq mille quatre cent quarante-quatre", "band": "10k-99k", "reversible": false}
+{"int": 67433, "fon": "adɔ̌kpo atɔn děgba ɖokpó afɔwó afɔtɛ́nwe gban atɔn", "fr": "soixante-sept mille quatre cent trente-trois", "band": "10k-99k", "reversible": false}
+{"int": 69638, "fon": "adɔ̌kpo atɔn děgba we afɔtántɔn gbantɔ́n atɔn", "fr": "soixante-neuf mille six cent trente-huit", "band": "10k-99k", "reversible": false}
+{"int": 69929, "fon": "adɔ̌kpo atɔn děgba we afɔtɛ́nnɛ kantɔn tɛ́nnɛ", "fr": "soixante-neuf mille neuf cent vingt-neuf", "band": "10k-99k", "reversible": false}
+{"int": 70068, "fon": "adɔ̌kpo atɔn děgba we afɔwó kanɖé koatɔ́n atɔn", "fr": "soixante-dix mille soixante-huit", "band": "10k-99k", "reversible": false}
+{"int": 72493, "fon": "adɔ̌kpo atɔn děgba atɔn afɔwe kanwe wǎtɔn", "fr": "soixante-douze mille quatre cent quatre-vingt-treize", "band": "10k-99k", "reversible": false}
+{"int": 73092, "fon": "adɔ̌kpo atɔn děgba atɔn afatɔ́n kanwe wěwe", "fr": "soixante-treize mille quatre-vingt-douze", "band": "10k-99k", "reversible": false}
+{"int": 73653, "fon": "adɔ̌kpo atɔn děgba atɔn afɔtántɔn kanɖé wǎtɔn", "fr": "soixante-treize mille six cent cinquante-trois", "band": "10k-99k", "reversible": false}
+{"int": 73788, "fon": "adɔ̌kpo atɔn děgba atɔn afɔtántɔn kɛnnɛ koatɔ́n atɔn", "fr": "soixante-treize mille sept cent quatre-vingt-huit", "band": "10k-99k", "reversible": false}
+{"int": 75909, "fon": "adɔ̌kpo atɔn děgba atɔn afɔwó afɔtɛ́nnɛ kanwe koatɔ́n ɛnɛ", "fr": "soixante-quinze mille neuf cent neuf", "band": "10k-99k", "reversible": false}
+{"int": 76244, "fon": "adɔ̌kpo atɔn děgba ɛnɛ afɔɖé kanɖé ɛnɛ", "fr": "soixante-seize mille deux cent quarante-quatre", "band": "10k-99k", "reversible": false}
+{"int": 76307, "fon": "adɔ̌kpo atɔn děgba ɛnɛ afɔɖé kanwe koatɔ́n we", "fr": "soixante-seize mille trois cent sept", "band": "10k-99k", "reversible": false}
+{"int": 76562, "fon": "adɔ̌kpo atɔn děgba ɛnɛ afɔwe kɛnnɛ we", "fr": "soixante-seize mille cinq cent soixante-deux", "band": "10k-99k", "reversible": false}
+{"int": 78522, "fon": "adɔ̌kpo atɔn děgba ɛnɛ afɔwó afɔwe kantɔn we", "fr": "soixante-dix-huit mille cinq cent vingt-deux", "band": "10k-99k", "reversible": false}
+{"int": 79329, "fon": "adɔ̌kpo atɔn děgba ɛnɛ afɔwó afayizɛ́n kantɔn tɛ́nnɛ", "fr": "soixante-dix-neuf mille trois cent vingt-neuf", "band": "10k-99k", "reversible": false}
+{"int": 79615, "fon": "adɔ̌kpo atɔn děgba ɛnɛ afɔwó afɔtántɔn afɔtɔn", "fr": "soixante-dix-neuf mille six cent quinze", "band": "10k-99k", "reversible": false}
+{"int": 80468, "fon": "adɔ̌kpo ɛnɛ afɔwe kanɖé koatɔ́n atɔn", "fr": "quatre-vingts mille quatre cent soixante-huit", "band": "10k-99k", "reversible": false}
+{"int": 81066, "fon": "adɔ̌kpo ɛnɛ afatɔ́n kanɖé koatɔ́n ɖokpó", "fr": "quatre-vingt-un mille soixante-six", "band": "10k-99k", "reversible": false}
+{"int": 81200, "fon": "adɔ̌kpo ɛnɛ afayizɛ́n", "fr": "quatre-vingt-un mille deux cents", "band": "10k-99k", "reversible": false}
+{"int": 82512, "fon": "adɔ̌kpo ɛnɛ afɔwó afɔwe kanwe gban we", "fr": "quatre-vingt-deux mille cinq cent douze", "band": "10k-99k", "reversible": false}
+{"int": 82692, "fon": "adɔ̌kpo ɛnɛ afɔwó nǔwɔntɔn kanwe wěwe", "fr": "quatre-vingt-deux mille six cent quatre-vingt-douze", "band": "10k-99k", "reversible": false}
+{"int": 82845, "fon": "adɔ̌kpo ɛnɛ afɔwó afɛnɛ kanɖé atɔ́ɔ́n", "fr": "quatre-vingt-deux mille huit cent quarante-cinq", "band": "10k-99k", "reversible": false}
+{"int": 83792, "fon": "adɔ̌kpo ɛnɛ afɔwó afɔtántɔn kɛnnɛ gban we", "fr": "quatre-vingt-trois mille sept cent quatre-vingt-douze", "band": "10k-99k", "reversible": false}
+{"int": 84085, "fon": "adɔ̌kpo ɛnɛ děgba ɖokpó kanwe atɔ́ɔ́n", "fr": "quatre-vingt-quatre mille quatre-vingt-cinq", "band": "10k-99k", "reversible": false}
+{"int": 84668, "fon": "adɔ̌kpo ɛnɛ děgba ɖokpó nǔwɔntɔn kanɖé koatɔ́n atɔn", "fr": "quatre-vingt-quatre mille six cent soixante-huit", "band": "10k-99k", "reversible": false}
+{"int": 85880, "fon": "adɔ̌kpo ɛnɛ děgba ɖokpó afɔtɛ́nnɛ kanwe", "fr": "quatre-vingt-cinq mille huit cent quatre-vingts", "band": "10k-99k", "reversible": false}
+{"int": 85914, "fon": "adɔ̌kpo ɛnɛ děgba ɖokpó afɔtɛ́nnɛ kanwe gban ɛnɛ", "fr": "quatre-vingt-cinq mille neuf cent quatorze", "band": "10k-99k", "reversible": false}
+{"int": 86503, "fon": "adɔ̌kpo ɛnɛ děgba ɖokpó afɔwó afɔwe kanwe ko atɔn", "fr": "quatre-vingt-six mille cinq cent trois", "band": "10k-99k", "reversible": false}
+{"int": 86569, "fon": "adɔ̌kpo ɛnɛ děgba ɖokpó afɔwó afɔwe kɛnnɛ tɛ́nnɛ", "fr": "quatre-vingt-six mille cinq cent soixante-neuf", "band": "10k-99k", "reversible": false}
+{"int": 87924, "fon": "adɔ̌kpo ɛnɛ děgba ɖokpó afɔwó afɔtɛ́nnɛ kantɔn ɛnɛ", "fr": "quatre-vingt-sept mille neuf cent vingt-quatre", "band": "10k-99k", "reversible": false}
+{"int": 87992, "fon": "adɔ̌kpo ɛnɛ děgba ɖokpó afɔwó afɔtɛ́nnɛ kɛnnɛ gban we", "fr": "quatre-vingt-sept mille neuf cent quatre-vingt-douze", "band": "10k-99k", "reversible": false}
+{"int": 89276, "fon": "adɔ̌kpo ɛnɛ děgba we afayizɛ́n kanɖé gbantɔ́n ɖokpó", "fr": "quatre-vingt-neuf mille deux cent soixante-seize", "band": "10k-99k", "reversible": false}
+{"int": 90173, "fon": "adɔ̌kpo ɛnɛ děgba we afɔwó kɛnnɛ wǎtɔn", "fr": "quatre-vingt-dix mille cent soixante-treize", "band": "10k-99k", "reversible": false}
+{"int": 91183, "fon": "adɔ̌kpo ɛnɛ děgba we afɔwó afatɔ́n kɛnnɛ ko atɔn", "fr": "quatre-vingt-onze mille cent quatre-vingt-trois", "band": "10k-99k", "reversible": false}
+{"int": 91416, "fon": "adɔ̌kpo ɛnɛ děgba we afɔwó afɔtɛ́nwe afɔtɔn ɖokpó", "fr": "quatre-vingt-onze mille quatre cent seize", "band": "10k-99k", "reversible": false}
+{"int": 93130, "fon": "adɔ̌kpo ɛnɛ děgba atɔn afatɔ́n kantɔn wǒ", "fr": "quatre-vingt-treize mille cent trente", "band": "10k-99k", "reversible": false}
+{"int": 94607, "fon": "adɔ̌kpo ɛnɛ děgba atɔn afɔwó nǔwɔntɔn tɛ́nwe", "fr": "quatre-vingt-quatorze mille six cent sept", "band": "10k-99k", "reversible": false}
+{"int": 95717, "fon": "adɔ̌kpo ɛnɛ děgba atɔn afɔwó afɔtántɔn kanwe gbantɔ́n we", "fr": "quatre-vingt-quinze mille sept cent dix-sept", "band": "10k-99k", "reversible": false}
+{"int": 96163, "fon": "adɔ̌kpo ɛnɛ děgba ɛnɛ kɛnnɛ atɔn", "fr": "quatre-vingt-seize mille cent soixante-trois", "band": "10k-99k", "reversible": false}
+{"int": 96752, "fon": "adɔ̌kpo ɛnɛ děgba ɛnɛ nǔwɔntɔn kantɔn gban we", "fr": "quatre-vingt-seize mille sept cent cinquante-deux", "band": "10k-99k", "reversible": false}
+{"int": 96951, "fon": "adɔ̌kpo ɛnɛ děgba ɛnɛ afɛnɛ kantɔn gban ɖokpó", "fr": "quatre-vingt-seize mille neuf cent cinquante et un", "band": "10k-99k", "reversible": false}
+{"int": 97538, "fon": "adɔ̌kpo ɛnɛ děgba ɛnɛ afɔtɛ́nwe kantɔn afɔtɔn atɔn", "fr": "quatre-vingt-dix-sept mille cinq cent trente-huit", "band": "10k-99k", "reversible": false}
+{"int": 97782, "fon": "adɔ̌kpo ɛnɛ děgba ɛnɛ afɔtántɔn kɛnnɛ ko we", "fr": "quatre-vingt-dix-sept mille sept cent quatre-vingt-deux", "band": "10k-99k", "reversible": false}
+{"int": 98039, "fon": "adɔ̌kpo ɛnɛ děgba ɛnɛ afɔwó gbantɔ́n ɛnɛ", "fr": "quatre-vingt-dix-huit mille trente-neuf", "band": "10k-99k", "reversible": false}
+{"int": 98501, "fon": "adɔ̌kpo ɛnɛ děgba ɛnɛ afɔwó afɔwe kanwe ko ɖokpó", "fr": "quatre-vingt-dix-huit mille cinq cent un", "band": "10k-99k", "reversible": false}
+{"int": 100000, "fon": "adɔ̌kpo atɔ́ɔ́n", "fr": "cent mille", "band": "100k-999k", "reversible": false}
+{"int": 103717, "fon": "adɔ̌kpo atɔ́ɔ́n afɔwó afɔtántɔn kanwe gbantɔ́n we", "fr": "cent trois mille sept cent dix-sept", "band": "100k-999k", "reversible": false}
+{"int": 110139, "fon": "adɔ̌kpo atɔ́ɔ́n děgba we afɔwó kantɔn afɔtɔn ɛnɛ", "fr": "cent dix mille cent trente-neuf", "band": "100k-999k", "reversible": false}
+{"int": 124813, "fon": "adɔ̌kpo ayizɛ́n děgba ɖokpó afɛnɛ wǎtɔn", "fr": "cent vingt-quatre mille huit cent treize", "band": "100k-999k", "reversible": false}
+{"int": 125990, "fon": "adɔ̌kpo ayizɛ́n děgba ɖokpó afɔtɛ́nnɛ kɛnnɛ gban", "fr": "cent vingt-cinq mille neuf cent quatre-vingt-dix", "band": "100k-999k", "reversible": false}
+{"int": 128941, "fon": "adɔ̌kpo ayizɛ́n děgba we afɛnɛ kantɔn ko ɖokpó", "fr": "cent vingt-huit mille neuf cent quarante et un", "band": "100k-999k", "reversible": false}
+{"int": 137778, "fon": "adɔ̌kpo ayizɛ́n děgba ɛnɛ afɔtántɔn kɛnnɛ afɔtɔn atɔn", "fr": "cent trente-sept mille sept cent soixante-dix-huit", "band": "100k-999k", "reversible": false}
+{"int": 140115, "fon": "adɔ̌kpo tɛ́nwe kanwe gbantɔ́n", "fr": "cent quarante mille cent quinze", "band": "100k-999k", "reversible": false}
+{"int": 140605, "fon": "adɔ̌kpo tɛ́nwe nǔwɔntɔn atɔ́ɔ́n", "fr": "cent quarante mille six cent cinq", "band": "100k-999k", "reversible": false}
+{"int": 141832, "fon": "adɔ̌kpo tɛ́nwe afɔtɛ́nnɛ gban we", "fr": "cent quarante et un mille huit cent trente-deux", "band": "100k-999k", "reversible": false}
+{"int": 143860, "fon": "adɔ̌kpo tɛ́nwe afɔwó afɔtɛ́nnɛ kanɖé ko", "fr": "cent quarante-trois mille huit cent soixante", "band": "100k-999k", "reversible": false}
+{"int": 146228, "fon": "adɔ̌kpo tɛ́nwe děgba ɖokpó afɔwó afɔɖé koatɔ́n atɔn", "fr": "cent quarante-six mille deux cent vingt-huit", "band": "100k-999k", "reversible": false}
+{"int": 153266, "fon": "adɔ̌kpo tɛ́nwe děgba atɔn afayizɛ́n kanɖé koatɔ́n ɖokpó", "fr": "cent cinquante-trois mille deux cent soixante-six", "band": "100k-999k", "reversible": false}
+{"int": 172792, "fon": "adɔ̌kpo tántɔn děgba atɔn nǔwɔntɔn kɛnnɛ gban we", "fr": "cent soixante-douze mille sept cent quatre-vingt-douze", "band": "100k-999k", "reversible": false}
+{"int": 178898, "fon": "adɔ̌kpo tántɔn děgba ɛnɛ afɔwó afɛnɛ kanwe afɔtɔn atɔn", "fr": "cent soixante-dix-huit mille huit cent quatre-vingt-dix-huit", "band": "100k-999k", "reversible": false}
+{"int": 196781, "fon": "adɔ̌kpo tɛ́nnɛ děgba ɛnɛ nǔwɔntɔn kɛnnɛ ko ɖokpó", "fr": "cent quatre-vingt-seize mille sept cent quatre-vingt-un", "band": "100k-999k", "reversible": false}
+{"int": 200000, "fon": "adɔ̌kpo wǒ", "fr": "deux cents mille", "band": "100k-999k", "reversible": false}
+{"int": 207786, "fon": "adɔ̌kpo wǒ děgba ɖokpó afɔwó afɔtántɔn kɛnnɛ koatɔ́n ɖokpó", "fr": "deux cent sept mille sept cent quatre-vingt-six", "band": "100k-999k", "reversible": false}
+{"int": 213346, "fon": "adɔ̌kpo wǒ děgba atɔn afayizɛ́n kantɔn koatɔ́n ɖokpó", "fr": "deux cent treize mille trois cent quarante-six", "band": "100k-999k", "reversible": false}
+{"int": 213668, "fon": "adɔ̌kpo wǒ děgba atɔn afɔtántɔn kanɖé koatɔ́n atɔn", "fr": "deux cent treize mille six cent soixante-huit", "band": "100k-999k", "reversible": false}
+{"int": 217308, "fon": "adɔ̌kpo wǒ děgba ɛnɛ afayizɛ́n kanwe koatɔ́n atɔn", "fr": "deux cent dix-sept mille trois cent huit", "band": "100k-999k", "reversible": false}
+{"int": 220944, "fon": "adɔ̌kpo wǒ-ɖokpó afɛnɛ kantɔn ko ɛnɛ", "fr": "deux cent vingt mille neuf cent quarante-quatre", "band": "100k-999k", "reversible": false}
+{"int": 233636, "fon": "adɔ̌kpo wǒ-ɖokpó děgba atɔn afɔtántɔn gbantɔ́n ɖokpó", "fr": "deux cent trente-trois mille six cent trente-six", "band": "100k-999k", "reversible": false}
+{"int": 237174, "fon": "adɔ̌kpo wǒ-ɖokpó děgba ɛnɛ afatɔ́n kɛnnɛ wɛnɛ", "fr": "deux cent trente-sept mille cent soixante-quatorze", "band": "100k-999k", "reversible": false}
+{"int": 255287, "fon": "adɔ̌kpo wěwe děgba atɔn afɔwó afayizɛ́n kanwe tɛ́nwe", "fr": "deux cent cinquante-cinq mille deux cent quatre-vingt-sept", "band": "100k-999k", "reversible": false}
+{"int": 256294, "fon": "adɔ̌kpo wěwe děgba ɛnɛ afɔɖé kanwe wɛnɛ", "fr": "deux cent cinquante-six mille deux cent quatre-vingt-quatorze", "band": "100k-999k", "reversible": false}
+{"int": 262060, "fon": "adɔ̌kpo wǎtɔn afɔwó kanɖé ko", "fr": "deux cent soixante-deux mille soixante", "band": "100k-999k", "reversible": false}
+{"int": 266931, "fon": "adɔ̌kpo wǎtɔn děgba ɖokpó afɔwó afɛnɛ kantɔn wǒ-ɖokpó", "fr": "deux cent soixante-six mille neuf cent trente et un", "band": "100k-999k", "reversible": false}
+{"int": 269430, "fon": "adɔ̌kpo wǎtɔn děgba we afɔtɛ́nwe gban", "fr": "deux cent soixante-neuf mille quatre cent trente", "band": "100k-999k", "reversible": false}
+{"int": 270395, "fon": "adɔ̌kpo wǎtɔn děgba we afɔwó afɔɖé kɛnnɛ gbantɔ́n", "fr": "deux cent soixante-dix mille trois cent quatre-vingt-quinze", "band": "100k-999k", "reversible": false}
+{"int": 285652, "fon": "adɔ̌kpo wɛnɛ děgba ɖokpó afɔtántɔn kanɖé wěwe", "fr": "deux cent quatre-vingt-cinq mille six cent cinquante-deux", "band": "100k-999k", "reversible": false}
+{"int": 287241, "fon": "adɔ̌kpo wɛnɛ děgba ɖokpó afɔwó afayizɛ́n kanɖé ɖokpó", "fr": "deux cent quatre-vingt-sept mille deux cent quarante et un", "band": "100k-999k", "reversible": false}
+{"int": 288073, "fon": "adɔ̌kpo wɛnɛ děgba we kanɖé gban atɔn", "fr": "deux cent quatre-vingt-huit mille soixante-treize", "band": "100k-999k", "reversible": false}
+{"int": 302511, "fon": "adɔ̌kpo afɔtɔn afɔwó afɔwe kanwe gban ɖokpó", "fr": "trois cent deux mille cinq cent onze", "band": "100k-999k", "reversible": false}
+{"int": 309267, "fon": "adɔ̌kpo afɔtɔn děgba we afayizɛ́n kanɖé koatɔ́n we", "fr": "trois cent neuf mille deux cent soixante-sept", "band": "100k-999k", "reversible": false}
+{"int": 320281, "fon": "adɔ̌kpo afɔtɔn ɖokpó afɔɖé kanwe ɖokpó", "fr": "trois cent vingt mille deux cent quatre-vingt-un", "band": "100k-999k", "reversible": false}
+{"int": 333238, "fon": "adɔ̌kpo afɔtɔn ɖokpó děgba atɔn afayizɛ́n gbantɔ́n atɔn", "fr": "trois cent trente-trois mille deux cent trente-huit", "band": "100k-999k", "reversible": false}
+{"int": 333752, "fon": "adɔ̌kpo afɔtɔn ɖokpó děgba atɔn afɔtántɔn kantɔn gban we", "fr": "trois cent trente-trois mille sept cent cinquante-deux", "band": "100k-999k", "reversible": false}
+{"int": 338651, "fon": "adɔ̌kpo afɔtɔn ɖokpó děgba ɛnɛ afɔwó nǔwɔntɔn kanɖé wǒ-ɖokpó", "fr": "trois cent trente-huit mille six cent cinquante et un", "band": "100k-999k", "reversible": false}
+{"int": 348237, "fon": "adɔ̌kpo afɔtɔn we děgba we afɔɖé gbantɔ́n we", "fr": "trois cent quarante-huit mille deux cent trente-sept", "band": "100k-999k", "reversible": false}
+{"int": 360222, "fon": "adɔ̌kpo afɔtɔn atɔn afɔɖé ko we", "fr": "trois cent soixante mille deux cent vingt-deux", "band": "100k-999k", "reversible": false}
+{"int": 361650, "fon": "adɔ̌kpo afɔtɔn atɔn afɔtántɔn kanɖé wǒ", "fr": "trois cent soixante et un mille six cent cinquante", "band": "100k-999k", "reversible": false}
+{"int": 363319, "fon": "adɔ̌kpo afɔtɔn atɔn afɔwó afayizɛ́n kanwe gbantɔ́n ɛnɛ", "fr": "trois cent soixante-trois mille trois cent dix-neuf", "band": "100k-999k", "reversible": false}
+{"int": 373903, "fon": "adɔ̌kpo afɔtɔn atɔn děgba atɔn afɔtɛ́nnɛ kanwe ko atɔn", "fr": "trois cent soixante-treize mille neuf cent trois", "band": "100k-999k", "reversible": false}
+{"int": 374680, "fon": "adɔ̌kpo afɔtɔn atɔn děgba atɔn afɔwó nǔwɔntɔn kanwe", "fr": "trois cent soixante-quatorze mille six cent quatre-vingts", "band": "100k-999k", "reversible": false}
+{"int": 378361, "fon": "adɔ̌kpo afɔtɔn atɔn děgba ɛnɛ afɔwó afɔɖé kɛnnɛ ɖokpó", "fr": "trois cent soixante-dix-huit mille trois cent soixante et un", "band": "100k-999k", "reversible": false}
+{"int": 379766, "fon": "adɔ̌kpo afɔtɔn atɔn děgba ɛnɛ afɔwó afɔtántɔn kɛnnɛ ayizɛ́n", "fr": "trois cent soixante-dix-neuf mille sept cent soixante-six", "band": "100k-999k", "reversible": false}
+{"int": 390120, "fon": "adɔ̌kpo afɔtɔn ɛnɛ děgba we afɔwó kantɔn", "fr": "trois cent quatre-vingt-dix mille cent vingt", "band": "100k-999k", "reversible": false}
+{"int": 392136, "fon": "adɔ̌kpo afɔtɔn ɛnɛ děgba atɔn kantɔn afɔtɔn ɖokpó", "fr": "trois cent quatre-vingt-douze mille cent trente-six", "band": "100k-999k", "reversible": false}
+{"int": 392683, "fon": "adɔ̌kpo afɔtɔn ɛnɛ děgba atɔn nǔwɔntɔn kanwe atɔn", "fr": "trois cent quatre-vingt-douze mille six cent quatre-vingt-trois", "band": "100k-999k", "reversible": false}
+{"int": 400000, "fon": "adɔ̌kpo ko", "fr": "quatre cents mille", "band": "100k-999k", "reversible": false}
+{"int": 420015, "fon": "adɔ̌kpo ko ɖokpó afɔtɔn", "fr": "quatre cent vingt mille quinze", "band": "100k-999k", "reversible": false}
+{"int": 423232, "fon": "adɔ̌kpo ko ɖokpó afɔwó afayizɛ́n gban we", "fr": "quatre cent vingt-trois mille deux cent trente-deux", "band": "100k-999k", "reversible": false}
+{"int": 444207, "fon": "adɔ̌kpo ko we děgba ɖokpó afɔɖé tɛ́nwe", "fr": "quatre cent quarante-quatre mille deux cent sept", "band": "100k-999k", "reversible": false}
+{"int": 447235, "fon": "adɔ̌kpo ko we děgba ɖokpó afɔwó afayizɛ́n gbantɔ́n", "fr": "quatre cent quarante-sept mille deux cent trente-cinq", "band": "100k-999k", "reversible": false}
+{"int": 448321, "fon": "adɔ̌kpo ko we děgba we afɔɖé kantɔn ɖokpó", "fr": "quatre cent quarante-huit mille trois cent vingt et un", "band": "100k-999k", "reversible": false}
+{"int": 449759, "fon": "adɔ̌kpo ko we děgba we afɔtántɔn kantɔn gbantɔ́n ɛnɛ", "fr": "quatre cent quarante-neuf mille sept cent cinquante-neuf", "band": "100k-999k", "reversible": false}
+{"int": 466643, "fon": "adɔ̌kpo ko atɔn děgba ɖokpó afɔwó nǔwɔntɔn kanɖé atɔn", "fr": "quatre cent soixante-six mille six cent quarante-trois", "band": "100k-999k", "reversible": false}
+{"int": 468203, "fon": "adɔ̌kpo ko atɔn děgba we afɔɖé atɔn", "fr": "quatre cent soixante-huit mille deux cent trois", "band": "100k-999k", "reversible": false}
+{"int": 470858, "fon": "adɔ̌kpo ko atɔn děgba we afɔwó afɛnɛ kanɖé afɔtɔn atɔn", "fr": "quatre cent soixante-dix mille huit cent cinquante-huit", "band": "100k-999k", "reversible": false}
+{"int": 475190, "fon": "adɔ̌kpo ko atɔn děgba atɔn afɔwó afatɔ́n kɛnnɛ gban", "fr": "quatre cent soixante-quinze mille cent quatre-vingt-dix", "band": "100k-999k", "reversible": false}
+{"int": 482364, "fon": "adɔ̌kpo ko ɛnɛ afɔwó afɔɖé kɛnnɛ ɛnɛ", "fr": "quatre cent quatre-vingt-deux mille trois cent soixante-quatre", "band": "100k-999k", "reversible": false}
+{"int": 487151, "fon": "adɔ̌kpo ko ɛnɛ děgba ɖokpó afɔwó afatɔ́n kantɔn gban ɖokpó", "fr": "quatre cent quatre-vingt-sept mille cent cinquante et un", "band": "100k-999k", "reversible": false}
+{"int": 501124, "fon": "adɔ̌kpo koatɔ́n afatɔ́n kantɔn ɛnɛ", "fr": "cinq cent un mille cent vingt-quatre", "band": "100k-999k", "reversible": false}
+{"int": 517821, "fon": "adɔ̌kpo koatɔ́n děgba ɛnɛ afɔtɛ́nnɛ ko ɖokpó", "fr": "cinq cent dix-sept mille huit cent vingt et un", "band": "100k-999k", "reversible": false}
+{"int": 519093, "fon": "adɔ̌kpo koatɔ́n děgba ɛnɛ afɔwó afatɔ́n kanwe wǎtɔn", "fr": "cinq cent dix-neuf mille quatre-vingt-treize", "band": "100k-999k", "reversible": false}
+{"int": 526117, "fon": "adɔ̌kpo koatɔ́n ɖokpó děgba ɖokpó afɔwó kanwe gbantɔ́n we", "fr": "cinq cent vingt-six mille cent dix-sept", "band": "100k-999k", "reversible": false}
+{"int": 531712, "fon": "adɔ̌kpo koatɔ́n ɖokpó děgba we afɔwó afɔtántɔn kanwe gban we", "fr": "cinq cent trente et un mille sept cent douze", "band": "100k-999k", "reversible": false}
+{"int": 532322, "fon": "adɔ̌kpo koatɔ́n ɖokpó děgba atɔn afɔɖé kantɔn we", "fr": "cinq cent trente-deux mille trois cent vingt-deux", "band": "100k-999k", "reversible": false}
+{"int": 544151, "fon": "adɔ̌kpo koatɔ́n we děgba ɖokpó kantɔn gban ɖokpó", "fr": "cinq cent quarante-quatre mille cent cinquante et un", "band": "100k-999k", "reversible": false}
+{"int": 548462, "fon": "adɔ̌kpo koatɔ́n we děgba we afɔwe kanɖé ko we", "fr": "cinq cent quarante-huit mille quatre cent soixante-deux", "band": "100k-999k", "reversible": false}
+{"int": 550664, "fon": "adɔ̌kpo koatɔ́n we děgba we afɔwó nǔwɔntɔn kanɖé ko ɛnɛ", "fr": "cinq cent cinquante mille six cent soixante-quatre", "band": "100k-999k", "reversible": false}
+{"int": 563298, "fon": "adɔ̌kpo koatɔ́n atɔn afɔwó afayizɛ́n kanwe afɔtɔn atɔn", "fr": "cinq cent soixante-trois mille deux cent quatre-vingt-dix-huit", "band": "100k-999k", "reversible": false}
+{"int": 582662, "fon": "adɔ̌kpo koatɔ́n ɛnɛ afɔwó nǔwɔntɔn kanɖé ko we", "fr": "cinq cent quatre-vingt-deux mille six cent soixante-deux", "band": "100k-999k", "reversible": false}
+{"int": 593554, "fon": "adɔ̌kpo koatɔ́n ɛnɛ děgba atɔn afɔtɛ́nwe kantɔn gban ɛnɛ", "fr": "cinq cent quatre-vingt-treize mille cinq cent cinquante-quatre", "band": "100k-999k", "reversible": false}
+{"int": 612262, "fon": "adɔ̌kpo gban děgba atɔn afɔɖé kanɖé ko we", "fr": "six cent douze mille deux cent soixante-deux", "band": "100k-999k", "reversible": false}
+{"int": 634150, "fon": "adɔ̌kpo gban ɖokpó děgba atɔn afɔwó kantɔn gban", "fr": "six cent trente-quatre mille cent cinquante", "band": "100k-999k", "reversible": false}
+{"int": 662262, "fon": "adɔ̌kpo gban atɔn afɔwó afɔɖé kanɖé ko we", "fr": "six cent soixante-deux mille deux cent soixante-deux", "band": "100k-999k", "reversible": false}
+{"int": 672092, "fon": "adɔ̌kpo gban atɔn děgba atɔn kanwe wěwe", "fr": "six cent soixante-douze mille quatre-vingt-douze", "band": "100k-999k", "reversible": false}
+{"int": 678478, "fon": "adɔ̌kpo gban atɔn děgba ɛnɛ afɔwó afɔwe kanɖé gbantɔ́n atɔn", "fr": "six cent soixante-dix-huit mille quatre cent soixante-dix-huit", "band": "100k-999k", "reversible": false}
+{"int": 679364, "fon": "adɔ̌kpo gban atɔn děgba ɛnɛ afɔwó afayizɛ́n kɛnnɛ ɛnɛ", "fr": "six cent soixante-dix-neuf mille trois cent soixante-quatre", "band": "100k-999k", "reversible": false}
+{"int": 687080, "fon": "adɔ̌kpo gban ɛnɛ děgba ɖokpó afɔwó afatɔ́n kanwe", "fr": "six cent quatre-vingt-sept mille quatre-vingts", "band": "100k-999k", "reversible": false}
+{"int": 688153, "fon": "adɔ̌kpo gban ɛnɛ děgba we kantɔn gban atɔn", "fr": "six cent quatre-vingt-huit mille cent cinquante-trois", "band": "100k-999k", "reversible": false}
+{"int": 708792, "fon": "adɔ̌kpo gbantɔ́n děgba we nǔwɔntɔn kɛnnɛ gban we", "fr": "sept cent huit mille sept cent quatre-vingt-douze", "band": "100k-999k", "reversible": false}
+{"int": 710805, "fon": "adɔ̌kpo gbantɔ́n děgba we afɔwó afɛnɛ atɔ́ɔ́n", "fr": "sept cent dix mille huit cent cinq", "band": "100k-999k", "reversible": false}
+{"int": 725550, "fon": "adɔ̌kpo gbantɔ́n ɖokpó děgba ɖokpó afɔtɛ́nwe kantɔn gban", "fr": "sept cent vingt-cinq mille cinq cent cinquante", "band": "100k-999k", "reversible": false}
+{"int": 750810, "fon": "adɔ̌kpo gbantɔ́n we děgba we afɔwó afɛnɛ wǒ", "fr": "sept cent cinquante mille huit cent dix", "band": "100k-999k", "reversible": false}
+{"int": 765095, "fon": "adɔ̌kpo gbantɔ́n atɔn děgba ɖokpó afatɔ́n kanwe afɔtɔn", "fr": "sept cent soixante-cinq mille quatre-vingt-quinze", "band": "100k-999k", "reversible": false}
+{"int": 768061, "fon": "adɔ̌kpo gbantɔ́n atɔn děgba we kanɖé ko ɖokpó", "fr": "sept cent soixante-huit mille soixante et un", "band": "100k-999k", "reversible": false}
+{"int": 772642, "fon": "adɔ̌kpo gbantɔ́n atɔn děgba atɔn nǔwɔntɔn kanɖé we", "fr": "sept cent soixante-douze mille six cent quarante-deux", "band": "100k-999k", "reversible": false}
+{"int": 792094, "fon": "adɔ̌kpo gbantɔ́n ɛnɛ děgba atɔn kanwe wɛnɛ", "fr": "sept cent quatre-vingt-douze mille quatre-vingt-quatorze", "band": "100k-999k", "reversible": false}
+{"int": 799330, "fon": "adɔ̌kpo gbantɔ́n ɛnɛ děgba ɛnɛ afɔwó afayizɛ́n kantɔn wǒ", "fr": "sept cent quatre-vingt-dix-neuf mille trois cent trente", "band": "100k-999k", "reversible": false}
+{"int": 802448, "fon": "adɔ̌kpo kanɖé afɔwó afɔwe kanɖé tántɔn", "fr": "huit cent deux mille quatre cent quarante-huit", "band": "100k-999k", "reversible": false}
+{"int": 812526, "fon": "adɔ̌kpo kanɖé děgba atɔn afɔwe kantɔn ayizɛ́n", "fr": "huit cent douze mille cinq cent vingt-six", "band": "100k-999k", "reversible": false}
+{"int": 815198, "fon": "adɔ̌kpo kanɖé děgba atɔn afɔwó afatɔ́n kɛnnɛ gbantɔ́n atɔn", "fr": "huit cent quinze mille cent quatre-vingt-dix-huit", "band": "100k-999k", "reversible": false}
+{"int": 824586, "fon": "adɔ̌kpo kanɖé ɖokpó děgba ɖokpó afɔwe kɛnnɛ koatɔ́n ɖokpó", "fr": "huit cent vingt-quatre mille cinq cent quatre-vingt-six", "band": "100k-999k", "reversible": false}
+{"int": 835343, "fon": "adɔ̌kpo kanɖé ɖokpó děgba atɔn afɔwó afayizɛ́n kantɔn ko atɔn", "fr": "huit cent trente-cinq mille trois cent quarante-trois", "band": "100k-999k", "reversible": false}
+{"int": 839945, "fon": "adɔ̌kpo kanɖé ɖokpó děgba ɛnɛ afɔwó afɔtɛ́nnɛ kantɔn koatɔ́n", "fr": "huit cent trente-neuf mille neuf cent quarante-cinq", "band": "100k-999k", "reversible": false}
+{"int": 870763, "fon": "adɔ̌kpo kanɖé atɔn děgba we afɔwó nǔwɔntɔn kɛnnɛ atɔn", "fr": "huit cent soixante-dix mille sept cent soixante-trois", "band": "100k-999k", "reversible": false}
+{"int": 872343, "fon": "adɔ̌kpo kanɖé atɔn děgba atɔn afɔɖé kantɔn ko atɔn", "fr": "huit cent soixante-douze mille trois cent quarante-trois", "band": "100k-999k", "reversible": false}
+{"int": 877236, "fon": "adɔ̌kpo kanɖé atɔn děgba ɛnɛ afayizɛ́n gbantɔ́n ɖokpó", "fr": "huit cent soixante-dix-sept mille deux cent trente-six", "band": "100k-999k", "reversible": false}
+{"int": 885884, "fon": "adɔ̌kpo kanɖé ɛnɛ děgba ɖokpó afɔtɛ́nnɛ kanwe ɛnɛ", "fr": "huit cent quatre-vingt-cinq mille huit cent quatre-vingt-quatre", "band": "100k-999k", "reversible": false}
+{"int": 908577, "fon": "adɔ̌kpo kanɖé atɔ́ɔ́n děgba we afɔwe kɛnnɛ afɔtɔn we", "fr": "neuf cent huit mille cinq cent soixante-dix-sept", "band": "100k-999k", "reversible": false}
+{"int": 910891, "fon": "adɔ̌kpo kanɖé atɔ́ɔ́n děgba we afɔwó afɛnɛ kanwe wǒ-ɖokpó", "fr": "neuf cent dix mille huit cent quatre-vingt-onze", "band": "100k-999k", "reversible": false}
+{"int": 918011, "fon": "adɔ̌kpo kanɖé atɔ́ɔ́n děgba ɛnɛ afɔwó wǒ-ɖokpó", "fr": "neuf cent dix-huit mille onze", "band": "100k-999k", "reversible": false}
+{"int": 920391, "fon": "adɔ̌kpo kanɖé ayizɛ́n afɔɖé kɛnnɛ gban ɖokpó", "fr": "neuf cent vingt mille trois cent quatre-vingt-onze", "band": "100k-999k", "reversible": false}
+{"int": 925622, "fon": "adɔ̌kpo kanɖé ayizɛ́n děgba ɖokpó afɔtántɔn ko we", "fr": "neuf cent vingt-cinq mille six cent vingt-deux", "band": "100k-999k", "reversible": false}
+{"int": 933980, "fon": "adɔ̌kpo kanɖé ayizɛ́n děgba atɔn afɔtɛ́nnɛ kɛnnɛ ko", "fr": "neuf cent trente-trois mille neuf cent quatre-vingts", "band": "100k-999k", "reversible": false}
+{"int": 934794, "fon": "adɔ̌kpo kanɖé ayizɛ́n děgba atɔn afɔwó nǔwɔntɔn kɛnnɛ gban ɛnɛ", "fr": "neuf cent trente-quatre mille sept cent quatre-vingt-quatorze", "band": "100k-999k", "reversible": false}
+{"int": 938742, "fon": "adɔ̌kpo kanɖé ayizɛ́n děgba ɛnɛ afɔwó nǔwɔntɔn kantɔn ko we", "fr": "neuf cent trente-huit mille sept cent quarante-deux", "band": "100k-999k", "reversible": false}
+{"int": 941204, "fon": "adɔ̌kpo kanɖé tɛ́nwe afayizɛ́n ɛnɛ", "fr": "neuf cent quarante et un mille deux cent quatre", "band": "100k-999k", "reversible": false}
+{"int": 950132, "fon": "adɔ̌kpo kanɖé tɛ́nwe děgba we afɔwó kantɔn wěwe", "fr": "neuf cent cinquante mille cent trente-deux", "band": "100k-999k", "reversible": false}
+{"int": 950155, "fon": "adɔ̌kpo kanɖé tɛ́nwe děgba we afɔwó kantɔn gbantɔ́n", "fr": "neuf cent cinquante mille cent cinquante-cinq", "band": "100k-999k", "reversible": false}
+{"int": 956253, "fon": "adɔ̌kpo kanɖé tɛ́nwe děgba ɛnɛ afɔɖé kanɖé wǎtɔn", "fr": "neuf cent cinquante-six mille deux cent cinquante-trois", "band": "100k-999k", "reversible": false}
+{"int": 960394, "fon": "adɔ̌kpo kanɖé tántɔn afɔɖé kɛnnɛ gban ɛnɛ", "fr": "neuf cent soixante mille trois cent quatre-vingt-quatorze", "band": "100k-999k", "reversible": false}
+{"int": 969634, "fon": "adɔ̌kpo kanɖé tántɔn děgba we afɔtántɔn gban ɛnɛ", "fr": "neuf cent soixante-neuf mille six cent trente-quatre", "band": "100k-999k", "reversible": false}
+{"int": 975136, "fon": "adɔ̌kpo kanɖé tántɔn děgba atɔn afɔwó afatɔ́n kantɔn afɔtɔn ɖokpó", "fr": "neuf cent soixante-quinze mille cent trente-six", "band": "100k-999k", "reversible": false}
+{"int": 984642, "fon": "adɔ̌kpo kanɖé tɛ́nnɛ děgba ɖokpó nǔwɔntɔn kanɖé we", "fr": "neuf cent quatre-vingt-quatre mille six cent quarante-deux", "band": "100k-999k", "reversible": false}
+{"int": 987204, "fon": "adɔ̌kpo kanɖé tɛ́nnɛ děgba ɖokpó afɔwó afayizɛ́n ɛnɛ", "fr": "neuf cent quatre-vingt-sept mille deux cent quatre", "band": "100k-999k", "reversible": false}
+{"int": 999999, "fon": "adɔ̌kpo kanɖé tɛ́nnɛ děgba ɛnɛ afɔwó afɔtɛ́nnɛ kɛnnɛ gbantɔ́n ɛnɛ", "fr": "neuf cent quatre-vingt-dix-neuf mille neuf cent quatre-vingt-dix-neuf", "band": "100k-999k", "reversible": false}
+{"int": 1000000, "fon": "lǐvi ɖokpó", "fr": "un million", "band": "millions", "reversible": false}
+{"int": 1000001, "fon": "lǐvi ɖokpó ɖokpó", "fr": "un million un", "band": "millions", "reversible": false}
+{"int": 1435874, "fon": "lǐvi ɖokpó adɔ̌kpo ko ɖokpó děgba atɔn afɔwó afɔtɛ́nnɛ kanɖé gban ɛnɛ", "fr": "un million quatre cent trente-cinq mille huit cent soixante-quatorze", "band": "millions", "reversible": false}
+{"int": 2000000, "fon": "lǐvi we", "fr": "deux millions", "band": "millions", "reversible": false}
+{"int": 2815992, "fon": "lǐvi we adɔ̌kpo kanɖé děgba atɔn afɔwó afɔtɛ́nnɛ kɛnnɛ gban we", "fr": "deux millions huit cent quinze mille neuf cent quatre-vingt-douze", "band": "millions", "reversible": false}
+{"int": 3000000, "fon": "lǐvi atɔn", "fr": "trois millions", "band": "millions", "reversible": false}
+{"int": 5000000, "fon": "lǐvi atɔ́ɔ́n", "fr": "cinq millions", "band": "millions", "reversible": false}
+{"int": 10000000, "fon": "lǐvi wǒ", "fr": "dix millions", "band": "millions", "reversible": false}
+{"int": 27226563, "fon": "lǐvi koatɔ́n we adɔ̌kpo wǒ-ɖokpó děgba ɖokpó afɔwó afɔwe kɛnnɛ atɔn", "fr": "vingt-sept millions deux cent vingt-six mille cinq cent soixante-trois", "band": "millions", "reversible": false}
+{"int": 48659674, "fon": "lǐvi kanɖé tántɔn adɔ̌kpo gban we děgba ɛnɛ afɔwó afɔtántɔn kanɖé gban ɛnɛ", "fr": "quarante-huit millions six cent cinquante-neuf mille six cent soixante-quatorze", "band": "millions", "reversible": false}
+{"int": 50621604, "fon": "lǐvi kanɖé wǒ adɔ̌kpo gban ɖokpó afɔtántɔn ɛnɛ", "fr": "cinquante millions six cent vingt et un mille six cent quatre", "band": "millions", "reversible": false}
+{"int": 76133802, "fon": "lǐvi kanɖé gbantɔ́n ɖokpó adɔ̌kpo ayizɛ́n děgba atɔn afɔtɛ́nnɛ we", "fr": "soixante-seize millions cent trente-trois mille huit cent deux", "band": "millions", "reversible": false}
+{"int": 92048514, "fon": "lǐvi kanwe wěwe adɔ̌kpo we děgba we afɔwe kanwe gban ɛnɛ", "fr": "quatre-vingt-douze millions quarante-huit mille cinq cent quatorze", "band": "millions", "reversible": false}
+{"int": 100000000, "fon": "lǐvi kanwe ko", "fr": "cent millions", "band": "millions", "reversible": false}
+{"int": 101273738, "fon": "lǐvi kanwe ko ɖokpó adɔ̌kpo wǎtɔn děgba atɔn afɔtántɔn kantɔn afɔtɔn atɔn", "fr": "cent un millions deux cent soixante-treize mille sept cent trente-huit", "band": "millions", "reversible": false}
+{"int": 125173718, "fon": "lǐvi kantɔn atɔ́ɔ́n adɔ̌kpo tántɔn děgba atɔn afɔtántɔn kanwe gbantɔ́n atɔn", "fr": "cent vingt-cinq millions cent soixante-treize mille sept cent dix-huit", "band": "millions", "reversible": false}
+{"int": 134815413, "fon": "lǐvi kantɔn wɛnɛ adɔ̌kpo kanɖé děgba atɔn afɔwó afɔtɛ́nwe wǎtɔn", "fr": "cent trente-quatre millions huit cent quinze mille quatre cent treize", "band": "millions", "reversible": false}
+{"int": 137674237, "fon": "lǐvi kantɔn afɔtɔn we adɔ̌kpo gban atɔn děgba atɔn afɔwó afɔɖé gbantɔ́n we", "fr": "cent trente-sept millions six cent soixante-quatorze mille deux cent trente-sept", "band": "millions", "reversible": false}
+{"int": 159220114, "fon": "lǐvi kantɔn gbantɔ́n ɛnɛ adɔ̌kpo wǒ-ɖokpó kanwe gban ɛnɛ", "fr": "cent cinquante-neuf millions deux cent vingt mille cent quatorze", "band": "millions", "reversible": false}
+{"int": 183204745, "fon": "lǐvi kɛnnɛ ko atɔn adɔ̌kpo wǒ děgba ɖokpó nǔwɔntɔn kantɔn koatɔ́n", "fr": "cent quatre-vingt-trois millions deux cent quatre mille sept cent quarante-cinq", "band": "millions", "reversible": false}
+{"int": 187860433, "fon": "lǐvi kɛnnɛ koatɔ́n we adɔ̌kpo kanɖé atɔn afɔwe gban atɔn", "fr": "cent quatre-vingt-sept millions huit cent soixante mille quatre cent trente-trois", "band": "millions", "reversible": false}
+{"int": 205095531, "fon": "lǐvi afɔɖé atɔ́ɔ́n adɔ̌kpo ɛnɛ děgba atɔn afɔwó afɔtɛ́nwe kantɔn wǒ-ɖokpó", "fr": "deux cent cinq millions quatre-vingt-quinze mille cinq cent trente et un", "band": "millions", "reversible": false}
+{"int": 206986733, "fon": "lǐvi afɔɖé ayizɛ́n adɔ̌kpo kanɖé tɛ́nnɛ děgba ɖokpó afɔwó nǔwɔntɔn kantɔn wǎtɔn", "fr": "deux cent six millions neuf cent quatre-vingt-six mille sept cent trente-trois", "band": "millions", "reversible": false}
+{"int": 212564862, "fon": "lǐvi afɔɖé wěwe adɔ̌kpo koatɔ́n atɔn děgba ɖokpó afɛnɛ kanɖé ko we", "fr": "deux cent douze millions cinq cent soixante-quatre mille huit cent soixante-deux", "band": "millions", "reversible": false}
+{"int": 214814138, "fon": "lǐvi afɔɖé wɛnɛ adɔ̌kpo kanɖé děgba atɔn afɔwó kantɔn afɔtɔn atɔn", "fr": "deux cent quatorze millions huit cent quatorze mille cent trente-huit", "band": "millions", "reversible": false}
+{"int": 226681936, "fon": "lǐvi afɔɖé koatɔ́n ɖokpó adɔ̌kpo gban ɛnɛ afɔtɛ́nnɛ kantɔn afɔtɔn ɖokpó", "fr": "deux cent vingt-six millions six cent quatre-vingt-un mille neuf cent trente-six", "band": "millions", "reversible": false}
+{"int": 230460134, "fon": "lǐvi afɔɖé gban adɔ̌kpo ko atɔn kantɔn wɛnɛ", "fr": "deux cent trente millions quatre cent soixante mille cent trente-quatre", "band": "millions", "reversible": false}
+{"int": 242206079, "fon": "lǐvi afɔɖé kanɖé we adɔ̌kpo wǒ děgba ɖokpó afɔwó kanɖé gbantɔ́n ɛnɛ", "fr": "deux cent quarante-deux millions deux cent six mille soixante-dix-neuf", "band": "millions", "reversible": false}
+{"int": 253188235, "fon": "lǐvi afɔɖé kanɖé wǎtɔn adɔ̌kpo tɛ́nnɛ děgba we afɔɖé gbantɔ́n", "fr": "deux cent cinquante-trois millions cent quatre-vingt-huit mille deux cent trente-cinq", "band": "millions", "reversible": false}
+{"int": 263897676, "fon": "lǐvi afɔɖé kanɖé ko atɔn adɔ̌kpo kanɖé ɛnɛ děgba ɛnɛ afɔtántɔn kanɖé gbantɔ́n ɖokpó", "fr": "deux cent soixante-trois millions huit cent quatre-vingt-dix-sept mille six cent soixante-seize", "band": "millions", "reversible": false}
+{"int": 274506211, "fon": "lǐvi afɔɖé kanɖé gban ɛnɛ adɔ̌kpo koatɔ́n děgba ɖokpó afɔwó afɔɖé wǒ-ɖokpó", "fr": "deux cent soixante-quatorze millions cinq cent six mille deux cent onze", "band": "millions", "reversible": false}
+{"int": 305713332, "fon": "lǐvi afɔɖé kanwe koatɔ́n adɔ̌kpo gbantɔ́n děgba atɔn afayizɛ́n kantɔn wěwe", "fr": "trois cent cinq millions sept cent treize mille trois cent trente-deux", "band": "millions", "reversible": false}
+{"int": 309071259, "fon": "lǐvi afɔɖé kanwe koatɔ́n ɛnɛ adɔ̌kpo atɔn děgba we afɔwó afayizɛ́n kanɖé afɔtɔn ɛnɛ", "fr": "trois cent neuf millions soixante et onze mille deux cent cinquante-neuf", "band": "millions", "reversible": false}
+{"int": 318457352, "fon": "lǐvi afɔɖé kanwe gbantɔ́n atɔn adɔ̌kpo ko we děgba ɛnɛ afayizɛ́n kantɔn gban we", "fr": "trois cent dix-huit millions quatre cent cinquante-sept mille trois cent cinquante-deux", "band": "millions", "reversible": false}
+{"int": 323468580, "fon": "lǐvi afɔɖé kantɔn atɔn adɔ̌kpo ko atɔn děgba we afɔwe kɛnnɛ ko", "fr": "trois cent vingt-trois millions quatre cent soixante-huit mille cinq cent quatre-vingts", "band": "millions", "reversible": false}
+{"int": 324142470, "fon": "lǐvi afɔɖé kantɔn ɛnɛ adɔ̌kpo tɛ́nwe afɔwó afɔwe kanɖé gban", "fr": "trois cent vingt-quatre millions cent quarante-deux mille quatre cent soixante-dix", "band": "millions", "reversible": false}
+{"int": 327283245, "fon": "lǐvi afɔɖé kantɔn tɛ́nwe adɔ̌kpo wɛnɛ afɔwó afayizɛ́n kanɖé atɔ́ɔ́n", "fr": "trois cent vingt-sept millions deux cent quatre-vingt-trois mille deux cent quarante-cinq", "band": "millions", "reversible": false}
+{"int": 333091877, "fon": "lǐvi afɔɖé kantɔn wǎtɔn adɔ̌kpo ɛnɛ děgba we afɔwó afɔtɛ́nnɛ kanɖé gbantɔ́n we", "fr": "trois cent trente-trois millions quatre-vingt-onze mille huit cent soixante-dix-sept", "band": "millions", "reversible": false}
+{"int": 334310361, "fon": "lǐvi afɔɖé kantɔn wɛnɛ adɔ̌kpo afɔtɔn děgba we afɔwó afɔɖé kɛnnɛ ɖokpó", "fr": "trois cent trente-quatre millions trois cent dix mille trois cent soixante et un", "band": "millions", "reversible": false}
+{"int": 337808455, "fon": "lǐvi afɔɖé kantɔn afɔtɔn we adɔ̌kpo kanɖé děgba we afɔwe kanɖé afɔtɔn", "fr": "trois cent trente-sept millions huit cent huit mille quatre cent cinquante-cinq", "band": "millions", "reversible": false}
+{"int": 338064353, "fon": "lǐvi afɔɖé kantɔn afɔtɔn atɔn adɔ̌kpo atɔn děgba ɖokpó afɔɖé kantɔn gban atɔn", "fr": "trois cent trente-huit millions soixante-quatre mille trois cent cinquante-trois", "band": "millions", "reversible": false}
+{"int": 347012478, "fon": "lǐvi afɔɖé kantɔn koatɔ́n we děgba atɔn afɔwe kanɖé gbantɔ́n atɔn", "fr": "trois cent quarante-sept millions douze mille quatre cent soixante-dix-huit", "band": "millions", "reversible": false}
+{"int": 351236225, "fon": "lǐvi afɔɖé kantɔn gban ɖokpó adɔ̌kpo wǒ-ɖokpó děgba ɛnɛ afɔɖé koatɔ́n", "fr": "trois cent cinquante et un millions deux cent trente-six mille deux cent vingt-cinq", "band": "millions", "reversible": false}
+{"int": 355549587, "fon": "lǐvi afɔɖé kantɔn gbantɔ́n adɔ̌kpo koatɔ́n we děgba we afɔtɛ́nwe kɛnnɛ koatɔ́n we", "fr": "trois cent cinquante-cinq millions cinq cent quarante-neuf mille cinq cent quatre-vingt-sept", "band": "millions", "reversible": false}
+{"int": 360905654, "fon": "lǐvi afɔɖé kɛnnɛ adɔ̌kpo kanɖé atɔ́ɔ́n děgba ɖokpó afɔtántɔn kanɖé wɛnɛ", "fr": "trois cent soixante millions neuf cent cinq mille six cent cinquante-quatre", "band": "millions", "reversible": false}
+{"int": 372178705, "fon": "lǐvi afɔɖé kɛnnɛ wěwe adɔ̌kpo tántɔn děgba ɛnɛ afɔwó nǔwɔntɔn kanwe koatɔ́n", "fr": "trois cent soixante-douze millions cent soixante-dix-huit mille sept cent cinq", "band": "millions", "reversible": false}
+{"int": 392079829, "fon": "lǐvi afɔɖé kɛnnɛ gban we adɔ̌kpo atɔn děgba ɛnɛ afɔwó afɔtɛ́nnɛ koatɔ́n ɛnɛ", "fr": "trois cent quatre-vingt-douze millions soixante-dix-neuf mille huit cent vingt-neuf", "band": "millions", "reversible": false}
+{"int": 408104143, "fon": "lǐvi afɔwe tántɔn adɔ̌kpo atɔ́ɔ́n děgba ɖokpó kantɔn ko atɔn", "fr": "quatre cent huit millions cent quatre mille cent quarante-trois", "band": "millions", "reversible": false}
+{"int": 414600440, "fon": "lǐvi afɔwe wɛnɛ adɔ̌kpo gban afɔwe kanɖé", "fr": "quatre cent quatorze millions six cents mille quatre cent quarante", "band": "millions", "reversible": false}
+{"int": 433074125, "fon": "lǐvi afɔwe gban atɔn adɔ̌kpo atɔn děgba atɔn afɔwó kantɔn atɔ́ɔ́n", "fr": "quatre cent trente-trois millions soixante-quatorze mille cent vingt-cinq", "band": "millions", "reversible": false}
+{"int": 437019893, "fon": "lǐvi afɔwe gbantɔ́n we děgba ɛnɛ afɔwó afɔtɛ́nnɛ kanwe wǎtɔn", "fr": "quatre cent trente-sept millions dix-neuf mille huit cent quatre-vingt-treize", "band": "millions", "reversible": false}
+{"int": 439508549, "fon": "lǐvi afɔwe gbantɔ́n ɛnɛ adɔ̌kpo koatɔ́n děgba we afɔwe kantɔn koatɔ́n ɛnɛ", "fr": "quatre cent trente-neuf millions cinq cent huit mille cinq cent quarante-neuf", "band": "millions", "reversible": false}
+{"int": 452450815, "fon": "lǐvi afɔwe kanɖé wěwe adɔ̌kpo ko we děgba we afɔwó afɛnɛ afɔtɔn", "fr": "quatre cent cinquante-deux millions quatre cent cinquante mille huit cent quinze", "band": "millions", "reversible": false}
+{"int": 462588882, "fon": "lǐvi afɔwe kanɖé ko we adɔ̌kpo koatɔ́n ɛnɛ děgba we afɛnɛ kanwe we", "fr": "quatre cent soixante-deux millions cinq cent quatre-vingt-huit mille huit cent quatre-vingt-deux", "band": "millions", "reversible": false}
+{"int": 464102056, "fon": "lǐvi afɔwe kanɖé ko ɛnɛ adɔ̌kpo atɔ́ɔ́n afɔwó kanɖé afɔtɔn ɖokpó", "fr": "quatre cent soixante-quatre millions cent deux mille cinquante-six", "band": "millions", "reversible": false}
+{"int": 467609283, "fon": "lǐvi afɔwe kanɖé koatɔ́n we adɔ̌kpo gban děgba we afayizɛ́n kanwe atɔn", "fr": "quatre cent soixante-sept millions six cent neuf mille deux cent quatre-vingt-trois", "band": "millions", "reversible": false}
+{"int": 469213197, "fon": "lǐvi afɔwe kanɖé koatɔ́n ɛnɛ adɔ̌kpo wǒ děgba atɔn afatɔ́n kɛnnɛ gbantɔ́n we", "fr": "quatre cent soixante-neuf millions deux cent treize mille cent quatre-vingt-dix-sept", "band": "millions", "reversible": false}
+{"int": 469574364, "fon": "lǐvi afɔwe kanɖé koatɔ́n ɛnɛ adɔ̌kpo koatɔ́n atɔn děgba atɔn afɔwó afɔɖé kɛnnɛ ɛnɛ", "fr": "quatre cent soixante-neuf millions cinq cent soixante-quatorze mille trois cent soixante-quatre", "band": "millions", "reversible": false}
+{"int": 475364121, "fon": "lǐvi afɔwe kanɖé gbantɔ́n adɔ̌kpo afɔtɔn atɔn děgba ɖokpó kantɔn ɖokpó", "fr": "quatre cent soixante-quinze millions trois cent soixante-quatre mille cent vingt et un", "band": "millions", "reversible": false}
+{"int": 475765466, "fon": "lǐvi afɔwe kanɖé gbantɔ́n adɔ̌kpo gbantɔ́n atɔn děgba ɖokpó afɔtɛ́nwe kanɖé koatɔ́n ɖokpó", "fr": "quatre cent soixante-quinze millions sept cent soixante-cinq mille quatre cent soixante-six", "band": "millions", "reversible": false}
+{"int": 500277266, "fon": "lǐvi afɔwe kanwe ko adɔ̌kpo wǎtɔn děgba ɛnɛ afayizɛ́n kanɖé koatɔ́n ɖokpó", "fr": "cinq cents millions deux cent soixante-dix-sept mille deux cent soixante-six", "band": "millions", "reversible": false}
+{"int": 509079792, "fon": "lǐvi afɔwe kanwe koatɔ́n ɛnɛ adɔ̌kpo atɔn děgba ɛnɛ afɔwó afɔtántɔn kɛnnɛ gban we", "fr": "cinq cent neuf millions soixante-dix-neuf mille sept cent quatre-vingt-douze", "band": "millions", "reversible": false}
+{"int": 511173760, "fon": "lǐvi afɔwe kanwe gban ɖokpó adɔ̌kpo tántɔn děgba atɔn afɔtántɔn kɛnnɛ", "fr": "cinq cent onze millions cent soixante-treize mille sept cent soixante", "band": "millions", "reversible": false}
+{"int": 545518647, "fon": "lǐvi afɔwe kantɔn koatɔ́n adɔ̌kpo koatɔ́n děgba ɛnɛ afɔwó nǔwɔntɔn kanɖé tɛ́nwe", "fr": "cinq cent quarante-cinq millions cinq cent dix-huit mille six cent quarante-sept", "band": "millions", "reversible": false}
+{"int": 549868899, "fon": "lǐvi afɔwe kantɔn koatɔ́n ɛnɛ adɔ̌kpo kanɖé atɔn děgba we afɛnɛ kanwe afɔtɔn ɛnɛ", "fr": "cinq cent quarante-neuf millions huit cent soixante-huit mille huit cent quatre-vingt-dix-neuf", "band": "millions", "reversible": false}
+{"int": 550136331, "fon": "lǐvi afɔwe kantɔn gban adɔ̌kpo ayizɛ́n děgba ɛnɛ afɔɖé kantɔn wǒ-ɖokpó", "fr": "cinq cent cinquante millions cent trente-six mille trois cent trente et un", "band": "millions", "reversible": false}
+{"int": 554462378, "fon": "lǐvi afɔwe kantɔn gban ɛnɛ adɔ̌kpo ko atɔn afɔwó afɔɖé kɛnnɛ afɔtɔn atɔn", "fr": "cinq cent cinquante-quatre millions quatre cent soixante-deux mille trois cent soixante-dix-huit", "band": "millions", "reversible": false}
+{"int": 559260221, "fon": "lǐvi afɔwe kantɔn gbantɔ́n ɛnɛ adɔ̌kpo wǎtɔn afɔɖé ko ɖokpó", "fr": "cinq cent cinquante-neuf millions deux cent soixante mille deux cent vingt et un", "band": "millions", "reversible": false}
+{"int": 579158427, "fon": "lǐvi afɔwe kɛnnɛ afɔtɔn ɛnɛ adɔ̌kpo tɛ́nwe děgba ɛnɛ afɔwó afɔwe koatɔ́n we", "fr": "cinq cent soixante-dix-neuf millions cent cinquante-huit mille quatre cent vingt-sept", "band": "millions", "reversible": false}
+{"int": 589343096, "fon": "lǐvi afɔwe kɛnnɛ koatɔ́n ɛnɛ adɔ̌kpo afɔtɔn we afɔwó afatɔ́n kanwe afɔtɔn ɖokpó", "fr": "cinq cent quatre-vingt-neuf millions trois cent quarante-trois mille quatre-vingt-seize", "band": "millions", "reversible": false}
+{"int": 596295870, "fon": "lǐvi afɔwe kɛnnɛ gbantɔ́n ɖokpó adɔ̌kpo wɛnɛ děgba atɔn afɔwó afɔtɛ́nnɛ kanɖé gban", "fr": "cinq cent quatre-vingt-seize millions deux cent quatre-vingt-quinze mille huit cent soixante-dix", "band": "millions", "reversible": false}
+{"int": 612072118, "fon": "lǐvi nǔwɔntɔn wěwe adɔ̌kpo atɔn děgba atɔn kanwe gbantɔ́n atɔn", "fr": "six cent douze millions soixante-douze mille cent dix-huit", "band": "millions", "reversible": false}
+{"int": 620106699, "fon": "lǐvi nǔwɔntɔn ko adɔ̌kpo atɔ́ɔ́n děgba ɖokpó afɔwó nǔwɔntɔn kanwe afɔtɔn ɛnɛ", "fr": "six cent vingt millions cent six mille six cent quatre-vingt-dix-neuf", "band": "millions", "reversible": false}
+{"int": 623753913, "fon": "lǐvi nǔwɔntɔn ko atɔn adɔ̌kpo gbantɔ́n we děgba atɔn afɔtɛ́nnɛ kanwe gban atɔn", "fr": "six cent vingt-trois millions sept cent cinquante-trois mille neuf cent treize", "band": "millions", "reversible": false}
+{"int": 651911797, "fon": "lǐvi nǔwɔntɔn kanɖé wǒ-ɖokpó adɔ̌kpo kanɖé atɔ́ɔ́n děgba we afɔwó afɔtántɔn kɛnnɛ gbantɔ́n we", "fr": "six cent cinquante et un millions neuf cent onze mille sept cent quatre-vingt-dix-sept", "band": "millions", "reversible": false}
+{"int": 652397897, "fon": "lǐvi nǔwɔntɔn kanɖé wěwe adɔ̌kpo afɔtɔn ɛnɛ děgba ɛnɛ afɔtɛ́nnɛ kanwe afɔtɔn we", "fr": "six cent cinquante-deux millions trois cent quatre-vingt-dix-sept mille huit cent quatre-vingt-dix-sept", "band": "millions", "reversible": false}
+{"int": 657350429, "fon": "lǐvi nǔwɔntɔn kanɖé afɔtɔn we adɔ̌kpo afɔtɔn we děgba we afɔwó afɔwe koatɔ́n ɛnɛ", "fr": "six cent cinquante-sept millions trois cent cinquante mille quatre cent vingt-neuf", "band": "millions", "reversible": false}
+{"int": 661904107, "fon": "lǐvi nǔwɔntɔn kanɖé ko ɖokpó adɔ̌kpo kanɖé atɔ́ɔ́n děgba ɖokpó kanwe koatɔ́n we", "fr": "six cent soixante et un millions neuf cent quatre mille cent sept", "band": "millions", "reversible": false}
+{"int": 665926227, "fon": "lǐvi nǔwɔntɔn kanɖé koatɔ́n adɔ̌kpo kanɖé ayizɛ́n děgba ɖokpó afɔwó afɔɖé koatɔ́n we", "fr": "six cent soixante-cinq millions neuf cent vingt-six mille deux cent vingt-sept", "band": "millions", "reversible": false}
+{"int": 670108025, "fon": "lǐvi nǔwɔntɔn kanɖé gban adɔ̌kpo atɔ́ɔ́n děgba we koatɔ́n", "fr": "six cent soixante-dix millions cent huit mille vingt-cinq", "band": "millions", "reversible": false}
+{"int": 680615069, "fon": "lǐvi nǔwɔntɔn kanwe adɔ̌kpo gban děgba atɔn afɔwó afatɔ́n kanɖé koatɔ́n ɛnɛ", "fr": "six cent quatre-vingts millions six cent quinze mille soixante-neuf", "band": "millions", "reversible": false}
+{"int": 703984810, "fon": "lǐvi nǔwɔntɔn kanwe ko atɔn adɔ̌kpo kanɖé tɛ́nnɛ děgba ɖokpó afɛnɛ wǒ", "fr": "sept cent trois millions neuf cent quatre-vingt-quatre mille huit cent dix", "band": "millions", "reversible": false}
+{"int": 708435606, "fon": "lǐvi nǔwɔntɔn kanwe koatɔ́n atɔn adɔ̌kpo ko ɖokpó děgba atɔn afɔwó afɔtántɔn ayizɛ́n", "fr": "sept cent huit millions quatre cent trente-cinq mille six cent six", "band": "millions", "reversible": false}
+{"int": 713306873, "fon": "lǐvi nǔwɔntɔn kanwe gban atɔn adɔ̌kpo afɔtɔn děgba ɖokpó afɔwó afɛnɛ kanɖé gban atɔn", "fr": "sept cent treize millions trois cent six mille huit cent soixante-treize", "band": "millions", "reversible": false}
+{"int": 713807629, "fon": "lǐvi nǔwɔntɔn kanwe gban atɔn adɔ̌kpo kanɖé děgba ɖokpó afɔwó afɔtántɔn koatɔ́n ɛnɛ", "fr": "sept cent treize millions huit cent sept mille six cent vingt-neuf", "band": "millions", "reversible": false}
+{"int": 714219781, "fon": "lǐvi nǔwɔntɔn kanwe gban ɛnɛ adɔ̌kpo wǒ děgba ɛnɛ afɔwó afɔtántɔn kɛnnɛ ko ɖokpó", "fr": "sept cent quatorze millions deux cent dix-neuf mille sept cent quatre-vingt-un", "band": "millions", "reversible": false}
+{"int": 714962536, "fon": "lǐvi nǔwɔntɔn kanwe gban ɛnɛ adɔ̌kpo kanɖé tántɔn afɔwó afɔwe kantɔn afɔtɔn ɖokpó", "fr": "sept cent quatorze millions neuf cent soixante-deux mille cinq cent trente-six", "band": "millions", "reversible": false}
+{"int": 717070802, "fon": "lǐvi nǔwɔntɔn kanwe gbantɔ́n we adɔ̌kpo atɔn děgba we afɔwó afɛnɛ we", "fr": "sept cent dix-sept millions soixante-dix mille huit cent deux", "band": "millions", "reversible": false}
+{"int": 721081872, "fon": "lǐvi nǔwɔntɔn kantɔn ɖokpó adɔ̌kpo ɛnɛ afɔtɛ́nnɛ kanɖé gban we", "fr": "sept cent vingt et un millions quatre-vingt-un mille huit cent soixante-douze", "band": "millions", "reversible": false}
+{"int": 723408848, "fon": "lǐvi nǔwɔntɔn kantɔn atɔn adɔ̌kpo ko děgba we afɛnɛ kanɖé tántɔn", "fr": "sept cent vingt-trois millions quatre cent huit mille huit cent quarante-huit", "band": "millions", "reversible": false}
+{"int": 726449223, "fon": "lǐvi nǔwɔntɔn kantɔn ayizɛ́n adɔ̌kpo ko we děgba we afayizɛ́n ko atɔn", "fr": "sept cent vingt-six millions quatre cent quarante-neuf mille deux cent vingt-trois", "band": "millions", "reversible": false}
+{"int": 728264603, "fon": "lǐvi nǔwɔntɔn kantɔn tántɔn adɔ̌kpo wǎtɔn děgba ɖokpó nǔwɔntɔn atɔn", "fr": "sept cent vingt-huit millions deux cent soixante-quatre mille six cent trois", "band": "millions", "reversible": false}
+{"int": 738507241, "fon": "lǐvi nǔwɔntɔn kantɔn afɔtɔn atɔn adɔ̌kpo koatɔ́n děgba ɖokpó afɔwó afayizɛ́n kanɖé ɖokpó", "fr": "sept cent trente-huit millions cinq cent sept mille deux cent quarante et un", "band": "millions", "reversible": false}
+{"int": 749621833, "fon": "lǐvi nǔwɔntɔn kantɔn koatɔ́n ɛnɛ adɔ̌kpo gban ɖokpó afɔtɛ́nnɛ gban atɔn", "fr": "sept cent quarante-neuf millions six cent vingt et un mille huit cent trente-trois", "band": "millions", "reversible": false}
+{"int": 762052404, "fon": "lǐvi nǔwɔntɔn kɛnnɛ we adɔ̌kpo we děgba atɔn afɔwe ɛnɛ", "fr": "sept cent soixante-deux millions cinquante-deux mille quatre cent quatre", "band": "millions", "reversible": false}
+{"int": 773482077, "fon": "lǐvi nǔwɔntɔn kɛnnɛ wǎtɔn adɔ̌kpo ko ɛnɛ afɔwó kanɖé gbantɔ́n we", "fr": "sept cent soixante-treize millions quatre cent quatre-vingt-deux mille soixante-dix-sept", "band": "millions", "reversible": false}
+{"int": 773830248, "fon": "lǐvi nǔwɔntɔn kɛnnɛ wǎtɔn adɔ̌kpo kanɖé ɖokpó děgba we afɔwó afɔɖé kanɖé tántɔn", "fr": "sept cent soixante-treize millions huit cent trente mille deux cent quarante-huit", "band": "millions", "reversible": false}
+{"int": 783269302, "fon": "lǐvi nǔwɔntɔn kɛnnɛ ko atɔn adɔ̌kpo wǎtɔn děgba we afayizɛ́n kanwe ko we", "fr": "sept cent quatre-vingt-trois millions deux cent soixante-neuf mille trois cent deux", "band": "millions", "reversible": false}
+{"int": 791232588, "fon": "lǐvi nǔwɔntɔn kɛnnɛ gban ɖokpó adɔ̌kpo wǒ-ɖokpó děgba atɔn afɔwe kɛnnɛ koatɔ́n atɔn", "fr": "sept cent quatre-vingt-onze millions deux cent trente-deux mille cinq cent quatre-vingt-huit", "band": "millions", "reversible": false}
+{"int": 792388192, "fon": "lǐvi nǔwɔntɔn kɛnnɛ gban we adɔ̌kpo afɔtɔn ɛnɛ děgba we kɛnnɛ gban we", "fr": "sept cent quatre-vingt-douze millions trois cent quatre-vingt-huit mille cent quatre-vingt-douze", "band": "millions", "reversible": false}
+{"int": 797662826, "fon": "lǐvi nǔwɔntɔn kɛnnɛ gbantɔ́n we adɔ̌kpo gban atɔn afɔwó afɛnɛ koatɔ́n ɖokpó", "fr": "sept cent quatre-vingt-dix-sept millions six cent soixante-deux mille huit cent vingt-six", "band": "millions", "reversible": false}
+{"int": 804303363, "fon": "lǐvi afɛnɛ ɛnɛ adɔ̌kpo afɔtɔn afɔwó afayizɛ́n kɛnnɛ atɔn", "fr": "huit cent quatre millions trois cent trois mille trois cent soixante-trois", "band": "millions", "reversible": false}
+{"int": 807528433, "fon": "lǐvi afɛnɛ tɛ́nwe adɔ̌kpo koatɔ́n ɖokpó děgba we afɔwe gban atɔn", "fr": "huit cent sept millions cinq cent vingt-huit mille quatre cent trente-trois", "band": "millions", "reversible": false}
+{"int": 844702118, "fon": "lǐvi afɛnɛ kanɖé ɛnɛ adɔ̌kpo gbantɔ́n afɔwó kanwe gbantɔ́n atɔn", "fr": "huit cent quarante-quatre millions sept cent deux mille cent dix-huit", "band": "millions", "reversible": false}
+{"int": 845420824, "fon": "lǐvi afɛnɛ kanɖé atɔ́ɔ́n adɔ̌kpo ko ɖokpó afɛnɛ ko ɛnɛ", "fr": "huit cent quarante-cinq millions quatre cent vingt mille huit cent vingt-quatre", "band": "millions", "reversible": false}
+{"int": 853266893, "fon": "lǐvi afɛnɛ kanɖé wǎtɔn adɔ̌kpo wǎtɔn děgba ɖokpó afɔwó afɛnɛ kanwe wǎtɔn", "fr": "huit cent cinquante-trois millions deux cent soixante-six mille huit cent quatre-vingt-treize", "band": "millions", "reversible": false}
+{"int": 855725078, "fon": "lǐvi afɛnɛ kanɖé afɔtɔn adɔ̌kpo gbantɔ́n ɖokpó děgba ɖokpó afatɔ́n kanɖé gbantɔ́n atɔn", "fr": "huit cent cinquante-cinq millions sept cent vingt-cinq mille soixante-dix-huit", "band": "millions", "reversible": false}
+{"int": 866984448, "fon": "lǐvi afɛnɛ kanɖé koatɔ́n ɖokpó adɔ̌kpo kanɖé tɛ́nnɛ děgba ɖokpó afɔwe kanɖé tántɔn", "fr": "huit cent soixante-six millions neuf cent quatre-vingt-quatre mille quatre cent quarante-huit", "band": "millions", "reversible": false}
+{"int": 867040317, "fon": "lǐvi afɛnɛ kanɖé koatɔ́n we adɔ̌kpo we afɔɖé kanwe gbantɔ́n we", "fr": "huit cent soixante-sept millions quarante mille trois cent dix-sept", "band": "millions", "reversible": false}
+{"int": 879775497, "fon": "lǐvi afɛnɛ kanɖé gbantɔ́n ɛnɛ adɔ̌kpo gbantɔ́n atɔn děgba atɔn afɔwó afɔtɛ́nwe kanwe afɔtɔn we", "fr": "huit cent soixante-dix-neuf millions sept cent soixante-quinze mille quatre cent quatre-vingt-dix-sept", "band": "millions", "reversible": false}
+{"int": 896205588, "fon": "lǐvi afɛnɛ kanwe afɔtɔn ɖokpó adɔ̌kpo wǒ děgba ɖokpó afɔtɛ́nwe kɛnnɛ koatɔ́n atɔn", "fr": "huit cent quatre-vingt-seize millions deux cent cinq mille cinq cent quatre-vingt-huit", "band": "millions", "reversible": false}
+{"int": 911549476, "fon": "lǐvi afɛnɛ kanwe gban ɖokpó adɔ̌kpo koatɔ́n we děgba we afɔtɛ́nwe kanɖé gbantɔ́n ɖokpó", "fr": "neuf cent onze millions cinq cent quarante-neuf mille quatre cent soixante-seize", "band": "millions", "reversible": false}
+{"int": 913398903, "fon": "lǐvi afɛnɛ kanwe gban atɔn adɔ̌kpo afɔtɔn ɛnɛ děgba ɛnɛ afɔwó afɛnɛ kanwe ko atɔn", "fr": "neuf cent treize millions trois cent quatre-vingt-dix-huit mille neuf cent trois", "band": "millions", "reversible": false}
+{"int": 966835850, "fon": "lǐvi afɛnɛ kɛnnɛ ayizɛ́n adɔ̌kpo kanɖé ɖokpó děgba atɔn afɔwó afɔtɛ́nnɛ kanɖé wǒ", "fr": "neuf cent soixante-six millions huit cent trente-cinq mille huit cent cinquante", "band": "millions", "reversible": false}
+{"int": 967417932, "fon": "lǐvi afɛnɛ kɛnnɛ tɛ́nwe adɔ̌kpo ko děgba ɛnɛ afɔtɛ́nnɛ kantɔn wěwe", "fr": "neuf cent soixante-sept millions quatre cent dix-sept mille neuf cent trente-deux", "band": "millions", "reversible": false}
+{"int": 968635537, "fon": "lǐvi afɛnɛ kɛnnɛ tántɔn adɔ̌kpo gban ɖokpó děgba atɔn afɔwó afɔtɛ́nwe kantɔn afɔtɔn we", "fr": "neuf cent soixante-huit millions six cent trente-cinq mille cinq cent trente-sept", "band": "millions", "reversible": false}
+{"int": 970380073, "fon": "lǐvi afɛnɛ kɛnnɛ wǒ adɔ̌kpo afɔtɔn ɛnɛ kanɖé gban atɔn", "fr": "neuf cent soixante-dix millions trois cent quatre-vingts mille soixante-treize", "band": "millions", "reversible": false}
+{"int": 989670177, "fon": "lǐvi afɛnɛ kɛnnɛ koatɔ́n ɛnɛ adɔ̌kpo gban atɔn děgba we afɔwó kɛnnɛ afɔtɔn we", "fr": "neuf cent quatre-vingt-neuf millions six cent soixante-dix mille cent soixante-dix-sept", "band": "millions", "reversible": false}
+{"int": 994828765, "fon": "lǐvi afɛnɛ kɛnnɛ gban ɛnɛ adɔ̌kpo kanɖé ɖokpó děgba we nǔwɔntɔn kɛnnɛ atɔ́ɔ́n", "fr": "neuf cent quatre-vingt-quatorze millions huit cent vingt-huit mille sept cent soixante-cinq", "band": "millions", "reversible": false}
+{"int": 999999999, "fon": "lǐvi afɛnɛ kɛnnɛ gbantɔ́n ɛnɛ adɔ̌kpo kanɖé tɛ́nnɛ děgba ɛnɛ afɔwó afɔtɛ́nnɛ kɛnnɛ gbantɔ́n ɛnɛ", "fr": "neuf cent quatre-vingt-dix-neuf millions neuf cent quatre-vingt-dix-neuf mille neuf cent quatre-vingt-dix-neuf", "band": "millions", "reversible": false}
+{"int": 1000000000, "fon": "lǐva ɖokpó", "fr": "un milliard", "band": "milliards", "reversible": false}
+{"int": 1000000001, "fon": "lǐva ɖokpó ɖokpó", "fr": "un milliard un", "band": "milliards", "reversible": false}
+{"int": 1074059253, "fon": "lǐva ɖokpó lǐvi kanɖé gban ɛnɛ adɔ̌kpo we děgba ɛnɛ afɔwó afayizɛ́n kanɖé wǎtɔn", "fr": "un milliard soixante-quatorze millions cinquante-neuf mille deux cent cinquante-trois", "band": "milliards", "reversible": false}
+{"int": 1267429212, "fon": "lǐva ɖokpó lǐvi afɔɖé kanɖé koatɔ́n we adɔ̌kpo ko ɖokpó děgba we afayizɛ́n wěwe", "fr": "un milliard deux cent soixante-sept millions quatre cent vingt-neuf mille deux cent douze", "band": "milliards", "reversible": false}
+{"int": 1346078411, "fon": "lǐva ɖokpó lǐvi afɔɖé kantɔn koatɔ́n ɖokpó adɔ̌kpo atɔn děgba ɛnɛ afɔwó afɔwe wǒ-ɖokpó", "fr": "un milliard trois cent quarante-six millions soixante-dix-huit mille quatre cent onze", "band": "milliards", "reversible": false}
+{"int": 1647812758, "fon": "lǐva ɖokpó lǐvi nǔwɔntɔn kanɖé tɛ́nwe adɔ̌kpo kanɖé děgba atɔn nǔwɔntɔn kantɔn gbantɔ́n atɔn", "fr": "un milliard six cent quarante-sept millions huit cent douze mille sept cent cinquante-huit", "band": "milliards", "reversible": false}
+{"int": 1780520225, "fon": "lǐva ɖokpó lǐvi nǔwɔntɔn kɛnnɛ ko adɔ̌kpo koatɔ́n ɖokpó afɔɖé koatɔ́n", "fr": "un milliard sept cent quatre-vingts millions cinq cent vingt mille deux cent vingt-cinq", "band": "milliards", "reversible": false}
+{"int": 1820581106, "fon": "lǐva ɖokpó lǐvi afɛnɛ ko adɔ̌kpo koatɔ́n ɛnɛ afatɔ́n kanwe koatɔ́n ɖokpó", "fr": "un milliard huit cent vingt millions cinq cent quatre-vingt-un mille cent six", "band": "milliards", "reversible": false}
+{"int": 1851819913, "fon": "lǐva ɖokpó lǐvi afɛnɛ kanɖé wǒ-ɖokpó adɔ̌kpo kanɖé děgba ɛnɛ afɔwó afɔtɛ́nnɛ kanwe gban atɔn", "fr": "un milliard huit cent cinquante et un millions huit cent dix-neuf mille neuf cent treize", "band": "milliards", "reversible": false}
+{"int": 1918920620, "fon": "lǐva ɖokpó lǐvi afɛnɛ kanwe gbantɔ́n atɔn adɔ̌kpo kanɖé ayizɛ́n nǔwɔntɔn ko", "fr": "un milliard neuf cent dix-huit millions neuf cent vingt mille six cent vingt", "band": "milliards", "reversible": false}
+{"int": 1939915527, "fon": "lǐva ɖokpó lǐvi afɛnɛ kantɔn afɔtɔn ɛnɛ adɔ̌kpo kanɖé atɔ́ɔ́n děgba atɔn afɔwó afɔtɛ́nwe kantɔn tɛ́nwe", "fr": "un milliard neuf cent trente-neuf millions neuf cent quinze mille cinq cent vingt-sept", "band": "milliards", "reversible": false}
+{"int": 2000000000, "fon": "lǐva we", "fr": "deux milliards", "band": "milliards", "reversible": false}
+{"int": 2024542722, "fon": "lǐva we lǐvi ko ɛnɛ adɔ̌kpo koatɔ́n we afɔwó nǔwɔntɔn kantɔn we", "fr": "deux milliards vingt-quatre millions cinq cent quarante-deux mille sept cent vingt-deux", "band": "milliards", "reversible": false}
+{"int": 2043030161, "fon": "lǐva we lǐvi kanɖé atɔn adɔ̌kpo ɖokpó děgba we afɔwó kɛnnɛ ɖokpó", "fr": "deux milliards quarante-trois millions trente mille cent soixante et un", "band": "milliards", "reversible": false}
+{"int": 2062073697, "fon": "lǐva we lǐvi kanɖé ko we adɔ̌kpo atɔn děgba atɔn afɔtántɔn kanwe afɔtɔn we", "fr": "deux milliards soixante-deux millions soixante-treize mille six cent quatre-vingt-dix-sept", "band": "milliards", "reversible": false}
+{"int": 2335901990, "fon": "lǐva we lǐvi afɔɖé kantɔn afɔtɔn adɔ̌kpo kanɖé atɔ́ɔ́n afɔtɛ́nnɛ kɛnnɛ gban", "fr": "deux milliards trois cent trente-cinq millions neuf cent un mille neuf cent quatre-vingt-dix", "band": "milliards", "reversible": false}
+{"int": 2395925222, "fon": "lǐva we lǐvi afɔɖé kɛnnɛ gbantɔ́n adɔ̌kpo kanɖé ayizɛ́n děgba ɖokpó afayizɛ́n ko we", "fr": "deux milliards trois cent quatre-vingt-quinze millions neuf cent vingt-cinq mille deux cent vingt-deux", "band": "milliards", "reversible": false}
+{"int": 2405969000, "fon": "lǐva we lǐvi afɔwe atɔ́ɔ́n adɔ̌kpo kanɖé tántɔn děgba we afatɔ́n", "fr": "deux milliards quatre cent cinq millions neuf cent soixante-neuf mille", "band": "milliards", "reversible": false}
+{"int": 2444812497, "fon": "lǐva we lǐvi afɔwe kanɖé ɛnɛ adɔ̌kpo kanɖé děgba atɔn afɔwe kanwe afɔtɔn we", "fr": "deux milliards quatre cent quarante-quatre millions huit cent douze mille quatre cent quatre-vingt-dix-sept", "band": "milliards", "reversible": false}
+{"int": 2584392711, "fon": "lǐva we lǐvi afɔwe kɛnnɛ ko ɛnɛ adɔ̌kpo afɔtɔn ɛnɛ děgba atɔn nǔwɔntɔn kanwe gban ɖokpó", "fr": "deux milliards cinq cent quatre-vingt-quatre millions trois cent quatre-vingt-douze mille sept cent onze", "band": "milliards", "reversible": false}
+{"int": 2716495971, "fon": "lǐva we lǐvi nǔwɔntɔn kanwe gbantɔ́n ɖokpó adɔ̌kpo ko ɛnɛ děgba atɔn afɔwó afɔtɛ́nnɛ kɛnnɛ wǒ-ɖokpó", "fr": "deux milliards sept cent seize millions quatre cent quatre-vingt-quinze mille neuf cent soixante et onze", "band": "milliards", "reversible": false}
+{"int": 2840877826, "fon": "lǐva we lǐvi afɛnɛ kanɖé adɔ̌kpo kanɖé atɔn děgba ɛnɛ afɔtɛ́nnɛ koatɔ́n ɖokpó", "fr": "deux milliards huit cent quarante millions huit cent soixante-dix-sept mille huit cent vingt-six", "band": "milliards", "reversible": false}
+{"int": 2889238423, "fon": "lǐva we lǐvi afɛnɛ kanwe tɛ́nnɛ adɔ̌kpo wǒ-ɖokpó děgba ɛnɛ afɔwó afɔwe ko atɔn", "fr": "deux milliards huit cent quatre-vingt-neuf millions deux cent trente-huit mille quatre cent vingt-trois", "band": "milliards", "reversible": false}
+{"int": 2936179853, "fon": "lǐva we lǐvi afɛnɛ kantɔn afɔtɔn ɖokpó adɔ̌kpo tántɔn děgba ɛnɛ afɔwó afɔtɛ́nnɛ kanɖé wǎtɔn", "fr": "deux milliards neuf cent trente-six millions cent soixante-dix-neuf mille huit cent cinquante-trois", "band": "milliards", "reversible": false}
+{"int": 2995226582, "fon": "lǐva we lǐvi afɛnɛ kɛnnɛ gbantɔ́n adɔ̌kpo wǒ-ɖokpó děgba ɖokpó afɔwó afɔwe kɛnnɛ ko we", "fr": "deux milliards neuf cent quatre-vingt-quinze millions deux cent vingt-six mille cinq cent quatre-vingt-deux", "band": "milliards", "reversible": false}
+{"int": 3000000000, "fon": "lǐva atɔn", "fr": "trois milliards", "band": "milliards", "reversible": false}
+{"int": 3019952485, "fon": "lǐva atɔn lǐvi afɔtɔn ɛnɛ adɔ̌kpo kanɖé tɛ́nwe děgba atɔn afɔwe kanwe atɔ́ɔ́n", "fr": "trois milliards dix-neuf millions neuf cent cinquante-deux mille quatre cent quatre-vingt-cinq", "band": "milliards", "reversible": false}
+{"int": 3048612358, "fon": "lǐva atɔn lǐvi kanɖé tántɔn adɔ̌kpo gban děgba atɔn afɔɖé kantɔn gbantɔ́n atɔn", "fr": "trois milliards quarante-huit millions six cent douze mille trois cent cinquante-huit", "band": "milliards", "reversible": false}
+{"int": 3085816511, "fon": "lǐva atɔn lǐvi kanwe atɔ́ɔ́n adɔ̌kpo kanɖé děgba ɛnɛ afɔwe kanwe gban ɖokpó", "fr": "trois milliards quatre-vingt-cinq millions huit cent seize mille cinq cent onze", "band": "milliards", "reversible": false}
+{"int": 3094011037, "fon": "lǐva atɔn lǐvi kanwe wɛnɛ děgba we afɔwó afatɔ́n gbantɔ́n we", "fr": "trois milliards quatre-vingt-quatorze millions onze mille trente-sept", "band": "milliards", "reversible": false}
+{"int": 3096929657, "fon": "lǐva atɔn lǐvi kanwe afɔtɔn ɖokpó adɔ̌kpo kanɖé ayizɛ́n děgba we afɔtántɔn kanɖé afɔtɔn we", "fr": "trois milliards quatre-vingt-seize millions neuf cent vingt-neuf mille six cent cinquante-sept", "band": "milliards", "reversible": false}
+{"int": 3105400301, "fon": "lǐva atɔn lǐvi kanwe koatɔ́n adɔ̌kpo ko afɔɖé kanwe ko ɖokpó", "fr": "trois milliards cent cinq millions quatre cents mille trois cent un", "band": "milliards", "reversible": false}
+{"int": 3294043548, "fon": "lǐva atɔn lǐvi afɔɖé kanwe wɛnɛ adɔ̌kpo we afɔwó afɔtɛ́nwe kantɔn koatɔ́n atɔn", "fr": "trois milliards deux cent quatre-vingt-quatorze millions quarante-trois mille cinq cent quarante-huit", "band": "milliards", "reversible": false}
+{"int": 3387104291, "fon": "lǐva atɔn lǐvi afɔɖé kɛnnɛ koatɔ́n we adɔ̌kpo atɔ́ɔ́n děgba ɖokpó afɔɖé kanwe wǒ-ɖokpó", "fr": "trois milliards trois cent quatre-vingt-sept millions cent quatre mille deux cent quatre-vingt-onze", "band": "milliards", "reversible": false}
+{"int": 3394039673, "fon": "lǐva atɔn lǐvi afɔɖé kɛnnɛ gban ɛnɛ adɔ̌kpo ɖokpó děgba ɛnɛ afɔwó afɔtántɔn kanɖé gban atɔn", "fr": "trois milliards trois cent quatre-vingt-quatorze millions trente-neuf mille six cent soixante-treize", "band": "milliards", "reversible": false}
+{"int": 3472487690, "fon": "lǐva atɔn lǐvi afɔwe kanɖé gban we adɔ̌kpo ko ɛnɛ děgba ɖokpó afɔwó afɔtántɔn kanwe wǒ", "fr": "trois milliards quatre cent soixante-douze millions quatre cent quatre-vingt-sept mille six cent quatre-vingt-dix", "band": "milliards", "reversible": false}
+{"int": 3485432021, "fon": "lǐva atɔn lǐvi afɔwe kanwe atɔ́ɔ́n adɔ̌kpo ko ɖokpó děgba atɔn ko ɖokpó", "fr": "trois milliards quatre cent quatre-vingt-cinq millions quatre cent trente-deux mille vingt et un", "band": "milliards", "reversible": false}
+{"int": 3668616333, "fon": "lǐva atɔn lǐvi nǔwɔntɔn kanɖé koatɔ́n atɔn adɔ̌kpo gban děgba ɛnɛ afɔɖé kantɔn wǎtɔn", "fr": "trois milliards six cent soixante-huit millions six cent seize mille trois cent trente-trois", "band": "milliards", "reversible": false}
+{"int": 3847562279, "fon": "lǐva atɔn lǐvi afɛnɛ kanɖé tɛ́nwe adɔ̌kpo koatɔ́n atɔn afɔwó afɔɖé kanɖé gbantɔ́n ɛnɛ", "fr": "trois milliards huit cent quarante-sept millions cinq cent soixante-deux mille deux cent soixante-dix-neuf", "band": "milliards", "reversible": false}
+{"int": 3953315788, "fon": "lǐva atɔn lǐvi afɛnɛ kantɔn gban atɔn adɔ̌kpo afɔtɔn děgba atɔn afɔwó afɔtántɔn kɛnnɛ koatɔ́n atɔn", "fr": "trois milliards neuf cent cinquante-trois millions trois cent quinze mille sept cent quatre-vingt-huit", "band": "milliards", "reversible": false}
+{"int": 4085320828, "fon": "lǐva ɛnɛ lǐvi kanwe atɔ́ɔ́n adɔ̌kpo afɔtɔn ɖokpó afɛnɛ koatɔ́n atɔn", "fr": "quatre milliards quatre-vingt-cinq millions trois cent vingt mille huit cent vingt-huit", "band": "milliards", "reversible": false}
+{"int": 4110335359, "fon": "lǐva ɛnɛ lǐvi kanwe gban adɔ̌kpo afɔtɔn ɖokpó děgba atɔn afɔwó afayizɛ́n kantɔn gbantɔ́n ɛnɛ", "fr": "quatre milliards cent dix millions trois cent trente-cinq mille trois cent cinquante-neuf", "band": "milliards", "reversible": false}
+{"int": 4228856718, "fon": "lǐva ɛnɛ lǐvi afɔɖé koatɔ́n atɔn adɔ̌kpo kanɖé we děgba ɛnɛ nǔwɔntɔn kanwe gbantɔ́n atɔn", "fr": "quatre milliards deux cent vingt-huit millions huit cent cinquante-six mille sept cent dix-huit", "band": "milliards", "reversible": false}
+{"int": 4300636585, "fon": "lǐva ɛnɛ lǐvi afɔɖé kanwe ko adɔ̌kpo gban ɖokpó děgba ɛnɛ afɔwe kɛnnɛ koatɔ́n", "fr": "quatre milliards trois cents millions six cent trente-six mille cinq cent quatre-vingt-cinq", "band": "milliards", "reversible": false}
+{"int": 4459716271, "fon": "lǐva ɛnɛ lǐvi afɔwe kanɖé afɔtɔn ɛnɛ adɔ̌kpo gbantɔ́n děgba ɛnɛ afɔɖé kanɖé gban ɖokpó", "fr": "quatre milliards quatre cent cinquante-neuf millions sept cent seize mille deux cent soixante et onze", "band": "milliards", "reversible": false}
+{"int": 4585915088, "fon": "lǐva ɛnɛ lǐvi afɔwe kɛnnɛ koatɔ́n adɔ̌kpo kanɖé atɔ́ɔ́n děgba atɔn afɔwó afatɔ́n kanwe tántɔn", "fr": "quatre milliards cinq cent quatre-vingt-cinq millions neuf cent quinze mille quatre-vingt-huit", "band": "milliards", "reversible": false}
+{"int": 4604460472, "fon": "lǐva ɛnɛ lǐvi nǔwɔntɔn ɛnɛ adɔ̌kpo ko atɔn afɔwe kanɖé gban we", "fr": "quatre milliards six cent quatre millions quatre cent soixante mille quatre cent soixante-douze", "band": "milliards", "reversible": false}
+{"int": 4803044105, "fon": "lǐva ɛnɛ lǐvi afɛnɛ atɔn adɔ̌kpo we děgba ɖokpó kanwe koatɔ́n", "fr": "quatre milliards huit cent trois millions quarante-quatre mille cent cinq", "band": "milliards", "reversible": false}
+{"int": 4856070374, "fon": "lǐva ɛnɛ lǐvi afɛnɛ kanɖé afɔtɔn ɖokpó adɔ̌kpo atɔn děgba we afɔwó afɔɖé kɛnnɛ wɛnɛ", "fr": "quatre milliards huit cent cinquante-six millions soixante-dix mille trois cent soixante-quatorze", "band": "milliards", "reversible": false}
+{"int": 4949401194, "fon": "lǐva ɛnɛ lǐvi afɛnɛ kantɔn koatɔ́n ɛnɛ adɔ̌kpo ko afatɔ́n kɛnnɛ gban ɛnɛ", "fr": "quatre milliards neuf cent quarante-neuf millions quatre cent un mille cent quatre-vingt-quatorze", "band": "milliards", "reversible": false}
+{"int": 5000000000, "fon": "lǐva atɔ́ɔ́n", "fr": "cinq milliards", "band": "milliards", "reversible": false}
+{"int": 5014170428, "fon": "lǐva atɔ́ɔ́n lǐvi wɛnɛ adɔ̌kpo tántɔn děgba we afɔwó afɔwe koatɔ́n atɔn", "fr": "cinq milliards quatorze millions cent soixante-dix mille quatre cent vingt-huit", "band": "milliards", "reversible": false}
+{"int": 5070585433, "fon": "lǐva atɔ́ɔ́n lǐvi kanɖé gban adɔ̌kpo koatɔ́n ɛnɛ děgba ɖokpó afɔtɛ́nwe gban atɔn", "fr": "cinq milliards soixante-dix millions cinq cent quatre-vingt-cinq mille quatre cent trente-trois", "band": "milliards", "reversible": false}
+{"int": 5471357886, "fon": "lǐva atɔ́ɔ́n lǐvi afɔwe kanɖé gban ɖokpó adɔ̌kpo afɔtɔn we děgba ɛnɛ afɔtɛ́nnɛ kanwe ayizɛ́n", "fr": "cinq milliards quatre cent soixante et onze millions trois cent cinquante-sept mille huit cent quatre-vingt-six", "band": "milliards", "reversible": false}
+{"int": 5816198518, "fon": "lǐva atɔ́ɔ́n lǐvi afɛnɛ afɔtɔn ɖokpó adɔ̌kpo tɛ́nnɛ děgba ɛnɛ afɔwó afɔwe kanwe gbantɔ́n atɔn", "fr": "cinq milliards huit cent seize millions cent quatre-vingt-dix-huit mille cinq cent dix-huit", "band": "milliards", "reversible": false}
+{"int": 5952059278, "fon": "lǐva atɔ́ɔ́n lǐvi afɛnɛ kantɔn gban we adɔ̌kpo we děgba ɛnɛ afɔwó afayizɛ́n kanɖé gbantɔ́n atɔn", "fr": "cinq milliards neuf cent cinquante-deux millions cinquante-neuf mille deux cent soixante-dix-huit", "band": "milliards", "reversible": false}
+{"int": 6302109556, "fon": "lǐva ayizɛ́n lǐvi afɔɖé kanwe ko we adɔ̌kpo atɔ́ɔ́n děgba we afɔtɛ́nwe kantɔn gbantɔ́n ɖokpó", "fr": "six milliards trois cent deux millions cent neuf mille cinq cent cinquante-six", "band": "milliards", "reversible": false}
+{"int": 6322520473, "fon": "lǐva ayizɛ́n lǐvi afɔɖé kantɔn we adɔ̌kpo koatɔ́n ɖokpó afɔwe kanɖé gban atɔn", "fr": "six milliards trois cent vingt-deux millions cinq cent vingt mille quatre cent soixante-treize", "band": "milliards", "reversible": false}
+{"int": 6404582459, "fon": "lǐva ayizɛ́n lǐvi afɔwe ɛnɛ adɔ̌kpo koatɔ́n ɛnɛ afɔwó afɔwe kanɖé afɔtɔn ɛnɛ", "fr": "six milliards quatre cent quatre millions cinq cent quatre-vingt-deux mille quatre cent cinquante-neuf", "band": "milliards", "reversible": false}
+{"int": 6412330148, "fon": "lǐva ayizɛ́n lǐvi afɔwe wěwe adɔ̌kpo afɔtɔn ɖokpó děgba we afɔwó kantɔn koatɔ́n atɔn", "fr": "six milliards quatre cent douze millions trois cent trente mille cent quarante-huit", "band": "milliards", "reversible": false}
+{"int": 6467215542, "fon": "lǐva ayizɛ́n lǐvi afɔwe kanɖé koatɔ́n we adɔ̌kpo wǒ děgba atɔn afɔwó afɔtɛ́nwe kantɔn ko we", "fr": "six milliards quatre cent soixante-sept millions deux cent quinze mille cinq cent quarante-deux", "band": "milliards", "reversible": false}
+{"int": 6737421496, "fon": "lǐva ayizɛ́n lǐvi nǔwɔntɔn kantɔn afɔtɔn we adɔ̌kpo ko ɖokpó afɔtɛ́nwe kanwe afɔtɔn ɖokpó", "fr": "six milliards sept cent trente-sept millions quatre cent vingt et un mille quatre cent quatre-vingt-seize", "band": "milliards", "reversible": false}
+{"int": 6906898409, "fon": "lǐva ayizɛ́n lǐvi afɛnɛ kanwe koatɔ́n ɖokpó adɔ̌kpo kanɖé ɛnɛ děgba ɛnɛ afɔwó afɔwe tɛ́nnɛ", "fr": "six milliards neuf cent six millions huit cent quatre-vingt-dix-huit mille quatre cent neuf", "band": "milliards", "reversible": false}
+{"int": 6944142262, "fon": "lǐva ayizɛ́n lǐvi afɛnɛ kantɔn ko ɛnɛ adɔ̌kpo tɛ́nwe afɔwó afɔɖé kanɖé ko we", "fr": "six milliards neuf cent quarante-quatre millions cent quarante-deux mille deux cent soixante-deux", "band": "milliards", "reversible": false}
+{"int": 6965096268, "fon": "lǐva ayizɛ́n lǐvi afɛnɛ kɛnnɛ atɔ́ɔ́n adɔ̌kpo ɛnɛ děgba ɛnɛ afɔɖé kanɖé koatɔ́n atɔn", "fr": "six milliards neuf cent soixante-cinq millions quatre-vingt-seize mille deux cent soixante-huit", "band": "milliards", "reversible": false}
+{"int": 7040562787, "fon": "lǐva tɛ́nwe lǐvi kanɖé adɔ̌kpo koatɔ́n atɔn afɔwó nǔwɔntɔn kɛnnɛ koatɔ́n we", "fr": "sept milliards quarante millions cinq cent soixante-deux mille sept cent quatre-vingt-sept", "band": "milliards", "reversible": false}
+{"int": 7076811348, "fon": "lǐva tɛ́nwe lǐvi kanɖé gbantɔ́n ɖokpó adɔ̌kpo kanɖé děgba we afɔwó afayizɛ́n kantɔn koatɔ́n atɔn", "fr": "sept milliards soixante-seize millions huit cent onze mille trois cent quarante-huit", "band": "milliards", "reversible": false}
+{"int": 7105574449, "fon": "lǐva tɛ́nwe lǐvi kanwe koatɔ́n adɔ̌kpo koatɔ́n atɔn děgba atɔn afɔwó afɔwe kanɖé tɛ́nnɛ", "fr": "sept milliards cent cinq millions cinq cent soixante-quatorze mille quatre cent quarante-neuf", "band": "milliards", "reversible": false}
+{"int": 7228002201, "fon": "lǐva tɛ́nwe lǐvi afɔɖé koatɔ́n atɔn afɔwó afɔɖé ɖokpó", "fr": "sept milliards deux cent vingt-huit millions deux mille deux cent un", "band": "milliards", "reversible": false}
+{"int": 7247886041, "fon": "lǐva tɛ́nwe lǐvi afɔɖé kanɖé tɛ́nwe adɔ̌kpo kanɖé ɛnɛ děgba ɖokpó afɔwó kanɖé ɖokpó", "fr": "sept milliards deux cent quarante-sept millions huit cent quatre-vingt-six mille quarante et un", "band": "milliards", "reversible": false}
+{"int": 7250964836, "fon": "lǐva tɛ́nwe lǐvi afɔɖé kanɖé wǒ adɔ̌kpo kanɖé tántɔn děgba ɖokpó afɛnɛ gbantɔ́n ɖokpó", "fr": "sept milliards deux cent cinquante millions neuf cent soixante-quatre mille huit cent trente-six", "band": "milliards", "reversible": false}
+{"int": 7291584955, "fon": "lǐva tɛ́nwe lǐvi afɔɖé kanwe wǒ-ɖokpó adɔ̌kpo koatɔ́n ɛnɛ děgba ɖokpó afɛnɛ kantɔn gbantɔ́n", "fr": "sept milliards deux cent quatre-vingt-onze millions cinq cent quatre-vingt-quatre mille neuf cent cinquante-cinq", "band": "milliards", "reversible": false}
+{"int": 7296096954, "fon": "lǐva tɛ́nwe lǐvi afɔɖé kanwe afɔtɔn ɖokpó adɔ̌kpo ɛnɛ děgba ɛnɛ afɛnɛ kantɔn gban ɛnɛ", "fr": "sept milliards deux cent quatre-vingt-seize millions quatre-vingt-seize mille neuf cent cinquante-quatre", "band": "milliards", "reversible": false}
+{"int": 7583090712, "fon": "lǐva tɛ́nwe lǐvi afɔwe kɛnnɛ ko atɔn adɔ̌kpo ɛnɛ děgba we afɔwó nǔwɔntɔn kanwe gban we", "fr": "sept milliards cinq cent quatre-vingt-trois millions quatre-vingt-dix mille sept cent douze", "band": "milliards", "reversible": false}
+{"int": 7767538527, "fon": "lǐva tɛ́nwe lǐvi nǔwɔntɔn kɛnnɛ tɛ́nwe adɔ̌kpo koatɔ́n ɖokpó děgba ɛnɛ afɔwó afɔwe kantɔn tɛ́nwe", "fr": "sept milliards sept cent soixante-sept millions cinq cent trente-huit mille cinq cent vingt-sept", "band": "milliards", "reversible": false}
+{"int": 7839626408, "fon": "lǐva tɛ́nwe lǐvi afɛnɛ gbantɔ́n ɛnɛ adɔ̌kpo gban ɖokpó děgba ɖokpó afɔwó afɔwe tántɔn", "fr": "sept milliards huit cent trente-neuf millions six cent vingt-six mille quatre cent huit", "band": "milliards", "reversible": false}
+{"int": 8076144396, "fon": "lǐva tántɔn lǐvi kanɖé gbantɔ́n ɖokpó adɔ̌kpo tɛ́nwe děgba ɖokpó afɔɖé kɛnnɛ gbantɔ́n ɖokpó", "fr": "huit milliards soixante-seize millions cent quarante-quatre mille trois cent quatre-vingt-seize", "band": "milliards", "reversible": false}
+{"int": 8088660633, "fon": "lǐva tántɔn lǐvi kanwe tántɔn adɔ̌kpo gban atɔn nǔwɔntɔn gban atɔn", "fr": "huit milliards quatre-vingt-huit millions six cent soixante mille six cent trente-trois", "band": "milliards", "reversible": false}
+{"int": 8136179811, "fon": "lǐva tántɔn lǐvi kantɔn afɔtɔn ɖokpó adɔ̌kpo tántɔn děgba ɛnɛ afɔwó afɔtɛ́nnɛ wǒ-ɖokpó", "fr": "huit milliards cent trente-six millions cent soixante-dix-neuf mille huit cent onze", "band": "milliards", "reversible": false}
+{"int": 8164814926, "fon": "lǐva tántɔn lǐvi kɛnnɛ ɛnɛ adɔ̌kpo kanɖé děgba atɔn afɔwó afɛnɛ kantɔn ayizɛ́n", "fr": "huit milliards cent soixante-quatre millions huit cent quatorze mille neuf cent vingt-six", "band": "milliards", "reversible": false}
+{"int": 8352307139, "fon": "lǐva tántɔn lǐvi afɔɖé kantɔn gban we adɔ̌kpo afɔtɔn děgba ɖokpó afɔwó afatɔ́n kantɔn afɔtɔn ɛnɛ", "fr": "huit milliards trois cent cinquante-deux millions trois cent sept mille cent trente-neuf", "band": "milliards", "reversible": false}
+{"int": 8359619163, "fon": "lǐva tántɔn lǐvi afɔɖé kantɔn gbantɔ́n ɛnɛ adɔ̌kpo gban děgba ɛnɛ afɔwó afatɔ́n kɛnnɛ atɔn", "fr": "huit milliards trois cent cinquante-neuf millions six cent dix-neuf mille cent soixante-trois", "band": "milliards", "reversible": false}
+{"int": 8518238399, "fon": "lǐva tántɔn lǐvi afɔwe kanwe gbantɔ́n atɔn adɔ̌kpo wǒ-ɖokpó děgba ɛnɛ afɔwó afɔɖé kɛnnɛ gbantɔ́n ɛnɛ", "fr": "huit milliards cinq cent dix-huit millions deux cent trente-huit mille trois cent quatre-vingt-dix-neuf", "band": "milliards", "reversible": false}
+{"int": 8622026979, "fon": "lǐva tántɔn lǐvi nǔwɔntɔn ko we adɔ̌kpo ɖokpó děgba ɖokpó afɔwó afɛnɛ kɛnnɛ afɔtɔn ɛnɛ", "fr": "huit milliards six cent vingt-deux millions vingt-six mille neuf cent soixante-dix-neuf", "band": "milliards", "reversible": false}
+{"int": 8638257497, "fon": "lǐva tántɔn lǐvi nǔwɔntɔn gbantɔ́n atɔn adɔ̌kpo wěwe děgba ɛnɛ afɔtɛ́nwe kanwe afɔtɔn we", "fr": "huit milliards six cent trente-huit millions deux cent cinquante-sept mille quatre cent quatre-vingt-dix-sept", "band": "milliards", "reversible": false}
+{"int": 8722962486, "fon": "lǐva tántɔn lǐvi nǔwɔntɔn kantɔn we adɔ̌kpo kanɖé tántɔn afɔwó afɔwe kanwe ayizɛ́n", "fr": "huit milliards sept cent vingt-deux millions neuf cent soixante-deux mille quatre cent quatre-vingt-six", "band": "milliards", "reversible": false}
+{"int": 8872207630, "fon": "lǐva tántɔn lǐvi afɛnɛ kanɖé gban we adɔ̌kpo wǒ děgba ɖokpó afɔwó afɔtántɔn gban", "fr": "huit milliards huit cent soixante-douze millions deux cent sept mille six cent trente", "band": "milliards", "reversible": false}
+{"int": 8884394611, "fon": "lǐva tántɔn lǐvi afɛnɛ kanwe ɛnɛ adɔ̌kpo afɔtɔn ɛnɛ děgba atɔn afɔwó nǔwɔntɔn wǒ-ɖokpó", "fr": "huit milliards huit cent quatre-vingt-quatre millions trois cent quatre-vingt-quatorze mille six cent onze", "band": "milliards", "reversible": false}
+{"int": 8904911624, "fon": "lǐva tántɔn lǐvi afɛnɛ kanwe ko ɛnɛ adɔ̌kpo kanɖé atɔ́ɔ́n děgba we afɔwó afɔtántɔn ko ɛnɛ", "fr": "huit milliards neuf cent quatre millions neuf cent onze mille six cent vingt-quatre", "band": "milliards", "reversible": false}
+{"int": 8995059760, "fon": "lǐva tántɔn lǐvi afɛnɛ kɛnnɛ gbantɔ́n adɔ̌kpo we děgba ɛnɛ afɔwó afɔtántɔn kɛnnɛ", "fr": "huit milliards neuf cent quatre-vingt-quinze millions cinquante-neuf mille sept cent soixante", "band": "milliards", "reversible": false}
+{"int": 9018065507, "fon": "lǐva tɛ́nnɛ lǐvi afɔtɔn atɔn adɔ̌kpo atɔn děgba ɖokpó afɔtɛ́nwe kanwe koatɔ́n we", "fr": "neuf milliards dix-huit millions soixante-cinq mille cinq cent sept", "band": "milliards", "reversible": false}
+{"int": 9072992279, "fon": "lǐva tɛ́nnɛ lǐvi kanɖé gban we adɔ̌kpo kanɖé tɛ́nnɛ děgba atɔn afɔɖé kanɖé gbantɔ́n ɛnɛ", "fr": "neuf milliards soixante-douze millions neuf cent quatre-vingt-douze mille deux cent soixante-dix-neuf", "band": "milliards", "reversible": false}
+{"int": 9074999565, "fon": "lǐva tɛ́nnɛ lǐvi kanɖé gban ɛnɛ adɔ̌kpo kanɖé tɛ́nnɛ děgba ɛnɛ afɔwó afɔtɛ́nwe kɛnnɛ atɔ́ɔ́n", "fr": "neuf milliards soixante-quatorze millions neuf cent quatre-vingt-dix-neuf mille cinq cent soixante-cinq", "band": "milliards", "reversible": false}
+{"int": 9190197115, "fon": "lǐva tɛ́nnɛ lǐvi kɛnnɛ gban adɔ̌kpo tɛ́nnɛ děgba ɛnɛ afatɔ́n kanwe gbantɔ́n", "fr": "neuf milliards cent quatre-vingt-dix millions cent quatre-vingt-dix-sept mille cent quinze", "band": "milliards", "reversible": false}
+{"int": 9284507318, "fon": "lǐva tɛ́nnɛ lǐvi afɔɖé kanwe ɛnɛ adɔ̌kpo koatɔ́n děgba ɖokpó afɔwó afayizɛ́n kanwe gbantɔ́n atɔn", "fr": "neuf milliards deux cent quatre-vingt-quatre millions cinq cent sept mille trois cent dix-huit", "band": "milliards", "reversible": false}
+{"int": 9344011888, "fon": "lǐva tɛ́nnɛ lǐvi afɔɖé kantɔn ko ɛnɛ děgba we afɔwó afɔtɛ́nnɛ kanwe tántɔn", "fr": "neuf milliards trois cent quarante-quatre millions onze mille huit cent quatre-vingt-huit", "band": "milliards", "reversible": false}
+{"int": 9383431259, "fon": "lǐva tɛ́nnɛ lǐvi afɔɖé kɛnnɛ ko atɔn adɔ̌kpo ko ɖokpó děgba we afɔwó afayizɛ́n kanɖé afɔtɔn ɛnɛ", "fr": "neuf milliards trois cent quatre-vingt-trois millions quatre cent trente et un mille deux cent cinquante-neuf", "band": "milliards", "reversible": false}
+{"int": 9886101513, "fon": "lǐva tɛ́nnɛ lǐvi afɛnɛ kanwe ayizɛ́n adɔ̌kpo atɔ́ɔ́n afɔtɛ́nwe kanwe gban atɔn", "fr": "neuf milliards huit cent quatre-vingt-six millions cent un mille cinq cent treize", "band": "milliards", "reversible": false}
+{"int": 9950486177, "fon": "lǐva tɛ́nnɛ lǐvi afɛnɛ kantɔn gban adɔ̌kpo ko ɛnɛ děgba ɖokpó afɔwó kɛnnɛ afɔtɔn we", "fr": "neuf milliards neuf cent cinquante millions quatre cent quatre-vingt-six mille cent soixante-dix-sept", "band": "milliards", "reversible": false}
+{"int": 10000000000, "fon": "lǐva wǒ", "fr": "dix milliards", "band": "milliards", "reversible": false}
+{"int": 10081233521, "fon": "lǐva wǒ lǐvi kanwe ɖokpó adɔ̌kpo wǒ-ɖokpó děgba atɔn afɔtɛ́nwe kantɔn ɖokpó", "fr": "dix milliards quatre-vingt-un millions deux cent trente-trois mille cinq cent vingt et un", "band": "milliards", "reversible": false}
+{"int": 10223748676, "fon": "lǐva wǒ lǐvi afɔɖé ko atɔn adɔ̌kpo gbantɔ́n we děgba we nǔwɔntɔn kanɖé gbantɔ́n ɖokpó", "fr": "dix milliards deux cent vingt-trois millions sept cent quarante-huit mille six cent soixante-seize", "band": "milliards", "reversible": false}
+{"int": 10246228194, "fon": "lǐva wǒ lǐvi afɔɖé kanɖé ayizɛ́n adɔ̌kpo wǒ-ɖokpó děgba we kɛnnɛ gban ɛnɛ", "fr": "dix milliards deux cent quarante-six millions deux cent vingt-huit mille cent quatre-vingt-quatorze", "band": "milliards", "reversible": false}
+{"int": 10273512584, "fon": "lǐva wǒ lǐvi afɔɖé kanɖé gban atɔn adɔ̌kpo koatɔ́n děgba atɔn afɔwe kɛnnɛ ko ɛnɛ", "fr": "dix milliards deux cent soixante-treize millions cinq cent douze mille cinq cent quatre-vingt-quatre", "band": "milliards", "reversible": false}
+{"int": 10346437065, "fon": "lǐva wǒ lǐvi afɔɖé kantɔn koatɔ́n ɖokpó adɔ̌kpo ko ɖokpó děgba ɛnɛ afatɔ́n kanɖé koatɔ́n", "fr": "dix milliards trois cent quarante-six millions quatre cent trente-sept mille soixante-cinq", "band": "milliards", "reversible": false}
+{"int": 10552961447, "fon": "lǐva wǒ lǐvi afɔwe kantɔn gban we adɔ̌kpo kanɖé tántɔn afɔtɛ́nwe kanɖé tɛ́nwe", "fr": "dix milliards cinq cent cinquante-deux millions neuf cent soixante et un mille quatre cent quarante-sept", "band": "milliards", "reversible": false}
+{"int": 10622118025, "fon": "lǐva wǒ lǐvi nǔwɔntɔn ko we adɔ̌kpo atɔ́ɔ́n děgba ɛnɛ afɔwó koatɔ́n", "fr": "dix milliards six cent vingt-deux millions cent dix-huit mille vingt-cinq", "band": "milliards", "reversible": false}
+{"int": 10626550928, "fon": "lǐva wǒ lǐvi nǔwɔntɔn koatɔ́n ɖokpó adɔ̌kpo koatɔ́n we děgba we afɔwó afɛnɛ kantɔn tántɔn", "fr": "dix milliards six cent vingt-six millions cinq cent cinquante mille neuf cent vingt-huit", "band": "milliards", "reversible": false}
+{"int": 11011059330, "fon": "lǐva wǒ-ɖokpó lǐvi wǒ-ɖokpó adɔ̌kpo we děgba ɛnɛ afɔwó afayizɛ́n kantɔn wǒ", "fr": "onze milliards onze millions cinquante-neuf mille trois cent trente", "band": "milliards", "reversible": false}
+{"int": 11145520365, "fon": "lǐva wǒ-ɖokpó lǐvi kantɔn koatɔ́n adɔ̌kpo koatɔ́n ɖokpó afɔɖé kɛnnɛ atɔ́ɔ́n", "fr": "onze milliards cent quarante-cinq millions cinq cent vingt mille trois cent soixante-cinq", "band": "milliards", "reversible": false}
+{"int": 11235058643, "fon": "lǐva wǒ-ɖokpó lǐvi afɔɖé gbantɔ́n adɔ̌kpo we děgba ɛnɛ afɔwó nǔwɔntɔn kanɖé atɔn", "fr": "onze milliards deux cent trente-cinq millions cinquante-huit mille six cent quarante-trois", "band": "milliards", "reversible": false}
+{"int": 11490772980, "fon": "lǐva wǒ-ɖokpó lǐvi afɔwe kanwe wǒ adɔ̌kpo gbantɔ́n atɔn děgba atɔn afɛnɛ kɛnnɛ ko", "fr": "onze milliards quatre cent quatre-vingt-dix millions sept cent soixante-douze mille neuf cent quatre-vingts", "band": "milliards", "reversible": false}
+{"int": 11564500053, "fon": "lǐva wǒ-ɖokpó lǐvi afɔwe kɛnnɛ ɛnɛ adɔ̌kpo koatɔ́n kanɖé wǎtɔn", "fr": "onze milliards cinq cent soixante-quatre millions cinq cents mille cinquante-trois", "band": "milliards", "reversible": false}
+{"int": 11585562110, "fon": "lǐva wǒ-ɖokpó lǐvi afɔwe kɛnnɛ koatɔ́n adɔ̌kpo koatɔ́n atɔn afɔwó kanwe gban", "fr": "onze milliards cinq cent quatre-vingt-cinq millions cinq cent soixante-deux mille cent dix", "band": "milliards", "reversible": false}
+{"int": 11587240344, "fon": "lǐva wǒ-ɖokpó lǐvi afɔwe kɛnnɛ koatɔ́n we adɔ̌kpo wěwe afɔɖé kantɔn ko ɛnɛ", "fr": "onze milliards cinq cent quatre-vingt-sept millions deux cent quarante mille trois cent quarante-quatre", "band": "milliards", "reversible": false}
+{"int": 11623863858, "fon": "lǐva wǒ-ɖokpó lǐvi nǔwɔntɔn ko atɔn adɔ̌kpo kanɖé atɔn afɔwó afɔtɛ́nnɛ kanɖé afɔtɔn atɔn", "fr": "onze milliards six cent vingt-trois millions huit cent soixante-trois mille huit cent cinquante-huit", "band": "milliards", "reversible": false}
+{"int": 11634738922, "fon": "lǐva wǒ-ɖokpó lǐvi nǔwɔntɔn gban ɛnɛ adɔ̌kpo gbantɔ́n ɖokpó děgba ɛnɛ afɔwó afɛnɛ kantɔn we", "fr": "onze milliards six cent trente-quatre millions sept cent trente-huit mille neuf cent vingt-deux", "band": "milliards", "reversible": false}
+{"int": 11671262936, "fon": "lǐva wǒ-ɖokpó lǐvi nǔwɔntɔn kanɖé gban ɖokpó adɔ̌kpo wǎtɔn afɔwó afɛnɛ kantɔn afɔtɔn ɖokpó", "fr": "onze milliards six cent soixante et onze millions deux cent soixante-deux mille neuf cent trente-six", "band": "milliards", "reversible": false}
+{"int": 11901574315, "fon": "lǐva wǒ-ɖokpó lǐvi afɛnɛ kanwe ko ɖokpó adɔ̌kpo koatɔ́n atɔn děgba atɔn afɔwó afɔɖé kanwe gbantɔ́n", "fr": "onze milliards neuf cent un millions cinq cent soixante-quatorze mille trois cent quinze", "band": "milliards", "reversible": false}
+{"int": 11990500440, "fon": "lǐva wǒ-ɖokpó lǐvi afɛnɛ kɛnnɛ gban adɔ̌kpo koatɔ́n afɔwe kanɖé", "fr": "onze milliards neuf cent quatre-vingt-dix millions cinq cents mille quatre cent quarante", "band": "milliards", "reversible": false}

@@ -1,0 +1,1338 @@
+[
+    {
+        "path": "./female/1.wav",
+        "sentence": "Afɔ́"
+    },
+    {
+        "path": "./female/10.wav",
+        "sentence": "Awei"
+    },
+    {
+        "path": "./female/100.wav",
+        "sentence": "Zangu fɔ́"
+    },
+    {
+        "path": "./female/1000.wav",
+        "sentence": "Dubu fɔ́"
+    },
+    {
+        "path": "./female/10000.wav",
+        "sentence": "Dubu wei"
+    },
+    {
+        "path": "./female/100000.wav",
+        "sentence": "Dubu Dubu Zangu fɔ́ "
+    },
+    {
+        "path": "./female/1000000.wav",
+        "sentence": "Dubu dubu fɔ́"
+    },
+    {
+        "path": "./female/10000000.wav",
+        "sentence": "Dubu dubu wei"
+    },
+    {
+        "path": "./female/100000000.wav",
+        "sentence": "Dubu dubu Zangu fɔ́"
+    },
+    {
+        "path": "./female/1000000000.wav",
+        "sentence": "Bambata fɔ́"
+    },
+    {
+        "path": "./female/101.wav",
+        "sentence": "Zangu fɔ́ nda afɔ́"
+    },
+    {
+        "path": "./female/102.wav",
+        "sentence": "Zangu fɔ́ nda ihinka"
+    },
+    {
+        "path": "./female/103.wav",
+        "sentence": "Zangu fɔ́ nda ihinza"
+    },
+    {
+        "path": "./female/104.wav",
+        "sentence": "Zangu fɔ́ nda itaaci"
+    },
+    {
+        "path": "./female/105.wav",
+        "sentence": "Zangu fɔ́ nda iguu"
+    },
+    {
+        "path": "./female/106.wav",
+        "sentence": "Zangu fɔ́ nda iddu"
+    },
+    {
+        "path": "./female/107.wav",
+        "sentence": "Zangu fɔ́ nda iyye"
+    },
+    {
+        "path": "./female/108.wav",
+        "sentence": "Zangu fɔ́ nda ihaaku"
+    },
+    {
+        "path": "./female/109.wav",
+        "sentence": "Zangu fɔ́ nda aiga"
+    },
+    {
+        "path": "./female/11.wav",
+        "sentence": "Awei cindi fɔ́"
+    },
+    {
+        "path": "./female/110.wav",
+        "sentence": "Zangu fɔ́ nda iwei"
+    },
+    {
+        "path": "./female/11000.wav",
+        "sentence": "Dubu wei cindi fɔ́"
+    },
+    {
+        "path": "./female/111.wav",
+        "sentence": "Zangu fɔ́ nda iwei cindi fɔ́"
+    },
+    {
+        "path": "./female/112.wav",
+        "sentence": "Zangu fɔ́ nda iwei cindi hinka"
+    },
+    {
+        "path": "./female/1125.wav",
+        "sentence": "Dubu fɔ́ nda Zangu fɔ́ nda waranka cindi guu"
+    },
+    {
+        "path": "./female/113.wav",
+        "sentence": "Zangu fɔ́ nda iwei cindi hinza"
+    },
+    {
+        "path": "./female/114.wav",
+        "sentence": "Zangu fɔ́ nda iwei cindi taaci"
+    },
+    {
+        "path": "./female/115.wav",
+        "sentence": "Zangu fɔ́ nda iwei cindi guu"
+    },
+    {
+        "path": "./female/1150.wav",
+        "sentence": "Dubu fɔ́ nda Zangu fɔ́ nda weiguu"
+    },
+    {
+        "path": "./female/116.wav",
+        "sentence": "Zangu fɔ́ nda iwei cindi iddu"
+    },
+    {
+        "path": "./female/117.wav",
+        "sentence": "Zangu fɔ́ nda iwei cindi iyye"
+    },
+    {
+        "path": "./female/1175.wav",
+        "sentence": "Dubu fɔ́ nda Zangu fɔ́ nda weiiyye cindi guu"
+    },
+    {
+        "path": "./female/118.wav",
+        "sentence": "Zangu fɔ́ nda iwei cindi haaku"
+    },
+    {
+        "path": "./female/119.wav",
+        "sentence": "Zangu fɔ́ nda iwei cindi ɛga"
+    },
+    {
+        "path": "./female/1199.wav",
+        "sentence": "Dubu fɔ́ nda Zangu fɔ́ nda wɛɛga cindi ɛga"
+    },
+    {
+        "path": "./female/12.wav",
+        "sentence": "Awei cindi hinka"
+    },
+    {
+        "path": "./female/120.wav",
+        "sentence": "Zangu fɔ́ nda waranka"
+    },
+    {
+        "path": "./female/12000.wav",
+        "sentence": "Dubu wei cindi hinka"
+    },
+    {
+        "path": "./female/121.wav",
+        "sentence": "Zangu fɔ́ nda waranka cindi fɔ́"
+    },
+    {
+        "path": "./female/122.wav",
+        "sentence": "Zangu fɔ́ nda waranka cindi hinka"
+    },
+    {
+        "path": "./female/123.wav",
+        "sentence": "Zangu fɔ́ nda waranka cindi hinza"
+    },
+    {
+        "path": "./female/124.wav",
+        "sentence": "Zangu fɔ́ nda waranka cindi taaci"
+    },
+    {
+        "path": "./female/125.wav",
+        "sentence": "Zangu fɔ́ nda waranka cindi guu"
+    },
+    {
+        "path": "./female/126.wav",
+        "sentence": "Zangu fɔ́ nda waranka cindi iddu"
+    },
+    {
+        "path": "./female/127.wav",
+        "sentence": "Zangu fɔ́ nda waranka cindi iyye"
+    },
+    {
+        "path": "./female/128.wav",
+        "sentence": "Zangu fɔ́ nda waranka cindi haaku"
+    },
+    {
+        "path": "./female/129.wav",
+        "sentence": "Zangu fɔ́ nda waranka cindi ɛga"
+    },
+    {
+        "path": "./female/13.wav",
+        "sentence": "Awei cindi hinza"
+    },
+    {
+        "path": "./female/130.wav",
+        "sentence": "Zangu fɔ́ nda waranza"
+    },
+    {
+        "path": "./female/13000.wav",
+        "sentence": "Dubu wei cindi hinza"
+    },
+    {
+        "path": "./female/131.wav",
+        "sentence": "Zangu fɔ́ nda waranza cindi fɔ́"
+    },
+    {
+        "path": "./female/132.wav",
+        "sentence": "Zangu fɔ́ nda waranza cindi hinka"
+    },
+    {
+        "path": "./female/133.wav",
+        "sentence": "Zangu fɔ́ nda waranza cindi hinza"
+    },
+    {
+        "path": "./female/134.wav",
+        "sentence": "Zangu fɔ́ nda waranza cindi taaci"
+    },
+    {
+        "path": "./female/135.wav",
+        "sentence": "Zangu fɔ́ nda waranza cindi guu"
+    },
+    {
+        "path": "./female/136.wav",
+        "sentence": "Zangu fɔ́ nda waranza cindi iddu"
+    },
+    {
+        "path": "./female/137.wav",
+        "sentence": "Zangu fɔ́ nda waranza cindi iyye"
+    },
+    {
+        "path": "./female/138.wav",
+        "sentence": "Zangu fɔ́ nda waranza cindi haaku"
+    },
+    {
+        "path": "./female/139.wav",
+        "sentence": "Zangu fɔ́ nda waranza cindi ɛga"
+    },
+    {
+        "path": "./female/14.wav",
+        "sentence": "Awei cindi taaci"
+    },
+    {
+        "path": "./female/140.wav",
+        "sentence": "Zangu fɔ́ nda weitaaci"
+    },
+    {
+        "path": "./female/14000.wav",
+        "sentence": "Dubu wei cindi taaci"
+    },
+    {
+        "path": "./female/141.wav",
+        "sentence": "Zangu fɔ́ nda weitaaci cindi fɔ́"
+    },
+    {
+        "path": "./female/142.wav",
+        "sentence": "Zangu fɔ́ nda weitaaci cindi hinka"
+    },
+    {
+        "path": "./female/143.wav",
+        "sentence": "Zangu fɔ́ nda weitaaci cindi hinza"
+    },
+    {
+        "path": "./female/144.wav",
+        "sentence": "Zangu fɔ́ nda weitaaci cindi taaci"
+    },
+    {
+        "path": "./female/145.wav",
+        "sentence": "Zangu fɔ́ nda weitaaci cindi guu"
+    },
+    {
+        "path": "./female/146.wav",
+        "sentence": "Zangu fɔ́ nda weitaaci cindi iddu"
+    },
+    {
+        "path": "./female/147.wav",
+        "sentence": "Zangu fɔ́ nda weitaaci cindi iyye"
+    },
+    {
+        "path": "./female/148.wav",
+        "sentence": "Zangu fɔ́ nda weitaaci cindi haaku"
+    },
+    {
+        "path": "./female/149.wav",
+        "sentence": "Zangu fɔ́ nda weitaaci cindi ɛga"
+    },
+    {
+        "path": "./female/15.wav",
+        "sentence": "Awei cindi guu"
+    },
+    {
+        "path": "./female/150.wav",
+        "sentence": "Zangu fɔ́ nda weiguu"
+    },
+    {
+        "path": "./female/15000.wav",
+        "sentence": "Dubu wei cindi guu"
+    },
+    {
+        "path": "./female/151.wav",
+        "sentence": "Zangu fɔ́ nda weiguu cindi fɔ́"
+    },
+    {
+        "path": "./female/152.wav",
+        "sentence": "Zangu fɔ́ nda weiguu cindi hinka"
+    },
+    {
+        "path": "./female/153.wav",
+        "sentence": "Zangu fɔ́ nda weiguu cindi hinza"
+    },
+    {
+        "path": "./female/154.wav",
+        "sentence": "Zangu fɔ́ nda weiguu cindi taaci"
+    },
+    {
+        "path": "./female/155.wav",
+        "sentence": "Zangu fɔ́ nda weiguu cindi guu"
+    },
+    {
+        "path": "./female/156.wav",
+        "sentence": "Zangu fɔ́ nda weiguu cindi iddu"
+    },
+    {
+        "path": "./female/157.wav",
+        "sentence": "Zangu fɔ́ nda weiguu cindi iyye"
+    },
+    {
+        "path": "./female/158.wav",
+        "sentence": "Zangu fɔ́ nda weiguu cindi haaku"
+    },
+    {
+        "path": "./female/159.wav",
+        "sentence": "Zangu fɔ́ nda weiguu cindi ɛga"
+    },
+    {
+        "path": "./female/16.wav",
+        "sentence": "Awei cindi iddu"
+    },
+    {
+        "path": "./female/160.wav",
+        "sentence": "Zangu fɔ́ nda weiiddu"
+    },
+    {
+        "path": "./female/161.wav",
+        "sentence": "Zangu fɔ́ nda weiiddu cindi fɔ́"
+    },
+    {
+        "path": "./female/162.wav",
+        "sentence": "Zangu fɔ́ nda weiiddu cindi hinka"
+    },
+    {
+        "path": "./female/163.wav",
+        "sentence": "Zangu fɔ́ nda weiiddu cindi hinza"
+    },
+    {
+        "path": "./female/164.wav",
+        "sentence": "Zangu fɔ́ nda weiiddu cindi taaci"
+    },
+    {
+        "path": "./female/165.wav",
+        "sentence": "Zangu fɔ́ nda weiiddu cindi guu"
+    },
+    {
+        "path": "./female/166.wav",
+        "sentence": "Zangu fɔ́ nda weiiddu cindi iddu"
+    },
+    {
+        "path": "./female/167.wav",
+        "sentence": "Zangu fɔ́ nda weiiddu cindi iyye"
+    },
+    {
+        "path": "./female/168.wav",
+        "sentence": "Zangu fɔ́ nda weiiddu cindi haaku"
+    },
+    {
+        "path": "./female/169.wav",
+        "sentence": "Zangu fɔ́ nda weiiddu cindi ɛga"
+    },
+    {
+        "path": "./female/17.wav",
+        "sentence": "Awei cindi iyye"
+    },
+    {
+        "path": "./female/170.wav",
+        "sentence": "Zangu fɔ́ nda weiiyye"
+    },
+    {
+        "path": "./female/17000000.wav",
+        "sentence": "Dubu dubu wei cindi iyye"
+    },
+    {
+        "path": "./female/171.wav",
+        "sentence": "Zangu fɔ́ nda weiiyye cindi fɔ́"
+    },
+    {
+        "path": "./female/172.wav",
+        "sentence": "Zangu fɔ́ nda weiiyye cindi hinka"
+    },
+    {
+        "path": "./female/173.wav",
+        "sentence": "Zangu fɔ́ nda weiiyye cindi hinza"
+    },
+    {
+        "path": "./female/174.wav",
+        "sentence": "Zangu fɔ́ nda weiiyye cindi taaci"
+    },
+    {
+        "path": "./female/175.wav",
+        "sentence": "Zangu fɔ́ nda weiiyye cindi guu"
+    },
+    {
+        "path": "./female/176.wav",
+        "sentence": "Zangu fɔ́ nda weiiyye cindi iddu"
+    },
+    {
+        "path": "./female/177.wav",
+        "sentence": "Zangu fɔ́ nda weiiyye cindi iyye"
+    },
+    {
+        "path": "./female/178.wav",
+        "sentence": "Zangu fɔ́ nda weiiyye cindi haaku"
+    },
+    {
+        "path": "./female/179.wav",
+        "sentence": "Zangu fɔ́ nda weiiyye cindi ɛga"
+    },
+    {
+        "path": "./female/18.wav",
+        "sentence": "Awei cindi haaku"
+    },
+    {
+        "path": "./female/180.wav",
+        "sentence": "Zangu fɔ́ nda wahaku"
+    },
+    {
+        "path": "./female/181.wav",
+        "sentence": "Zangu fɔ́ nda wahaku cindi fɔ́"
+    },
+    {
+        "path": "./female/182.wav",
+        "sentence": "Zangu fɔ́ nda wahaku cindi hinka"
+    },
+    {
+        "path": "./female/183.wav",
+        "sentence": "Zangu fɔ́ nda wahaku cindi hinza"
+    },
+    {
+        "path": "./female/184.wav",
+        "sentence": "Zangu fɔ́ nda wahaku cindi taaci"
+    },
+    {
+        "path": "./female/185.wav",
+        "sentence": "Zangu fɔ́ nda wahaku cindi guu"
+    },
+    {
+        "path": "./female/186.wav",
+        "sentence": "Zangu fɔ́ nda wahaku cindi iddu"
+    },
+    {
+        "path": "./female/187.wav",
+        "sentence": "Zangu fɔ́ nda wahaku cindi iyye"
+    },
+    {
+        "path": "./female/188.wav",
+        "sentence": "Zangu fɔ́ nda wahaku cindi haaku"
+    },
+    {
+        "path": "./female/189.wav",
+        "sentence": "Zangu fɔ́ nda wahaku cindi ɛga"
+    },
+    {
+        "path": "./female/19.wav",
+        "sentence": "Awei cindi ɛga"
+    },
+    {
+        "path": "./female/190.wav",
+        "sentence": "Zangu fɔ́ nda wɛɛga"
+    },
+    {
+        "path": "./female/191.wav",
+        "sentence": "Zangu fɔ́ nda wɛɛga cindi fɔ́"
+    },
+    {
+        "path": "./female/192.wav",
+        "sentence": "Zangu fɔ́ nda wɛɛga cindi hinka"
+    },
+    {
+        "path": "./female/193.wav",
+        "sentence": "Zangu fɔ́ nda wɛɛga cindi hinza"
+    },
+    {
+        "path": "./female/194.wav",
+        "sentence": "Zangu fɔ́ nda wɛɛga cindi taaci"
+    },
+    {
+        "path": "./female/195.wav",
+        "sentence": "Zangu fɔ́ nda wɛɛga cindi guu"
+    },
+    {
+        "path": "./female/196.wav",
+        "sentence": "Zangu fɔ́ nda wɛɛga cindi iddu"
+    },
+    {
+        "path": "./female/197.wav",
+        "sentence": "Zangu fɔ́ nda wɛɛga cindi iyye"
+    },
+    {
+        "path": "./female/198.wav",
+        "sentence": "Zangu fɔ́ nda wɛɛga cindi haaku"
+    },
+    {
+        "path": "./female/1989671.wav",
+        "sentence": "Dubu dubu fɔ́ nda dubu Zangu ɛga nda wahaku cindi ɛga nda Zangu iddu nda weiiyye cindi fɔ́"
+    },
+    {
+        "path": "./female/199.wav",
+        "sentence": "Zangu fɔ́ nda wɛɛga cindi ɛga"
+    },
+    {
+        "path": "./female/2.wav",
+        "sentence": "Ahinka"
+    },
+    {
+        "path": "./female/20.wav",
+        "sentence": "Waranka"
+    },
+    {
+        "path": "./female/200.wav",
+        "sentence": "Zangu hinka"
+    },
+    {
+        "path": "./female/2000.wav",
+        "sentence": "Dubu hinka"
+    },
+    {
+        "path": "./female/20000.wav",
+        "sentence": "Dubu Waranka"
+    },
+    {
+        "path": "./female/200000.wav",
+        "sentence": "Dubu  DubuZangu hinka"
+    },
+    {
+        "path": "./female/2000000.wav",
+        "sentence": "Dubu dubu hinka"
+    },
+    {
+        "path": "./female/200000000.wav",
+        "sentence": "Dubu dubuZangu hinka"
+    },
+    {
+        "path": "./female/2008.wav",
+        "sentence": "Dubu hinka nda ihaaku"
+    },
+    {
+        "path": "./female/2009.wav",
+        "sentence": "Dubu hinka nda ɛga"
+    },
+    {
+        "path": "./female/201.wav",
+        "sentence": "Zangu hinka nda afɔ́"
+    },
+    {
+        "path": "./female/2010.wav",
+        "sentence": "Dubu hinka nda awei"
+    },
+    {
+        "path": "./female/202.wav",
+        "sentence": "Zangu hinka nda ihinka"
+    },
+    {
+        "path": "./female/203.wav",
+        "sentence": "Zangu hinka nda ihinza"
+    },
+    {
+        "path": "./female/204.wav",
+        "sentence": "Zangu hinka nda itaaci"
+    },
+    {
+        "path": "./female/205.wav",
+        "sentence": "Zangu hinka nda iguu"
+    },
+    {
+        "path": "./female/206.wav",
+        "sentence": "Zangu hinka nda iddu"
+    },
+    {
+        "path": "./female/207.wav",
+        "sentence": "Zangu hinka nda iyye"
+    },
+    {
+        "path": "./female/208.wav",
+        "sentence": "Zangu hinka nda ihaaku"
+    },
+    {
+        "path": "./female/209.wav",
+        "sentence": "Zangu hinka nda aiga"
+    },
+    {
+        "path": "./female/21.wav",
+        "sentence": "Waranka cindi fɔ́"
+    },
+    {
+        "path": "./female/210.wav",
+        "sentence": "Zangu hinka nda awei"
+    },
+    {
+        "path": "./female/211.wav",
+        "sentence": "Zangu hinka nda awei cindi fɔ́"
+    },
+    {
+        "path": "./female/212.wav",
+        "sentence": "Zangu hinka nda awei cindi hinka"
+    },
+    {
+        "path": "./female/2125.wav",
+        "sentence": "Dubu hinka nda Zangu fɔ́ nda waranka cindi guu"
+    },
+    {
+        "path": "./female/213.wav",
+        "sentence": "Zangu hinka nda awei cindi hinza"
+    },
+    {
+        "path": "./female/214.wav",
+        "sentence": "Zangu hinka nda awei cindi taaci"
+    },
+    {
+        "path": "./female/215.wav",
+        "sentence": "Zangu hinka nda awei cindi guu"
+    },
+    {
+        "path": "./female/2150.wav",
+        "sentence": "Dubu hinka nda Zangu fɔ́ nda weiguu"
+    },
+    {
+        "path": "./female/216.wav",
+        "sentence": "Zangu hinka nda awei cindi iddu"
+    },
+    {
+        "path": "./female/217.wav",
+        "sentence": "Zangu hinka nda awei cindi iyye"
+    },
+    {
+        "path": "./female/2175.wav",
+        "sentence": "Dubu hinka nda Zangu fɔ́ nda weiiyye cindi guu"
+    },
+    {
+        "path": "./female/218.wav",
+        "sentence": "Zangu hinka nda awei cindi haaku"
+    },
+    {
+        "path": "./female/219.wav",
+        "sentence": "Zangu hinka nda awei cindi ɛga"
+    },
+    {
+        "path": "./female/22.wav",
+        "sentence": "Waranka cindi hinka"
+    },
+    {
+        "path": "./female/220.wav",
+        "sentence": "Zangu hinka nda waranka"
+    },
+    {
+        "path": "./female/221.wav",
+        "sentence": "Zangu hinka nda waranka cindi fɔ́"
+    },
+    {
+        "path": "./female/222.wav",
+        "sentence": "Zangu hinka nda waranka cindi hinka"
+    },
+    {
+        "path": "./female/223.wav",
+        "sentence": "Zangu hinka nda waranka cindi hinza"
+    },
+    {
+        "path": "./female/224.wav",
+        "sentence": "Zangu hinka nda waranka cindi taaci"
+    },
+    {
+        "path": "./female/225.wav",
+        "sentence": "Zangu hinka nda waranka cindi guu"
+    },
+    {
+        "path": "./female/226.wav",
+        "sentence": "Zangu hinka nda waranka cindi iddu"
+    },
+    {
+        "path": "./female/227.wav",
+        "sentence": "Zangu hinka nda waranka cindi iyye"
+    },
+    {
+        "path": "./female/228.wav",
+        "sentence": "Zangu hinka nda waranka cindi haaku"
+    },
+    {
+        "path": "./female/229.wav",
+        "sentence": "Zangu hinka nda waranka cindi ɛga"
+    },
+    {
+        "path": "./female/23.wav",
+        "sentence": "Waranka cindi hinza"
+    },
+    {
+        "path": "./female/230.wav",
+        "sentence": "Zangu hinka nda waranza"
+    },
+    {
+        "path": "./female/24.wav",
+        "sentence": "Waranka cindi taaci"
+    },
+    {
+        "path": "./female/25.wav",
+        "sentence": "Waranka cindi guu"
+    },
+    {
+        "path": "./female/26.wav",
+        "sentence": "Waranka cindi iddu"
+    },
+    {
+        "path": "./female/27.wav",
+        "sentence": "Waranka cindi iyye"
+    },
+    {
+        "path": "./female/28.wav",
+        "sentence": "Waranka cindi haaku"
+    },
+    {
+        "path": "./female/2899009999.wav",
+        "sentence": "Bambata hinka nda dubu dubu ihaaku nda Wɛɛga cindi ɛga nda ɛga nda Zangu ɛga nda Wɛɛga cindi ɛga"
+    },
+    {
+        "path": "./female/29.wav",
+        "sentence": "Waranka cindi ɛga"
+    },
+    {
+        "path": "./female/2905.wav",
+        "sentence": "Dubu hinka nda Zangu ɛga cindi guu"
+    },
+    {
+        "path": "./female/3.wav",
+        "sentence": "Ahinza"
+    },
+    {
+        "path": "./female/30.wav",
+        "sentence": "Waranza"
+    },
+    {
+        "path": "./female/300.wav",
+        "sentence": "Zangu hinza"
+    },
+    {
+        "path": "./female/3000.wav",
+        "sentence": "Dubu hinza"
+    },
+    {
+        "path": "./female/30000.wav",
+        "sentence": "Dubu Waranza"
+    },
+    {
+        "path": "./female/300000.wav",
+        "sentence": "Dubu  Dubu Zangu hinza"
+    },
+    {
+        "path": "./female/3000000.wav",
+        "sentence": "Dubu dubu hinza"
+    },
+    {
+        "path": "./female/3000000000.wav",
+        "sentence": "Bambata hinza"
+    },
+    {
+        "path": "./female/31.wav",
+        "sentence": "Waranza cindi fɔ́"
+    },
+    {
+        "path": "./female/3125.wav",
+        "sentence": "Dubu hinza nda Zangu fɔ́ nda waranka cindi guu"
+    },
+    {
+        "path": "./female/3150.wav",
+        "sentence": "Dubu hinza nda Zangu fɔ́ nda weiguu"
+    },
+    {
+        "path": "./female/3175.wav",
+        "sentence": "Dubu hinza nda Zangu fɔ́ nda weiiyye cindi guu"
+    },
+    {
+        "path": "./female/32.wav",
+        "sentence": "Waranza cindi hinka"
+    },
+    {
+        "path": "./female/325.wav",
+        "sentence": "Zangu hinza nda waranka cindi guu"
+    },
+    {
+        "path": "./female/33.wav",
+        "sentence": "Waranza cindi hinza"
+    },
+    {
+        "path": "./female/34.wav",
+        "sentence": "Waranza cindi taaci"
+    },
+    {
+        "path": "./female/35.wav",
+        "sentence": "Waranza cindi guu"
+    },
+    {
+        "path": "./female/350.wav",
+        "sentence": "Zangu hinza nda weiguu"
+    },
+    {
+        "path": "./female/36.wav",
+        "sentence": "Waranza cindi iddu"
+    },
+    {
+        "path": "./female/37.wav",
+        "sentence": "Waranza cindi iyye"
+    },
+    {
+        "path": "./female/375.wav",
+        "sentence": "Zangu hinza nda weiiyye cindi guu"
+    },
+    {
+        "path": "./female/38.wav",
+        "sentence": "Waranza cindi haaku"
+    },
+    {
+        "path": "./female/39.wav",
+        "sentence": "Waranza cindi ɛga"
+    },
+    {
+        "path": "./female/4.wav",
+        "sentence": "Ataaci"
+    },
+    {
+        "path": "./female/40.wav",
+        "sentence": "Weitaaci"
+    },
+    {
+        "path": "./female/400.wav",
+        "sentence": "Zangu taaci"
+    },
+    {
+        "path": "./female/4000.wav",
+        "sentence": "Dubu taaci"
+    },
+    {
+        "path": "./female/40000.wav",
+        "sentence": "Dubu Weitaaci"
+    },
+    {
+        "path": "./female/400000.wav",
+        "sentence": "Dubu  Dubu Zangu taaci"
+    },
+    {
+        "path": "./female/4000000.wav",
+        "sentence": "Dubu dubu taaci"
+    },
+    {
+        "path": "./female/4000000000.wav",
+        "sentence": "Bambata taaci"
+    },
+    {
+        "path": "./female/41.wav",
+        "sentence": "Weitaaci cindi fɔ́"
+    },
+    {
+        "path": "./female/4125.wav",
+        "sentence": "Dubu taaci nda Zangu fɔ́ nda waranka cindi guu"
+    },
+    {
+        "path": "./female/4175.wav",
+        "sentence": "Dubu taaci nda Zangu fɔ́ nda weiiyye cindi guu"
+    },
+    {
+        "path": "./female/4190.wav",
+        "sentence": "Dubu taaci nda Zangu fɔ́ nda wɛɛga"
+    },
+    {
+        "path": "./female/42.wav",
+        "sentence": "Weitaaci cindi hinka"
+    },
+    {
+        "path": "./female/425.wav",
+        "sentence": "Zangu taaci nda waranka cindi guu"
+    },
+    {
+        "path": "./female/43.wav",
+        "sentence": "Weitaaci cindi hinza"
+    },
+    {
+        "path": "./female/44.wav",
+        "sentence": "Weitaaci cindi taaci"
+    },
+    {
+        "path": "./female/45.wav",
+        "sentence": "Weitaaci cindi guu"
+    },
+    {
+        "path": "./female/450.wav",
+        "sentence": "Zangu taaci nda weiguu"
+    },
+    {
+        "path": "./female/46.wav",
+        "sentence": "Weitaaci cindi iddu"
+    },
+    {
+        "path": "./female/47.wav",
+        "sentence": "Weitaaci cindi iyye"
+    },
+    {
+        "path": "./female/475.wav",
+        "sentence": "Zangu taaci nda weiiyye cindi guu"
+    },
+    {
+        "path": "./female/48.wav",
+        "sentence": "Weitaaci cindi haaku"
+    },
+    {
+        "path": "./female/49.wav",
+        "sentence": "Weitaaci cindi ɛga"
+    },
+    {
+        "path": "./female/5.wav",
+        "sentence": "Aguu"
+    },
+    {
+        "path": "./female/50.wav",
+        "sentence": "Weiguu"
+    },
+    {
+        "path": "./female/500.wav",
+        "sentence": "Zangu guu"
+    },
+    {
+        "path": "./female/5000.wav",
+        "sentence": "Dubu guu"
+    },
+    {
+        "path": "./female/50000.wav",
+        "sentence": "Dubu Weiguu"
+    },
+    {
+        "path": "./female/500000.wav",
+        "sentence": "Dubu Dubu Zangu guu"
+    },
+    {
+        "path": "./female/5000000.wav",
+        "sentence": "Dubu dubu guu"
+    },
+    {
+        "path": "./female/5000000000.wav",
+        "sentence": "Bambata guu"
+    },
+    {
+        "path": "./female/5099.wav",
+        "sentence": "Dubu guu nda Wɛɛga cindi ɛga"
+    },
+    {
+        "path": "./female/51.wav",
+        "sentence": "Weiguu cindi fɔ́"
+    },
+    {
+        "path": "./female/5125.wav",
+        "sentence": "Dubu guu nda Zangu fɔ́ nda waranka cindi guu"
+    },
+    {
+        "path": "./female/5150.wav",
+        "sentence": "Dubu guu nda Zangu fɔ́ nda weiguu"
+    },
+    {
+        "path": "./female/5175.wav",
+        "sentence": "Dubu guu nda Zangu fɔ́ nda weiiyye cindi guu"
+    },
+    {
+        "path": "./female/52.wav",
+        "sentence": "Weiguu cindi hinka"
+    },
+    {
+        "path": "./female/525.wav",
+        "sentence": "Zangu guu nda waranka cindi guu"
+    },
+    {
+        "path": "./female/53.wav",
+        "sentence": "Weiguu cindi hinza"
+    },
+    {
+        "path": "./female/54.wav",
+        "sentence": "Weiguu cindi taaci"
+    },
+    {
+        "path": "./female/55.wav",
+        "sentence": "Weiguu cindi guu"
+    },
+    {
+        "path": "./female/550.wav",
+        "sentence": "Zangu guu nda weiguu"
+    },
+    {
+        "path": "./female/56.wav",
+        "sentence": "Weiguu cindi iddu"
+    },
+    {
+        "path": "./female/57.wav",
+        "sentence": "Weiguu cindi iyye"
+    },
+    {
+        "path": "./female/575.wav",
+        "sentence": "Zangu guu nda weiiyye cindi guu"
+    },
+    {
+        "path": "./female/58.wav",
+        "sentence": "Weiguu cindi haaku"
+    },
+    {
+        "path": "./female/59.wav",
+        "sentence": "Weiguu cindi ɛga"
+    },
+    {
+        "path": "./female/6.wav",
+        "sentence": "Iddu"
+    },
+    {
+        "path": "./female/60.wav",
+        "sentence": "Weiiddu"
+    },
+    {
+        "path": "./female/600.wav",
+        "sentence": "Zangu iddu"
+    },
+    {
+        "path": "./female/6000.wav",
+        "sentence": "Dubu iddu"
+    },
+    {
+        "path": "./female/60000.wav",
+        "sentence": "Dubu Weiiddu"
+    },
+    {
+        "path": "./female/600000.wav",
+        "sentence": "Dubu Dubu Zangu iddu"
+    },
+    {
+        "path": "./female/61.wav",
+        "sentence": "Weiiddu cindi fɔ́"
+    },
+    {
+        "path": "./female/62.wav",
+        "sentence": "Weiiddu cindi hinka"
+    },
+    {
+        "path": "./female/625.wav",
+        "sentence": "Zangu iddu nda waranka cindi guu"
+    },
+    {
+        "path": "./female/63.wav",
+        "sentence": "Weiiddu cindi hinza"
+    },
+    {
+        "path": "./female/64.wav",
+        "sentence": "Weiiddu cindi taaci"
+    },
+    {
+        "path": "./female/65.wav",
+        "sentence": "Weiiddu cindi guu"
+    },
+    {
+        "path": "./female/650.wav",
+        "sentence": "Zangu iddu nda weiguu"
+    },
+    {
+        "path": "./female/66.wav",
+        "sentence": "Weiiddu cindi iddu"
+    },
+    {
+        "path": "./female/67.wav",
+        "sentence": "Weiiddu cindi iyye"
+    },
+    {
+        "path": "./female/675.wav",
+        "sentence": "Zangu iddu nda weiiyye cindi guu"
+    },
+    {
+        "path": "./female/68.wav",
+        "sentence": "Weiiddu cindi haaku"
+    },
+    {
+        "path": "./female/69.wav",
+        "sentence": "Weiiddu cindi ɛga"
+    },
+    {
+        "path": "./female/7.wav",
+        "sentence": "Iyye"
+    },
+    {
+        "path": "./female/70.wav",
+        "sentence": "Weiiyye"
+    },
+    {
+        "path": "./female/700.wav",
+        "sentence": "Zangu iyye"
+    },
+    {
+        "path": "./female/7000.wav",
+        "sentence": "Dubu iyye"
+    },
+    {
+        "path": "./female/70000.wav",
+        "sentence": "Dubu Weiiyye"
+    },
+    {
+        "path": "./female/700000.wav",
+        "sentence": "Dubu Dubu Zangu iyye"
+    },
+    {
+        "path": "./female/71.wav",
+        "sentence": "Weiiyye cindi fɔ́"
+    },
+    {
+        "path": "./female/72.wav",
+        "sentence": "Weiiyye cindi hinka"
+    },
+    {
+        "path": "./female/725.wav",
+        "sentence": "Zangu iyye nda waranka cindi guu"
+    },
+    {
+        "path": "./female/73.wav",
+        "sentence": "Weiiyye cindi hinza"
+    },
+    {
+        "path": "./female/74.wav",
+        "sentence": "Weiiyye cindi taaci"
+    },
+    {
+        "path": "./female/75.wav",
+        "sentence": "Weiiyye cindi guu"
+    },
+    {
+        "path": "./female/750.wav",
+        "sentence": "Zangu iyye nda weiguu"
+    },
+    {
+        "path": "./female/76.wav",
+        "sentence": "Weiiyye cindi iddu"
+    },
+    {
+        "path": "./female/77.wav",
+        "sentence": "Weiiyye cindi iyye"
+    },
+    {
+        "path": "./female/775.wav",
+        "sentence": "Zangu iyye nda weiiyye cindi guu"
+    },
+    {
+        "path": "./female/78.wav",
+        "sentence": "Weiiyye cindi haaku"
+    },
+    {
+        "path": "./female/79.wav",
+        "sentence": "Weiiyye cindi ɛga"
+    },
+    {
+        "path": "./female/8.wav",
+        "sentence": "Ihaaku"
+    },
+    {
+        "path": "./female/80.wav",
+        "sentence": "Wahaku"
+    },
+    {
+        "path": "./female/800.wav",
+        "sentence": "Zangu ihaaku"
+    },
+    {
+        "path": "./female/8000.wav",
+        "sentence": "Dubu ihaaku"
+    },
+    {
+        "path": "./female/80000.wav",
+        "sentence": "Dubu Wahaku"
+    },
+    {
+        "path": "./female/800000.wav",
+        "sentence": "Dubu Zaŋu haaku / Dubu Zangu haaku"
+    },
+    {
+        "path": "./female/81.wav",
+        "sentence": "Wahaku cindi fɔ́"
+    },
+    {
+        "path": "./female/82.wav",
+        "sentence": "Wahaku cindi hinka"
+    },
+    {
+        "path": "./female/825.wav",
+        "sentence": "Zangu ihaaku nda waranka cindi guu"
+    },
+    {
+        "path": "./female/83.wav",
+        "sentence": "Wahaku cindi hinza"
+    },
+    {
+        "path": "./female/84.wav",
+        "sentence": "Wahaku cindi taaci"
+    },
+    {
+        "path": "./female/85.wav",
+        "sentence": "Wahaku cindi guu"
+    },
+    {
+        "path": "./female/850.wav",
+        "sentence": "Zangu ihaaku nda weiguu"
+    },
+    {
+        "path": "./female/86.wav",
+        "sentence": "Wahaku cindi iddu"
+    },
+    {
+        "path": "./female/87.wav",
+        "sentence": "Wahaku cindi iyye"
+    },
+    {
+        "path": "./female/875.wav",
+        "sentence": "Zangu ihaaku nda weiiyye cindi guu"
+    },
+    {
+        "path": "./female/88.wav",
+        "sentence": "Wahaku cindi haaku"
+    },
+    {
+        "path": "./female/89.wav",
+        "sentence": "Wahaku cindi ɛga"
+    },
+    {
+        "path": "./female/9.wav",
+        "sentence": "aiga"
+    },
+    {
+        "path": "./female/90.wav",
+        "sentence": "Wɛɛga"
+    },
+    {
+        "path": "./female/900.wav",
+        "sentence": "Zangu ɛga"
+    },
+    {
+        "path": "./female/9000.wav",
+        "sentence": "Dubu ɛga"
+    },
+    {
+        "path": "./female/90000.wav",
+        "sentence": "Dubu Wɛɛga"
+    },
+    {
+        "path": "./female/900000.wav",
+        "sentence": "Dubu Dubu Zangu ɛga"
+    },
+    {
+        "path": "./female/900000000.wav",
+        "sentence": "Dubu dubu Zangu ɛga"
+    },
+    {
+        "path": "./female/900999.wav",
+        "sentence": "Dubu Zangu ɛga nda Zangu ɛga nda Wɛɛga cindi ɛga"
+    },
+    {
+        "path": "./female/9099.wav",
+        "sentence": "Dubu ɛga nda Wɛɛga cindi ɛga"
+    },
+    {
+        "path": "./female/91.wav",
+        "sentence": "Wɛɛga cindi fɔ́"
+    },
+    {
+        "path": "./female/92.wav",
+        "sentence": "Wɛɛga cindi hinka"
+    },
+    {
+        "path": "./female/925.wav",
+        "sentence": "Zangu ɛga nda waranka cindi guu"
+    },
+    {
+        "path": "./female/93.wav",
+        "sentence": "Wɛɛga cindi hinza"
+    },
+    {
+        "path": "./female/94.wav",
+        "sentence": "Wɛɛga cindi taaci"
+    },
+    {
+        "path": "./female/95.wav",
+        "sentence": "Wɛɛga cindi guu"
+    },
+    {
+        "path": "./female/950.wav",
+        "sentence": "Zangu ɛga nda weiguu"
+    },
+    {
+        "path": "./female/96.wav",
+        "sentence": "Wɛɛga cindi iddu"
+    },
+    {
+        "path": "./female/97.wav",
+        "sentence": "Wɛɛga cindi iyye"
+    },
+    {
+        "path": "./female/975.wav",
+        "sentence": "Zangu ɛga nda weiiyye cindi guu"
+    },
+    {
+        "path": "./female/98.wav",
+        "sentence": "Wɛɛga cindi haaku"
+    },
+    {
+        "path": "./female/99.wav",
+        "sentence": "Wɛɛga cindi ɛga"
+    },
+    {
+        "path": "./female/999.wav",
+        "sentence": "Zangu ɛga nda Wɛɛga cindi ɛga"
+    },
+    {
+        "path": "./female/9999.wav",
+        "sentence": "Dubu ɛga nda Zangu ɛga nda Wɛɛga cindi ɛga"
+    },
+    {
+        "path": "./female/99999.wav",
+        "sentence": "Dubu Wɛɛga cindi ɛga nda Zangu ɛga nda Wɛɛga cindi ɛga "
+    },
+    {
+        "path": "./female/999999.wav",
+        "sentence": "Dubu Zangu ɛga nda Wɛɛga cindi ɛga nda Zangu ɛga nda Wɛɛga cindi ɛga "
+    },
+    {
+        "path": "./female/999999999.wav",
+        "sentence": "Dubu dubu Zangu ɛga na dubu dubu ɛga cindi ɛga nda dubu Zangu ɛga nda Wɛɛga cindi ɛga nda Zangu ɛga nda Wɛɛga cindi ɛga "
+    }
+]

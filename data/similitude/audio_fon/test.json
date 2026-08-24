@@ -1,0 +1,186 @@
+[
+    {
+        "file_path": "test/nous/1.wav",
+        "text": "vɔ̌ donu vɔ̌"
+    },
+    {
+        "file_path": "test/nous/10.wav",
+        "text": "afɛnɛ donu tɛ́nnɛ "
+    },
+    {
+        "file_path": "test/nous/11.wav",
+        "text": "wǒ-ɖokpó  donu wǒ "
+    },
+    {
+        "file_path": "test/nous/11a.wav",
+        "text": "wǒ-ɖokpó  donu wǒ "
+    },
+    {
+        "file_path": "test/nous/11o.wav",
+        "text": "wǒ-ɖokpó  donu wǒ "
+    },
+    {
+        "file_path": "test/nous/12.wav",
+        "text": "wěwe  donu wǎtɔn "
+    },
+    {
+        "file_path": "test/nous/12a.wav",
+        "text": "wěwe  donu wǎtɔn "
+    },
+    {
+        "file_path": "test/nous/13.wav",
+        "text": "wɛnɛ  donu afɔtɔn "
+    },
+    {
+        "file_path": "test/nous/14.wav",
+        "text": "ko donu ko -nukún- ɖokpó"
+    },
+    {
+        "file_path": "test/nous/14a.wav",
+        "text": "ko donu ko -nukún- ɖokpó"
+    },
+    {
+        "file_path": "test/nous/15.wav",
+        "text": "koatɔ́n donu gban"
+    },
+    {
+        "file_path": "test/nous/15a.wav",
+        "text": "koatɔ́n donu gban"
+    },
+    {
+        "file_path": "test/nous/16.wav",
+        "text": "gbantɔ́n donu gban"
+    },
+    {
+        "file_path": "test/nous/17.wav",
+        "text": "afatɔ́n donu afayizɛ́n"
+    },
+    {
+        "file_path": "test/nous/18.wav",
+        "text": "afɔtɛ́nwe donu afɔtántɔn "
+    },
+    {
+        "file_path": "test/nous/19.wav",
+        "text": "afɔtɛ́nnɛ donu afɔwó"
+    },
+    {
+        "file_path": "test/nous/1a.wav",
+        "text": "vɔ̌ donu vɔ̌"
+    },
+    {
+        "file_path": "test/nous/1o.wav",
+        "text": "vɔ̌ donu vɔ̌"
+    },
+    {
+        "file_path": "test/nous/2.wav",
+        "text": "kanɖé donu ɖokpó "
+    },
+    {
+        "file_path": "test/nous/2a.wav",
+        "text": "kanɖé donu ɖokpó "
+    },
+    {
+        "file_path": "test/nous/3.wav",
+        "text": "kanwe donu we "
+    },
+    {
+        "file_path": "test/nous/4.wav",
+        "text": "kanwe ko donu atɔn "
+    },
+    {
+        "file_path": "test/nous/4a.wav",
+        "text": "kanwe ko donu atɔn "
+    },
+    {
+        "file_path": "test/nous/5.wav",
+        "text": "kantɔn donu ɛnɛ "
+    },
+    {
+        "file_path": "test/nous/6.wav",
+        "text": "kɛnnɛ donu atɔ́ɔ́n "
+    },
+    {
+        "file_path": "test/nous/7.wav",
+        "text": "afɔɖé donu ayizɛ́n "
+    },
+    {
+        "file_path": "test/nous/7a.wav",
+        "text": "afɔɖé donu ayizɛ́n "
+    },
+    {
+        "file_path": "test/nous/8.wav",
+        "text": "afɔwe donu tɛ́nwe "
+    },
+    {
+        "file_path": "test/nous/9.wav",
+        "text": "nǔwɔntɔn donu tántɔn "
+    },
+    {
+        "file_path": "test/nous/9a.wav",
+        "text": "nǔwɔntɔn donu tántɔn "
+    },
+    {
+        "file_path": "test/speciaux/18.wav",
+        "text": "afatɔ́n donu ayizɛ́n"
+    },
+    {
+        "file_path": "test/speciaux/1b.wav",
+        "text": "wǒ-ɖokpó"
+    },
+    {
+        "file_path": "test/speciaux/24.wav",
+        "text": "kanɖé ɖè we  sín mɛ"
+    },
+    {
+        "file_path": "test/speciaux/2b.wav",
+        "text": "ɖé donu ɖokpó"
+    },
+    {
+        "file_path": "test/speciaux/3.wav",
+        "text": "kanɖé donu we"
+    },
+    {
+        "file_path": "test/speciaux/3a.wav",
+        "text": "kanɖé donu we"
+    },
+    {
+        "file_path": "test/speciaux/3b.wav",
+        "text": "kanɖé donu tɛ́nwe"
+    },
+    {
+        "file_path": "test/speciaux/3s.wav",
+        "text": "kanɖé donu we"
+    },
+    {
+        "file_path": "test/speciaux/3ss.wav",
+        "text": "kanɖé donu we"
+    },
+    {
+        "file_path": "test/speciaux/4.wav",
+        "text": "kanɖé ko donu atɔn"
+    },
+    {
+        "file_path": "test/speciaux/4b.wav",
+        "text": "donu tɛ́nnɛ"
+    },
+    {
+        "file_path": "test/speciaux/4s.wav",
+        "text": "kanɖé ko donu atɔn"
+    },
+    {
+        "file_path": "test/speciaux/4ss.wav",
+        "text": "kanɖé donu atɔn"
+    },
+    {
+        "file_path": "test/speciaux/5ss.wav",
+        "text": "kanɖé donu ɛnɛ"
+    },
+    {
+        "file_path": "test/speciaux/71.wav",
+        "text": "vlɔ ɖó ayizɛ́n"
+    },
+    {
+        "file_path": "test/speciaux/8.wav",
+        "text": "kanɖé ko donu atɔn"
+    }
+]

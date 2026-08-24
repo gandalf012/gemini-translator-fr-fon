@@ -1,0 +1,26 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# macOS / éditeur
+.DS_Store
+.vscode/
+
+# Démos vidéo (lourdes, hors git)
+demo doublage/
+
+# Datasets audio (~330 Mo, hors git)
+data/**/*.wav
+data/**/*.ogg
+data/**/*.mp3
+data/**/*.flac
+data/**/*.m4a
+*.mov
+*.mp4

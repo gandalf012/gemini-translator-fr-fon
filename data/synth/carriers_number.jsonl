@@ -1,0 +1,144 @@
+{"carrier": "C'est ⟦N⟧ francs le petit tas.", "domain": "commerce", "slot": "number", "length": "court"}
+{"carrier": "Donne-moi ⟦N⟧ francs pour compléter.", "domain": "commerce", "slot": "number", "length": "court"}
+{"carrier": "Pardon, diminue ⟦N⟧ francs sur ça.", "domain": "commerce", "slot": "number", "length": "court"}
+{"carrier": "J'ai déjà ⟦N⟧ clients qui attendent.", "domain": "commerce", "slot": "number", "length": "court"}
+{"carrier": "Le sac coûte ⟦N⟧ francs aujourd'hui.", "domain": "commerce", "slot": "number", "length": "court"}
+{"carrier": "Prends ⟦N⟧ boîtes pour finir l'argent.", "domain": "commerce", "slot": "number", "length": "court"}
+{"carrier": "Ma sœur, le prix du sac de gari a augmenté de ⟦N⟧ francs aujourd'hui.", "domain": "commerce", "slot": "number", "length": "moyen"}
+{"carrier": "Je vais te donner ⟦N⟧ tas de piments pour compléter ta marchandise, mon fils.", "domain": "commerce", "slot": "number", "length": "moyen"}
+{"carrier": "Il reste seulement ⟦N⟧ cartons de savon dans le magasin pour finir la semaine.", "domain": "commerce", "slot": "number", "length": "moyen"}
+{"carrier": "S'il vous plaît, pesez-moi ⟦N⟧ kilos de riz parfumé pour ma petite famille.", "domain": "commerce", "slot": "number", "length": "moyen"}
+{"carrier": "Écoute, je cherche ⟦N⟧ pièces de monnaie pour te rendre ton reliquat maintenant.", "domain": "commerce", "slot": "number", "length": "moyen"}
+{"carrier": "Le grossiste est passé prendre ⟦N⟧ paniers de tomates fraîches directement au champ.", "domain": "commerce", "slot": "number", "length": "moyen"}
+{"carrier": "J'ai vendu ⟦N⟧ cageots de tomates ce matin. Les affaires ont vraiment bien marché aujourd'hui.", "domain": "commerce", "slot": "number", "length": "long"}
+{"carrier": "Les clients ont déjà fini le stock de savon. Il ne me reste que ⟦N⟧ cartons dans le magasin.", "domain": "commerce", "slot": "number", "length": "long"}
+{"carrier": "Tu m'as donné ce billet de ⟦N⟧ francs alors que ma caisse est vide. Attends que je cherche la monnaie chez le voisin.", "domain": "commerce", "slot": "number", "length": "long"}
+{"carrier": "Tes piments sont vraiment trop petits. Donne-moi le tas de ⟦N⟧ pour ce prix-là.", "domain": "commerce", "slot": "number", "length": "long"}
+{"carrier": "Le camion est déjà chargé avec ⟦N⟧ sacs de maïs. On peut maintenant partir pour le marché d'Azovè.", "domain": "commerce", "slot": "number", "length": "long"}
+{"carrier": "Toi tu es ma cliente fidèle, je vais t'ajouter le petit bonus. Si tu prends ce lot, je te donne ⟦N⟧ mouchoirs de tête.", "domain": "commerce", "slot": "number", "length": "long"}
+{"carrier": "C'est ⟦N⟧ francs le tas.", "domain": "marche", "slot": "number", "length": "court"}
+{"carrier": "Donne-moi ⟦N⟧ mesures de gari.", "domain": "marche", "slot": "number", "length": "court"}
+{"carrier": "Ajoute ⟦N⟧ piments pour moi.", "domain": "marche", "slot": "number", "length": "court"}
+{"carrier": "Le sac pèse ⟦N⟧ kilos.", "domain": "marche", "slot": "number", "length": "court"}
+{"carrier": "Vends-moi ⟦N⟧ bananes bien mûres.", "domain": "marche", "slot": "number", "length": "court"}
+{"carrier": "Il reste ⟦N⟧ ignames là-bas.", "domain": "marche", "slot": "number", "length": "court"}
+{"carrier": "Ma chérie, les tas de tomates là, c'est à ⟦N⟧ francs l'un.", "domain": "marche", "slot": "number", "length": "moyen"}
+{"carrier": "S'il te plaît, maman, aide-moi à mettre ⟦N⟧ mesures de gari dans le sac.", "domain": "marche", "slot": "number", "length": "moyen"}
+{"carrier": "Le tas d'ignames-là est trop cher, laisse ça à ⟦N⟧ francs pour moi.", "domain": "marche", "slot": "number", "length": "moyen"}
+{"carrier": "On a déjà chargé ⟦N⟧ sacs de maïs dans le camion pour Dantokpa.", "domain": "marche", "slot": "number", "length": "moyen"}
+{"carrier": "Prends ⟦N⟧ piments de plus, c'est le cadeau pour ton achat d'aujourd'hui.", "domain": "marche", "slot": "number", "length": "moyen"}
+{"carrier": "Je n'ai plus assez d'huile, il me reste seulement ⟦N⟧ bouteilles au comptoir.", "domain": "marche", "slot": "number", "length": "moyen"}
+{"carrier": "Donne-moi ⟦N⟧ tas de piment rouge. Ma sauce doit être bien piquante aujourd'hui.", "domain": "marche", "slot": "number", "length": "long"}
+{"carrier": "Le sac de maïs coûte ⟦N⟧ francs au marché. Les prix augmentent chaque jour en ville.", "domain": "marche", "slot": "number", "length": "long"}
+{"carrier": "J'ai déjà vendu ⟦N⟧ paniers de mangues ce matin. Les clients apprécient les fruits bien mûrs.", "domain": "marche", "slot": "number", "length": "long"}
+{"carrier": "Il me faut ⟦N⟧ bouteilles d'huile pour la cérémonie. Je passerai les chercher avant la tombée de la nuit.", "domain": "marche", "slot": "number", "length": "long"}
+{"carrier": "Les ⟦N⟧ ananas sont bien sucrés, je te le promets. Viens goûter la qualité de ma marchandise.", "domain": "marche", "slot": "number", "length": "long"}
+{"carrier": "On a chargé ⟦N⟧ sacs de gari dans le camion. Le chauffeur part pour Cotonou tout de suite.", "domain": "marche", "slot": "number", "length": "long"}
+{"carrier": "J'ai récolté ⟦N⟧ sacs aujourd'hui.", "domain": "agriculture", "slot": "number", "length": "court"}
+{"carrier": "L'igname coûte ⟦N⟧ francs là.", "domain": "agriculture", "slot": "number", "length": "court"}
+{"carrier": "Il possède ⟦N⟧ bœufs de trait.", "domain": "agriculture", "slot": "number", "length": "court"}
+{"carrier": "Mets ⟦N⟧ graines dans ce trou.", "domain": "agriculture", "slot": "number", "length": "court"}
+{"carrier": "Le champ fait ⟦N⟧ hectares environ.", "domain": "agriculture", "slot": "number", "length": "court"}
+{"carrier": "Vends-moi ⟦N⟧ mesures de maïs.", "domain": "agriculture", "slot": "number", "length": "court"}
+{"carrier": "J'ai acheté ⟦N⟧ sacs de maïs au marché ce matin.", "domain": "agriculture", "slot": "number", "length": "moyen"}
+{"carrier": "On doit encore préparer ⟦N⟧ buttes d'igname avant la fin du jour.", "domain": "agriculture", "slot": "number", "length": "moyen"}
+{"carrier": "Le voisin m'a proposé ⟦N⟧ poulets pour la fête de la Tabaski.", "domain": "agriculture", "slot": "number", "length": "moyen"}
+{"carrier": "Il faut au moins ⟦N⟧ ouvriers pour finir de récolter ce grand champ.", "domain": "agriculture", "slot": "number", "length": "moyen"}
+{"carrier": "La pluie a gâté ⟦N⟧ hectares de coton dans le village d'à côté.", "domain": "agriculture", "slot": "number", "length": "moyen"}
+{"carrier": "Cette année, le prix des semences de soja a monté de ⟦N⟧ francs.", "domain": "agriculture", "slot": "number", "length": "moyen"}
+{"carrier": "La récolte a été très bonne cette année. On a réussi à remplir ⟦N⟧ sacs de maïs ce matin.", "domain": "agriculture", "slot": "number", "length": "long"}
+{"carrier": "Je suis allé au marché pour vendre ma production. Le tas de ⟦N⟧ ignames coûte vraiment cher maintenant.", "domain": "agriculture", "slot": "number", "length": "long"}
+{"carrier": "Ma poule a fini de couver ses œufs hier. Il y a ⟦N⟧ petits poussins qui la suivent partout dans la cour.", "domain": "agriculture", "slot": "number", "length": "long"}
+{"carrier": "Il faut vite semer avant que la grande pluie ne s'arrête. J'ai acheté ⟦N⟧ sacs de semences à la coopérative du village.", "domain": "agriculture", "slot": "number", "length": "long"}
+{"carrier": "Les manœuvres sont déjà arrivés au champ pour le sarclage. Je dois leur payer ⟦N⟧ francs pour le travail d'aujourd'hui.", "domain": "agriculture", "slot": "number", "length": "long"}
+{"carrier": "Mon oncle veut agrandir son élevage de porcs. Il a commandé ⟦N⟧ bêtes pour remplir son nouvel enclos.", "domain": "agriculture", "slot": "number", "length": "long"}
+{"carrier": "C'est ⟦N⟧ francs le tas.", "domain": "argent", "slot": "number", "length": "court"}
+{"carrier": "Donne-moi la monnaie de ⟦N⟧.", "domain": "argent", "slot": "number", "length": "court"}
+{"carrier": "Garde ⟦N⟧ pour le zémidjan.", "domain": "argent", "slot": "number", "length": "court"}
+{"carrier": "Mets ⟦N⟧ dans ma tontine.", "domain": "argent", "slot": "number", "length": "court"}
+{"carrier": "Le maïs est à ⟦N⟧.", "domain": "argent", "slot": "number", "length": "court"}
+{"carrier": "Je te dois ⟦N⟧ francs.", "domain": "argent", "slot": "number", "length": "court"}
+{"carrier": "Mama, je te laisse le kilo de piment à ⟦N⟧ francs CFA.", "domain": "argent", "slot": "number", "length": "moyen"}
+{"carrier": "Attends un peu, je cherche la monnaie de ⟦N⟧ francs pour te rendre.", "domain": "argent", "slot": "number", "length": "moyen"}
+{"carrier": "C'est vrai que je te dois ⟦N⟧ francs, je vais payer demain.", "domain": "argent", "slot": "number", "length": "moyen"}
+{"carrier": "Chaque fin de mois, je mets ⟦N⟧ francs de côté pour la tontine.", "domain": "argent", "slot": "number", "length": "moyen"}
+{"carrier": "Le manœuvre demande ⟦N⟧ francs pour désherber tout le champ de maïs.", "domain": "argent", "slot": "number", "length": "moyen"}
+{"carrier": "Le zémidjan m'a pris ⟦N⟧ francs pour m'amener jusqu'au grand carrefour.", "domain": "argent", "slot": "number", "length": "moyen"}
+{"carrier": "Le prix du pain a encore grimpé à ⟦N⟧ francs. La vie devient vraiment chère au pays.", "domain": "argent", "slot": "number", "length": "long"}
+{"carrier": "Zém, tu m'emmènes à Dantokpa ? Je n'ai que ⟦N⟧ francs sur moi.", "domain": "argent", "slot": "number", "length": "long"}
+{"carrier": "Ma sœur, diminue un peu le prix du piment. Je te prends le tout pour ⟦N⟧ francs.", "domain": "argent", "slot": "number", "length": "long"}
+{"carrier": "J'ai déposé ⟦N⟧ francs à la tontine ce matin. Il faut préparer la rentrée des enfants.", "domain": "argent", "slot": "number", "length": "long"}
+{"carrier": "Pardon, cherche-moi la monnaie de ce billet. Je dois payer ⟦N⟧ francs à la vendeuse de talé-talé.", "domain": "argent", "slot": "number", "length": "long"}
+{"carrier": "La récolte de soja a bien donné cette année. J'ai pu économiser ⟦N⟧ francs pour acheter un nouveau moteur.", "domain": "argent", "slot": "number", "length": "long"}
+{"carrier": "Tu as déjà fêté tes ⟦N⟧ ans ?", "domain": "age", "slot": "number", "length": "court"}
+{"carrier": "Le petit a déjà ⟦N⟧ ans.", "domain": "age", "slot": "number", "length": "court"}
+{"carrier": "Mon papa a ⟦N⟧ ans aujourd'hui.", "domain": "age", "slot": "number", "length": "court"}
+{"carrier": "Il vend ici depuis ⟦N⟧ ans.", "domain": "age", "slot": "number", "length": "court"}
+{"carrier": "C'est pour un enfant de ⟦N⟧ ans.", "domain": "age", "slot": "number", "length": "court"}
+{"carrier": "Elle a seulement ⟦N⟧ ans, non ?", "domain": "age", "slot": "number", "length": "court"}
+{"carrier": "Ma fille a déjà ⟦N⟧ ans et elle m'aide déjà beaucoup au marché.", "domain": "age", "slot": "number", "length": "moyen"}
+{"carrier": "Ça fait au moins ⟦N⟧ ans que je cultive le maïs sur ce champ.", "domain": "age", "slot": "number", "length": "moyen"}
+{"carrier": "On va fêter les ⟦N⟧ ans du petit dimanche prochain après la messe.", "domain": "age", "slot": "number", "length": "moyen"}
+{"carrier": "L'enfant là a seulement ⟦N⟧ ans mais il connaît déjà bien les calculs.", "domain": "age", "slot": "number", "length": "moyen"}
+{"carrier": "À ⟦N⟧ ans, le vieux continue de se rendre au champ chaque matin.", "domain": "age", "slot": "number", "length": "moyen"}
+{"carrier": "Je vends dans cette boutique depuis ⟦N⟧ ans et tout le monde me connaît.", "domain": "age", "slot": "number", "length": "moyen"}
+{"carrier": "Mon fils a maintenant ⟦N⟧ ans. Il m'aide déjà à porter les paniers au marché de Dantokpa.", "domain": "age", "slot": "number", "length": "long"}
+{"carrier": "J'ai quitté le village à l'âge de ⟦N⟧ ans. Depuis ce temps, je vends du tissu ici.", "domain": "age", "slot": "number", "length": "long"}
+{"carrier": "Le grand-père a fêté ses ⟦N⟧ ans la semaine passée. Toute la famille était réunie pour manger le riz au gras.", "domain": "age", "slot": "number", "length": "long"}
+{"carrier": "Sa petite sœur a ⟦N⟧ ans de moins que lui. Ils vont ensemble à l'école tous les matins.", "domain": "age", "slot": "number", "length": "long"}
+{"carrier": "Il faut avoir ⟦N⟧ ans pour voter. C'est ce que les agents de la mairie m'ont expliqué.", "domain": "age", "slot": "number", "length": "long"}
+{"carrier": "Mon manguier a donné des fruits après ⟦N⟧ ans. Maintenant, l'ombre couvre toute la cour de la maison.", "domain": "age", "slot": "number", "length": "long"}
+{"carrier": "Mets-moi à Dantokpa pour ⟦N⟧.", "domain": "transport", "slot": "number", "length": "court"}
+{"carrier": "On est déjà ⟦N⟧ en cabine.", "domain": "transport", "slot": "number", "length": "court"}
+{"carrier": "Le champ est à ⟦N⟧ kilomètres.", "domain": "transport", "slot": "number", "length": "court"}
+{"carrier": "Prends ⟦N⟧ zems pour nous.", "domain": "transport", "slot": "number", "length": "court"}
+{"carrier": "Il reste ⟦N⟧ places derrière.", "domain": "transport", "slot": "number", "length": "court"}
+{"carrier": "Zém je donne ⟦N⟧ francs seulement.", "domain": "transport", "slot": "number", "length": "court"}
+{"carrier": "Zémidjan, amène-moi au grand marché pour ⟦N⟧ francs, c'est mon dernier prix.", "domain": "transport", "slot": "number", "length": "moyen"}
+{"carrier": "On est déjà ⟦N⟧ passagers dans le taxi, chauffeur, il faut démarrer maintenant.", "domain": "transport", "slot": "number", "length": "moyen"}
+{"carrier": "Pour aller au champ de coton, il faut marcher pendant ⟦N⟧ kilomètres.", "domain": "transport", "slot": "number", "length": "moyen"}
+{"carrier": "Il faut payer ⟦N⟧ francs au conducteur pour charger tous ces paniers.", "domain": "transport", "slot": "number", "length": "moyen"}
+{"carrier": "Le bus pour Parakou va partir dans exactement ⟦N⟧ minutes, dépêche-toi.", "domain": "transport", "slot": "number", "length": "moyen"}
+{"carrier": "J'ai attendu le taxi-brousse pendant ⟦N⟧ heures avant de trouver une place.", "domain": "transport", "slot": "number", "length": "moyen"}
+{"carrier": "Kékéno, amène-moi vite au grand marché de Dantokpa. Je te paye ⟦N⟧ francs car je suis vraiment pressé.", "domain": "transport", "slot": "number", "length": "long"}
+{"carrier": "On est déjà beaucoup trop serrés dans ce taxi brousse. Le chauffeur veut encore faire monter ⟦N⟧ passagers sur la banquette.", "domain": "transport", "slot": "number", "length": "long"}
+{"carrier": "La route vers Porto-Novo est vraiment chargée ce matin. On va mettre ⟦N⟧ minutes pour traverser le pont avec ces bouchons.", "domain": "transport", "slot": "number", "length": "long"}
+{"carrier": "Ma moto est tombée en panne juste avant le carrefour. J'ai dû marcher pendant ⟦N⟧ kilomètres pour trouver du carburant.", "domain": "transport", "slot": "number", "length": "long"}
+{"carrier": "Le chargement de ce camion de coton est vraiment impressionnant. Il y a au moins ⟦N⟧ apprentis assis tout en haut des sacs.", "domain": "transport", "slot": "number", "length": "long"}
+{"carrier": "Le prix du transport a encore augmenté à cause de la fête. Le chauffeur demande ⟦N⟧ billets pour aller jusqu'à Bohicon.", "domain": "transport", "slot": "number", "length": "long"}
+{"carrier": "J'achète ⟦N⟧ bics pour l'école.", "domain": "ecole", "slot": "number", "length": "court"}
+{"carrier": "On est ⟦N⟧ par banc.", "domain": "ecole", "slot": "number", "length": "court"}
+{"carrier": "Le maître demande ⟦N⟧ cahiers.", "domain": "ecole", "slot": "number", "length": "court"}
+{"carrier": "Mon enfant a eu ⟦N⟧.", "domain": "ecole", "slot": "number", "length": "court"}
+{"carrier": "Paie ⟦N⟧ francs pour l'examen.", "domain": "ecole", "slot": "number", "length": "court"}
+{"carrier": "Il y a ⟦N⟧ élèves absents.", "domain": "ecole", "slot": "number", "length": "court"}
+{"carrier": "L'effectif est vraiment trop élevé, on est déjà ⟦N⟧ dans cette petite classe.", "domain": "ecole", "slot": "number", "length": "moyen"}
+{"carrier": "J'ai dû acheter ⟦N⟧ nouveaux cahiers pour la rentrée scolaire de mes enfants.", "domain": "ecole", "slot": "number", "length": "moyen"}
+{"carrier": "Mon petit a eu ⟦N⟧ de moyenne au dernier trimestre à l'école primaire.", "domain": "ecole", "slot": "number", "length": "moyen"}
+{"carrier": "Les enfants doivent marcher pendant ⟦N⟧ kilomètres pour aller au collège du village.", "domain": "ecole", "slot": "number", "length": "moyen"}
+{"carrier": "Il faut payer ⟦N⟧ sacs de maïs pour régler la cantine des écoliers.", "domain": "ecole", "slot": "number", "length": "moyen"}
+{"carrier": "On a acheté ⟦N⟧ nouvelles tenues kaki pour les garçons de la maison.", "domain": "ecole", "slot": "number", "length": "moyen"}
+{"carrier": "Mes enfants sont nombreux à l'école cette année. J'ai dû acheter ⟦N⟧ cahiers pour la rentrée.", "domain": "ecole", "slot": "number", "length": "long"}
+{"carrier": "Le maître dit que la classe est vraiment trop remplie. Ils sont ⟦N⟧ élèves à se partager les quelques bancs.", "domain": "ecole", "slot": "number", "length": "long"}
+{"carrier": "Mon fils a bien travaillé pour ce dernier devoir. Il a ramené ⟦N⟧ comme note en calcul.", "domain": "ecole", "slot": "number", "length": "long"}
+{"carrier": "L'école du village est vraiment loin de notre champ. Les petits font ⟦N⟧ kilomètres de marche chaque jour.", "domain": "ecole", "slot": "number", "length": "long"}
+{"carrier": "Les frais de scolarité pèsent sur nous les cultivateurs. On me demande ⟦N⟧ francs pour inscrire mon fils.", "domain": "ecole", "slot": "number", "length": "long"}
+{"carrier": "Il n'y a pas assez de place pour tout le monde dans la salle. On les installe à ⟦N⟧ par table-banc pour copier les leçons.", "domain": "ecole", "slot": "number", "length": "long"}
+{"carrier": "Donne-moi ⟦N⟧ tas de gari.", "domain": "cuisine", "slot": "number", "length": "court"}
+{"carrier": "C'est ⟦N⟧ francs pour l'igname.", "domain": "cuisine", "slot": "number", "length": "court"}
+{"carrier": "Mets ⟦N⟧ verres de farine.", "domain": "cuisine", "slot": "number", "length": "court"}
+{"carrier": "Vends-moi ⟦N⟧ kilos de sel.", "domain": "cuisine", "slot": "number", "length": "court"}
+{"carrier": "Il faut ⟦N⟧ litres d'huile.", "domain": "cuisine", "slot": "number", "length": "court"}
+{"carrier": "Prends ⟦N⟧ gros poissons frais.", "domain": "cuisine", "slot": "number", "length": "court"}
+{"carrier": "Maman, il faut acheter ⟦N⟧ sacs de charbon pour la cuisine de demain.", "domain": "cuisine", "slot": "number", "length": "moyen"}
+{"carrier": "Mets seulement ⟦N⟧ petits piments rouges dans la sauce pour ne pas piquer.", "domain": "cuisine", "slot": "number", "length": "moyen"}
+{"carrier": "Le tas de tomates là-bas coûte exactement ⟦N⟧ francs au marché de Dantokpa.", "domain": "cuisine", "slot": "number", "length": "moyen"}
+{"carrier": "Sers-moi ⟦N⟧ mesures de gari bien sec pour préparer le eba de midi.", "domain": "cuisine", "slot": "number", "length": "moyen"}
+{"carrier": "Il faut laisser bouillir les morceaux d'igname pendant ⟦N⟧ minutes sur le feu.", "domain": "cuisine", "slot": "number", "length": "moyen"}
+{"carrier": "On a besoin de ⟦N⟧ gros poissons frais pour la fête de ce soir.", "domain": "cuisine", "slot": "number", "length": "moyen"}
+{"carrier": "Le panier de tomates est à ⟦N⟧ francs aujourd'hui. C'est plus cher que la semaine passée au marché de Dantokpa.", "domain": "cuisine", "slot": "number", "length": "long"}
+{"carrier": "Ajoute ⟦N⟧ bols de farine de maïs pour que la pâte soit bien consistante. Il faut bien remuer l'amiwo sur le feu.", "domain": "cuisine", "slot": "number", "length": "long"}
+{"carrier": "Je vais prendre ⟦N⟧ tas de piments rouges pour faire ma sauce graine. J'espère que ton prix est cadeau aujourd'hui maman.", "domain": "cuisine", "slot": "number", "length": "long"}
+{"carrier": "Le sac de riz de ⟦N⟧ kilos est fini depuis hier soir. On doit aller en acheter un autre à la boutique du coin.", "domain": "cuisine", "slot": "number", "length": "long"}
+{"carrier": "Prépare ⟦N⟧ poissons braisés pour les clients qui arrivent tout de suite. Ils ont dit qu'ils ont vraiment faim.", "domain": "cuisine", "slot": "number", "length": "long"}
+{"carrier": "Mets-moi pour ⟦N⟧ francs de sodabi dans cette bouteille. C'est pour les vieux qui discutent sous l'apatam.", "domain": "cuisine", "slot": "number", "length": "long"}

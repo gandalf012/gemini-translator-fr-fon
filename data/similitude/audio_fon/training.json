@@ -1,0 +1,2222 @@
+[
+    {
+        "file_path": "training/ch_k/1.wav",
+        "text": "vɔ̌ donu vɔ̌"
+    },
+    {
+        "file_path": "training/ch_k/10.wav",
+        "text": "afɛnɛ donu tɛ́nnɛ"
+    },
+    {
+        "file_path": "training/ch_k/11.wav",
+        "text": "wǒ-ɖokpó  donu wǒ"
+    },
+    {
+        "file_path": "training/ch_k/12.wav",
+        "text": "wěwe  donu wǎtɔn"
+    },
+    {
+        "file_path": "training/ch_k/14.wav",
+        "text": "ko donu ko -nukún- ɖokpó"
+    },
+    {
+        "file_path": "training/ch_k/15.wav",
+        "text": "koatɔ́n donu gban"
+    },
+    {
+        "file_path": "training/ch_k/17.wav",
+        "text": "afatɔ́n donu afayizɛ́n"
+    },
+    {
+        "file_path": "training/ch_k/18.wav",
+        "text": "afɔtɛ́nwe donu afɔtántɔn"
+    },
+    {
+        "file_path": "training/ch_k/19.wav",
+        "text": "afɔtɛ́nnɛ donu afɔwó"
+    },
+    {
+        "file_path": "training/ch_k/2.wav",
+        "text": "kanɖé donu ɖokpó"
+    },
+    {
+        "file_path": "training/ch_k/20.wav",
+        "text": "děgba ɖokpó  donu adɔ̌kpo ɖokpó"
+    },
+    {
+        "file_path": "training/ch_k/21.wav",
+        "text": "lǐvi kanwe ko   donu lǐva wǒ"
+    },
+    {
+        "file_path": "training/ch_k/22.wav",
+        "text": "vɔ̌ ɖè vɔ̌ sín mɛ"
+    },
+    {
+        "file_path": "training/ch_k/23.wav",
+        "text": "kanɖé ɖè ɖokpó  sín mɛ"
+    },
+    {
+        "file_path": "training/ch_k/24.wav",
+        "text": "kanwe ɖè we  sín mɛ"
+    },
+    {
+        "file_path": "training/ch_k/25.wav",
+        "text": "kanwe ko ɖè atɔn  sín mɛ"
+    },
+    {
+        "file_path": "training/ch_k/26.wav",
+        "text": "kantɔn ɖè ɛnɛ  sín mɛ"
+    },
+    {
+        "file_path": "training/ch_k/27.wav",
+        "text": "kɛnnɛ ɖè atɔ́ɔ́n  sín mɛ"
+    },
+    {
+        "file_path": "training/ch_k/28.wav",
+        "text": "afɔɖé ɖè ayizɛ́n  sín mɛ"
+    },
+    {
+        "file_path": "training/ch_k/29.wav",
+        "text": "afɔwe ɖè tɛ́nwe  sín mɛ"
+    },
+    {
+        "file_path": "training/ch_k/3.wav",
+        "text": "kanwe donu we"
+    },
+    {
+        "file_path": "training/ch_k/30.wav",
+        "text": "nǔwɔntɔn ɖè tántɔn  sín mɛ"
+    },
+    {
+        "file_path": "training/ch_k/4.wav",
+        "text": "kanwe ko donu atɔn"
+    },
+    {
+        "file_path": "training/ch_k/5.wav",
+        "text": "kantɔn donu ɛnɛ"
+    },
+    {
+        "file_path": "training/ch_k/7.wav",
+        "text": "afɔɖé donu ayizɛ́n"
+    },
+    {
+        "file_path": "training/ch_k/8.wav",
+        "text": "afɔwe donu tɛ́nwe"
+    },
+    {
+        "file_path": "training/ch_k/9.wav",
+        "text": "nǔwɔntɔn donu tántɔn"
+    },
+    {
+        "file_path": "training/f_martin/1.wav",
+        "text": "vɔ̌ donu vɔ̌"
+    },
+    {
+        "file_path": "training/f_martin/10.wav",
+        "text": "afɛnɛ donu tɛ́nnɛ"
+    },
+    {
+        "file_path": "training/f_martin/11.wav",
+        "text": "wǒ-ɖokpó  donu wǒ"
+    },
+    {
+        "file_path": "training/f_martin/12.wav",
+        "text": "wěwe  donu wǎtɔn"
+    },
+    {
+        "file_path": "training/f_martin/13.wav",
+        "text": "wɛnɛ  donu afɔtɔn"
+    },
+    {
+        "file_path": "training/f_martin/14.wav",
+        "text": "ko donu ko -nukún- ɖokpó"
+    },
+    {
+        "file_path": "training/f_martin/15.wav",
+        "text": "koatɔ́n donu gban"
+    },
+    {
+        "file_path": "training/f_martin/16.wav",
+        "text": "gbantɔ́n donu gban"
+    },
+    {
+        "file_path": "training/f_martin/17.wav",
+        "text": "afatɔ́n donu afayizɛ́n"
+    },
+    {
+        "file_path": "training/f_martin/18.wav",
+        "text": "afɔtɛ́nwe donu afɔtántɔn"
+    },
+    {
+        "file_path": "training/f_martin/19.wav",
+        "text": "afɔtɛ́nnɛ donu afɔwó"
+    },
+    {
+        "file_path": "training/f_martin/2.wav",
+        "text": "kanɖé donu ɖokpó"
+    },
+    {
+        "file_path": "training/f_martin/20.wav",
+        "text": "děgba ɖokpó  donu adɔ̌kpo ɖokpó"
+    },
+    {
+        "file_path": "training/f_martin/21.wav",
+        "text": "lǐvi kanwe ko   donu lǐva wǒ"
+    },
+    {
+        "file_path": "training/f_martin/22.wav",
+        "text": "vɔ̌ ɖè vɔ̌ sín mɛ"
+    },
+    {
+        "file_path": "training/f_martin/23.wav",
+        "text": "kanɖé ɖè ɖokpó  sín mɛ"
+    },
+    {
+        "file_path": "training/f_martin/24.wav",
+        "text": "kanwe ɖè we  sín mɛ"
+    },
+    {
+        "file_path": "training/f_martin/25.wav",
+        "text": "kanwe ko ɖè atɔn  sín mɛ"
+    },
+    {
+        "file_path": "training/f_martin/26.wav",
+        "text": "kantɔn ɖè ɛnɛ  sín mɛ"
+    },
+    {
+        "file_path": "training/f_martin/27.wav",
+        "text": "kɛnnɛ ɖè atɔ́ɔ́n  sín mɛ"
+    },
+    {
+        "file_path": "training/f_martin/28.wav",
+        "text": "afɔɖé ɖè ayizɛ́n  sín mɛ"
+    },
+    {
+        "file_path": "training/f_martin/29.wav",
+        "text": "afɔwe ɖè tɛ́nwe  sín mɛ"
+    },
+    {
+        "file_path": "training/f_martin/3.wav",
+        "text": "kanwe donu we"
+    },
+    {
+        "file_path": "training/f_martin/30.wav",
+        "text": "nǔwɔntɔn ɖè tántɔn  sín mɛ"
+    },
+    {
+        "file_path": "training/f_martin/31.wav",
+        "text": "afɛnɛ ɖè tɛ́nnɛ  sín mɛ"
+    },
+    {
+        "file_path": "training/f_martin/32.wav",
+        "text": "wǒ-ɖokpó  ɖè wǒ  sín mɛ"
+    },
+    {
+        "file_path": "training/f_martin/33.wav",
+        "text": "wěwe  ɖè wǎtɔn  sín mɛ"
+    },
+    {
+        "file_path": "training/f_martin/34.wav",
+        "text": "wɛnɛ  ɖè afɔtɔn  sín mɛ"
+    },
+    {
+        "file_path": "training/f_martin/35.wav",
+        "text": "ko ɖè ko -nukún- ɖokpó sín mɛ"
+    },
+    {
+        "file_path": "training/f_martin/36.wav",
+        "text": "koatɔ́n ɖè gban sín mɛ"
+    },
+    {
+        "file_path": "training/f_martin/37.wav",
+        "text": "gbantɔ́n ɖè gban sín mɛ"
+    },
+    {
+        "file_path": "training/f_martin/38.wav",
+        "text": "afatɔ́n ɖè afayizɛ́n sín mɛ"
+    },
+    {
+        "file_path": "training/f_martin/39.wav",
+        "text": "afɔtɛ́nwe ɖè afɔtántɔn  sín mɛ"
+    },
+    {
+        "file_path": "training/f_martin/40.wav",
+        "text": "afɔtɛ́nnɛ ɖè afɔwó sín mɛ"
+    },
+    {
+        "file_path": "training/f_martin/41.wav",
+        "text": "děgba ɖokpó  ɖè adɔ̌kpo ɖokpó  sín mɛ"
+    },
+    {
+        "file_path": "training/f_martin/42.wav",
+        "text": "lǐvi kanwe ko   ɖè lǐva wǒ    sín mɛ"
+    },
+    {
+        "file_path": "training/f_martin/43.wav",
+        "text": "vɔ̌ gɔ́ nú vɔ̌"
+    },
+    {
+        "file_path": "training/f_martin/44.wav",
+        "text": "kanɖé gɔ́ nú ɖokpó"
+    },
+    {
+        "file_path": "training/f_martin/45.wav",
+        "text": "kanwe gɔ́ nú we"
+    },
+    {
+        "file_path": "training/f_martin/46.wav",
+        "text": "kanwe ko gɔ́ nú atɔn"
+    },
+    {
+        "file_path": "training/f_martin/47.wav",
+        "text": "kantɔn gɔ́ nú ɛnɛ"
+    },
+    {
+        "file_path": "training/f_martin/48.wav",
+        "text": "kɛnnɛ gɔ́ nú atɔ́ɔ́n"
+    },
+    {
+        "file_path": "training/f_martin/49.wav",
+        "text": "afɔɖé gɔ́ nú ayizɛ́n"
+    },
+    {
+        "file_path": "training/f_martin/50.wav",
+        "text": "afɔwe gɔ́ nú tɛ́nwe"
+    },
+    {
+        "file_path": "training/f_martin/51.wav",
+        "text": "nǔwɔntɔn gɔ́ nú tántɔn"
+    },
+    {
+        "file_path": "training/f_martin/52.wav",
+        "text": "afɛnɛ gɔ́ nú tɛ́nnɛ"
+    },
+    {
+        "file_path": "training/f_martin/53.wav",
+        "text": "wǒ-ɖokpó  gɔ́ nú wǒ"
+    },
+    {
+        "file_path": "training/f_martin/54.wav",
+        "text": "wěwe  gɔ́ nú wǎtɔn"
+    },
+    {
+        "file_path": "training/f_martin/55.wav",
+        "text": "wɛnɛ  gɔ́ nú afɔtɔn"
+    },
+    {
+        "file_path": "training/f_martin/56.wav",
+        "text": "ko gɔ́ nú ko -nukún- ɖokpó"
+    },
+    {
+        "file_path": "training/f_martin/57.wav",
+        "text": "koatɔ́n gɔ́ nú gban"
+    },
+    {
+        "file_path": "training/f_martin/58.wav",
+        "text": "gbantɔ́n gɔ́ nú gban"
+    },
+    {
+        "file_path": "training/f_martin/59.wav",
+        "text": "afatɔ́n gɔ́ nú afayizɛ́n"
+    },
+    {
+        "file_path": "training/f_martin/6.wav",
+        "text": "kɛnnɛ donu atɔ́ɔ́n"
+    },
+    {
+        "file_path": "training/f_martin/60.wav",
+        "text": "afɔtɛ́nwe gɔ́ nú afɔtántɔn"
+    },
+    {
+        "file_path": "training/f_martin/61.wav",
+        "text": "afɔtɛ́nnɛ gɔ́ nú afɔwó"
+    },
+    {
+        "file_path": "training/f_martin/62.wav",
+        "text": "děgba ɖokpó  gɔ́ nú adɔ̌kpo ɖokpó"
+    },
+    {
+        "file_path": "training/f_martin/63.wav",
+        "text": "lǐvi kanwe ko   gɔ́ nú lǐva wǒ"
+    },
+    {
+        "file_path": "training/f_martin/64.wav",
+        "text": "vɔ̌ vlɔ ɖó vɔ̌"
+    },
+    {
+        "file_path": "training/f_martin/66.wav",
+        "text": "kanwe vlɔ ɖó we"
+    },
+    {
+        "file_path": "training/f_martin/67.wav",
+        "text": "kanwe ko vlɔ ɖó atɔn"
+    },
+    {
+        "file_path": "training/f_martin/68.wav",
+        "text": "kantɔn vlɔ ɖó ɛnɛ"
+    },
+    {
+        "file_path": "training/f_martin/69.wav",
+        "text": "kɛnnɛ vlɔ ɖó atɔ́ɔ́n"
+    },
+    {
+        "file_path": "training/f_martin/7.wav",
+        "text": "afɔɖé donu ayizɛ́n"
+    },
+    {
+        "file_path": "training/f_martin/70.wav",
+        "text": "afɔɖé vlɔ ɖó ayizɛ́n"
+    },
+    {
+        "file_path": "training/f_martin/71.wav",
+        "text": "afɔwe vlɔ ɖó tɛ́nwe"
+    },
+    {
+        "file_path": "training/f_martin/72.wav",
+        "text": "nǔwɔntɔn vlɔ ɖó tántɔn"
+    },
+    {
+        "file_path": "training/f_martin/73.wav",
+        "text": "afɛnɛ vlɔ ɖó tɛ́nnɛ"
+    },
+    {
+        "file_path": "training/f_martin/74.wav",
+        "text": "wǒ-ɖokpó  vlɔ ɖó wǒ"
+    },
+    {
+        "file_path": "training/f_martin/75.wav",
+        "text": "wěwe  vlɔ ɖó wǎtɔn"
+    },
+    {
+        "file_path": "training/f_martin/76.wav",
+        "text": "wɛnɛ  vlɔ ɖó afɔtɔn"
+    },
+    {
+        "file_path": "training/f_martin/77.wav",
+        "text": "ko vlɔ ɖó ko -nukún- ɖokpó"
+    },
+    {
+        "file_path": "training/f_martin/78.wav",
+        "text": "koatɔ́n vlɔ ɖó gban"
+    },
+    {
+        "file_path": "training/f_martin/78o.wav",
+        "text": "koatɔ́n vlɔ ɖó gban"
+    },
+    {
+        "file_path": "training/f_martin/79.wav",
+        "text": "gbantɔ́n vlɔ ɖó gban"
+    },
+    {
+        "file_path": "training/f_martin/8.wav",
+        "text": "afɔwe donu tɛ́nwe"
+    },
+    {
+        "file_path": "training/f_martin/80.wav",
+        "text": "afatɔ́n vlɔ ɖó afayizɛ́n"
+    },
+    {
+        "file_path": "training/f_martin/81.wav",
+        "text": "afɔtɛ́nwe vlɔ ɖó afɔtántɔn"
+    },
+    {
+        "file_path": "training/f_martin/82.wav",
+        "text": "afɔtɛ́nnɛ vlɔ ɖó afɔwó"
+    },
+    {
+        "file_path": "training/f_martin/83.wav",
+        "text": "děgba ɖokpó  vlɔ ɖó adɔ̌kpo ɖokpó"
+    },
+    {
+        "file_path": "training/f_martin/84.wav",
+        "text": "lǐvi kanwe ko   vlɔ ɖó lǐva wǒ"
+    },
+    {
+        "file_path": "training/f_martin/9.wav",
+        "text": "nǔwɔntɔn donu tántɔn"
+    },
+    {
+        "file_path": "training/kevin/1.wav",
+        "text": "vɔ̌ donu vɔ̌"
+    },
+    {
+        "file_path": "training/kevin/10.wav",
+        "text": "afɛnɛ donu tɛ́nnɛ"
+    },
+    {
+        "file_path": "training/kevin/11.wav",
+        "text": "wǒ-ɖokpó  donu wǒ"
+    },
+    {
+        "file_path": "training/kevin/12.wav",
+        "text": "wěwe  donu wǎtɔn"
+    },
+    {
+        "file_path": "training/kevin/13.wav",
+        "text": "wɛnɛ  donu afɔtɔn"
+    },
+    {
+        "file_path": "training/kevin/14.wav",
+        "text": "ko donu ko -nukún- ɖokpó"
+    },
+    {
+        "file_path": "training/kevin/15.wav",
+        "text": "koatɔ́n donu gban"
+    },
+    {
+        "file_path": "training/kevin/16.wav",
+        "text": "gbantɔ́n donu gban"
+    },
+    {
+        "file_path": "training/kevin/17.wav",
+        "text": "afatɔ́n donu afayizɛ́n"
+    },
+    {
+        "file_path": "training/kevin/18.wav",
+        "text": "afɔtɛ́nwe donu afɔtántɔn"
+    },
+    {
+        "file_path": "training/kevin/19.wav",
+        "text": "afɔtɛ́nnɛ donu afɔwó"
+    },
+    {
+        "file_path": "training/kevin/2.wav",
+        "text": "kanɖé donu ɖokpó"
+    },
+    {
+        "file_path": "training/kevin/20.wav",
+        "text": "děgba ɖokpó  donu adɔ̌kpo ɖokpó"
+    },
+    {
+        "file_path": "training/kevin/21.wav",
+        "text": "lǐvi kanwe ko   donu lǐva wǒ"
+    },
+    {
+        "file_path": "training/kevin/22.wav",
+        "text": "vɔ̌ ɖè vɔ̌ sín mɛ"
+    },
+    {
+        "file_path": "training/kevin/23.wav",
+        "text": "kanɖé ɖè ɖokpó  sín mɛ"
+    },
+    {
+        "file_path": "training/kevin/24.wav",
+        "text": "kanwe ɖè we  sín mɛ"
+    },
+    {
+        "file_path": "training/kevin/25.wav",
+        "text": "kanwe ko ɖè atɔn  sín mɛ"
+    },
+    {
+        "file_path": "training/kevin/26.wav",
+        "text": "kantɔn ɖè ɛnɛ  sín mɛ"
+    },
+    {
+        "file_path": "training/kevin/27.wav",
+        "text": "kɛnnɛ ɖè atɔ́ɔ́n  sín mɛ"
+    },
+    {
+        "file_path": "training/kevin/28.wav",
+        "text": "afɔɖé ɖè ayizɛ́n  sín mɛ"
+    },
+    {
+        "file_path": "training/kevin/29.wav",
+        "text": "afɔwe ɖè tɛ́nwe  sín mɛ"
+    },
+    {
+        "file_path": "training/kevin/3.wav",
+        "text": "kanwe donu we"
+    },
+    {
+        "file_path": "training/kevin/30.wav",
+        "text": "nǔwɔntɔn ɖè tántɔn  sín mɛ"
+    },
+    {
+        "file_path": "training/kevin/31.wav",
+        "text": "afɛnɛ ɖè tɛ́nnɛ  sín mɛ"
+    },
+    {
+        "file_path": "training/kevin/32.wav",
+        "text": "wǒ-ɖokpó  ɖè wǒ  sín mɛ"
+    },
+    {
+        "file_path": "training/kevin/33.wav",
+        "text": "wěwe  ɖè wǎtɔn  sín mɛ"
+    },
+    {
+        "file_path": "training/kevin/34.wav",
+        "text": "wɛnɛ  ɖè afɔtɔn  sín mɛ"
+    },
+    {
+        "file_path": "training/kevin/35.wav",
+        "text": "ko ɖè ko -nukún- ɖokpó sín mɛ"
+    },
+    {
+        "file_path": "training/kevin/36.wav",
+        "text": "koatɔ́n ɖè gban sín mɛ"
+    },
+    {
+        "file_path": "training/kevin/37.wav",
+        "text": "gbantɔ́n ɖè gban sín mɛ"
+    },
+    {
+        "file_path": "training/kevin/38.wav",
+        "text": "afatɔ́n ɖè afayizɛ́n sín mɛ"
+    },
+    {
+        "file_path": "training/kevin/39.wav",
+        "text": "afɔtɛ́nwe ɖè afɔtántɔn  sín mɛ"
+    },
+    {
+        "file_path": "training/kevin/4.wav",
+        "text": "kanwe ko donu atɔn"
+    },
+    {
+        "file_path": "training/kevin/40.wav",
+        "text": "afɔtɛ́nnɛ ɖè afɔwó sín mɛ"
+    },
+    {
+        "file_path": "training/kevin/41.wav",
+        "text": "děgba ɖokpó  ɖè adɔ̌kpo ɖokpó  sín mɛ"
+    },
+    {
+        "file_path": "training/kevin/42.wav",
+        "text": "lǐvi kanwe ko   ɖè lǐva wǒ    sín mɛ"
+    },
+    {
+        "file_path": "training/kevin/43.wav",
+        "text": "vɔ̌ gɔ́ nú vɔ̌"
+    },
+    {
+        "file_path": "training/kevin/44.wav",
+        "text": "kanɖé gɔ́ nú ɖokpó"
+    },
+    {
+        "file_path": "training/kevin/45.wav",
+        "text": "kanwe gɔ́ nú we"
+    },
+    {
+        "file_path": "training/kevin/46.wav",
+        "text": "kanwe ko gɔ́ nú atɔn"
+    },
+    {
+        "file_path": "training/kevin/47.wav",
+        "text": "kantɔn gɔ́ nú ɛnɛ"
+    },
+    {
+        "file_path": "training/kevin/48.wav",
+        "text": "kɛnnɛ gɔ́ nú atɔ́ɔ́n"
+    },
+    {
+        "file_path": "training/kevin/49.wav",
+        "text": "afɔɖé gɔ́ nú ayizɛ́n"
+    },
+    {
+        "file_path": "training/kevin/5.wav",
+        "text": "kantɔn donu ɛnɛ"
+    },
+    {
+        "file_path": "training/kevin/50.wav",
+        "text": "afɔwe gɔ́ nú tɛ́nwe"
+    },
+    {
+        "file_path": "training/kevin/51.wav",
+        "text": "nǔwɔntɔn gɔ́ nú tántɔn"
+    },
+    {
+        "file_path": "training/kevin/52.wav",
+        "text": "afɛnɛ gɔ́ nú tɛ́nnɛ"
+    },
+    {
+        "file_path": "training/kevin/53.wav",
+        "text": "wǒ-ɖokpó  gɔ́ nú wǒ"
+    },
+    {
+        "file_path": "training/kevin/54.wav",
+        "text": "wěwe  gɔ́ nú wǎtɔn"
+    },
+    {
+        "file_path": "training/kevin/55.wav",
+        "text": "wɛnɛ  gɔ́ nú afɔtɔn"
+    },
+    {
+        "file_path": "training/kevin/56.wav",
+        "text": "ko gɔ́ nú ko -nukún- ɖokpó"
+    },
+    {
+        "file_path": "training/kevin/57.wav",
+        "text": "koatɔ́n gɔ́ nú gban"
+    },
+    {
+        "file_path": "training/kevin/58.wav",
+        "text": "gbantɔ́n gɔ́ nú gban"
+    },
+    {
+        "file_path": "training/kevin/59.wav",
+        "text": "afatɔ́n gɔ́ nú afayizɛ́n"
+    },
+    {
+        "file_path": "training/kevin/6.wav",
+        "text": "kɛnnɛ donu atɔ́ɔ́n"
+    },
+    {
+        "file_path": "training/kevin/60.wav",
+        "text": "afɔtɛ́nwe gɔ́ nú afɔtántɔn"
+    },
+    {
+        "file_path": "training/kevin/61.wav",
+        "text": "afɔtɛ́nnɛ gɔ́ nú afɔwó"
+    },
+    {
+        "file_path": "training/kevin/62.wav",
+        "text": "děgba ɖokpó  gɔ́ nú adɔ̌kpo ɖokpó"
+    },
+    {
+        "file_path": "training/kevin/63.wav",
+        "text": "lǐvi kanwe ko   gɔ́ nú lǐva wǒ"
+    },
+    {
+        "file_path": "training/kevin/64.wav",
+        "text": "vɔ̌ vlɔ ɖó vɔ̌"
+    },
+    {
+        "file_path": "training/kevin/65.wav",
+        "text": "kanɖé vlɔ ɖó ɖokpó"
+    },
+    {
+        "file_path": "training/kevin/66.wav",
+        "text": "kanwe vlɔ ɖó we"
+    },
+    {
+        "file_path": "training/kevin/67.wav",
+        "text": "kanwe ko vlɔ ɖó atɔn"
+    },
+    {
+        "file_path": "training/kevin/68.wav",
+        "text": "kantɔn vlɔ ɖó ɛnɛ"
+    },
+    {
+        "file_path": "training/kevin/69.wav",
+        "text": "kɛnnɛ vlɔ ɖó atɔ́ɔ́n"
+    },
+    {
+        "file_path": "training/kevin/7.wav",
+        "text": "afɔɖé donu ayizɛ́n"
+    },
+    {
+        "file_path": "training/kevin/70.wav",
+        "text": "afɔɖé vlɔ ɖó ayizɛ́n"
+    },
+    {
+        "file_path": "training/kevin/71.wav",
+        "text": "afɔwe vlɔ ɖó tɛ́nwe"
+    },
+    {
+        "file_path": "training/kevin/72.wav",
+        "text": "nǔwɔntɔn vlɔ ɖó tántɔn"
+    },
+    {
+        "file_path": "training/kevin/73.wav",
+        "text": "afɛnɛ vlɔ ɖó tɛ́nnɛ"
+    },
+    {
+        "file_path": "training/kevin/74.wav",
+        "text": "wǒ-ɖokpó  vlɔ ɖó wǒ"
+    },
+    {
+        "file_path": "training/kevin/75.wav",
+        "text": "wěwe  vlɔ ɖó wǎtɔn"
+    },
+    {
+        "file_path": "training/kevin/76.wav",
+        "text": "wɛnɛ  vlɔ ɖó afɔtɔn"
+    },
+    {
+        "file_path": "training/kevin/77.wav",
+        "text": "ko vlɔ ɖó ko -nukún- ɖokpó"
+    },
+    {
+        "file_path": "training/kevin/78.wav",
+        "text": "koatɔ́n vlɔ ɖó gban"
+    },
+    {
+        "file_path": "training/kevin/79.wav",
+        "text": "gbantɔ́n vlɔ ɖó gban"
+    },
+    {
+        "file_path": "training/kevin/8.wav",
+        "text": "afɔwe donu tɛ́nwe"
+    },
+    {
+        "file_path": "training/kevin/80.wav",
+        "text": "afatɔ́n vlɔ ɖó afayizɛ́n"
+    },
+    {
+        "file_path": "training/kevin/81.wav",
+        "text": "afɔtɛ́nwe vlɔ ɖó afɔtántɔn"
+    },
+    {
+        "file_path": "training/kevin/82.wav",
+        "text": "afɔtɛ́nnɛ vlɔ ɖó afɔwó"
+    },
+    {
+        "file_path": "training/kevin/83.wav",
+        "text": "děgba ɖokpó  vlɔ ɖó adɔ̌kpo ɖokpó"
+    },
+    {
+        "file_path": "training/kevin/84.wav",
+        "text": "lǐvi kanwe ko   vlɔ ɖó lǐva wǒ"
+    },
+    {
+        "file_path": "training/kevin/9.wav",
+        "text": "nǔwɔntɔn donu tántɔn"
+    },
+    {
+        "file_path": "training/nefta_faith/1.wav",
+        "text": "vɔ̌ donu vɔ̌"
+    },
+    {
+        "file_path": "training/nefta_faith/10.wav",
+        "text": "afɛnɛ donu tɛ́nnɛ"
+    },
+    {
+        "file_path": "training/nefta_faith/11.wav",
+        "text": "wǒ-ɖokpó  donu wǒ"
+    },
+    {
+        "file_path": "training/nefta_faith/12.wav",
+        "text": "wěwe  donu wǎtɔn"
+    },
+    {
+        "file_path": "training/nefta_faith/13.wav",
+        "text": "wɛnɛ  donu afɔtɔn"
+    },
+    {
+        "file_path": "training/nefta_faith/14.wav",
+        "text": "ko donu ko -nukún- ɖokpó"
+    },
+    {
+        "file_path": "training/nefta_faith/15.wav",
+        "text": "koatɔ́n donu gban"
+    },
+    {
+        "file_path": "training/nefta_faith/16.wav",
+        "text": "gbantɔ́n donu gban"
+    },
+    {
+        "file_path": "training/nefta_faith/17.wav",
+        "text": "afatɔ́n donu afayizɛ́n"
+    },
+    {
+        "file_path": "training/nefta_faith/19.wav",
+        "text": "afɔtɛ́nnɛ donu afɔwó"
+    },
+    {
+        "file_path": "training/nefta_faith/2.wav",
+        "text": "kanɖé donu ɖokpó"
+    },
+    {
+        "file_path": "training/nefta_faith/20.wav",
+        "text": "děgba ɖokpó  donu adɔ̌kpo ɖokpó"
+    },
+    {
+        "file_path": "training/nefta_faith/21.wav",
+        "text": "lǐvi kanwe ko   donu lǐva wǒ"
+    },
+    {
+        "file_path": "training/nefta_faith/22.wav",
+        "text": "vɔ̌ ɖè vɔ̌ sín mɛ"
+    },
+    {
+        "file_path": "training/nefta_faith/23.wav",
+        "text": "kanɖé ɖè ɖokpó  sín mɛ"
+    },
+    {
+        "file_path": "training/nefta_faith/24.wav",
+        "text": "kanwe ɖè we  sín mɛ"
+    },
+    {
+        "file_path": "training/nefta_faith/25.wav",
+        "text": "kanwe ko ɖè atɔn  sín mɛ"
+    },
+    {
+        "file_path": "training/nefta_faith/26.wav",
+        "text": "kantɔn ɖè ɛnɛ  sín mɛ"
+    },
+    {
+        "file_path": "training/nefta_faith/27.wav",
+        "text": "kɛnnɛ ɖè atɔ́ɔ́n  sín mɛ"
+    },
+    {
+        "file_path": "training/nefta_faith/28.wav",
+        "text": "afɔɖé ɖè ayizɛ́n  sín mɛ"
+    },
+    {
+        "file_path": "training/nefta_faith/3.wav",
+        "text": "kanwe donu we"
+    },
+    {
+        "file_path": "training/nefta_faith/30.wav",
+        "text": "nǔwɔntɔn ɖè tántɔn  sín mɛ"
+    },
+    {
+        "file_path": "training/nefta_faith/31.wav",
+        "text": "afɛnɛ ɖè tɛ́nnɛ  sín mɛ"
+    },
+    {
+        "file_path": "training/nefta_faith/32.wav",
+        "text": "wǒ-ɖokpó  ɖè wǒ  sín mɛ"
+    },
+    {
+        "file_path": "training/nefta_faith/33.wav",
+        "text": "wěwe  ɖè wǎtɔn  sín mɛ"
+    },
+    {
+        "file_path": "training/nefta_faith/34.wav",
+        "text": "wɛnɛ  ɖè afɔtɔn  sín mɛ"
+    },
+    {
+        "file_path": "training/nefta_faith/35.wav",
+        "text": "ko ɖè ko -nukún- ɖokpó sín mɛ"
+    },
+    {
+        "file_path": "training/nefta_faith/36.wav",
+        "text": "koatɔ́n ɖè gban sín mɛ"
+    },
+    {
+        "file_path": "training/nefta_faith/37.wav",
+        "text": "gbantɔ́n ɖè gban sín mɛ"
+    },
+    {
+        "file_path": "training/nefta_faith/38.wav",
+        "text": "afatɔ́n ɖè afayizɛ́n sín mɛ"
+    },
+    {
+        "file_path": "training/nefta_faith/39.wav",
+        "text": "afɔtɛ́nwe ɖè afɔtántɔn  sín mɛ"
+    },
+    {
+        "file_path": "training/nefta_faith/4.wav",
+        "text": "kanwe ko donu atɔn"
+    },
+    {
+        "file_path": "training/nefta_faith/40.wav",
+        "text": "afɔtɛ́nnɛ ɖè afɔwó sín mɛ"
+    },
+    {
+        "file_path": "training/nefta_faith/41.wav",
+        "text": "děgba ɖokpó  ɖè adɔ̌kpo ɖokpó  sín mɛ"
+    },
+    {
+        "file_path": "training/nefta_faith/42.wav",
+        "text": "lǐvi kanwe ko   ɖè lǐva wǒ    sín mɛ"
+    },
+    {
+        "file_path": "training/nefta_faith/43.wav",
+        "text": "vɔ̌ gɔ́ nú vɔ̌"
+    },
+    {
+        "file_path": "training/nefta_faith/44.wav",
+        "text": "kanɖé gɔ́ nú ɖokpó"
+    },
+    {
+        "file_path": "training/nefta_faith/45.wav",
+        "text": "kanwe gɔ́ nú we"
+    },
+    {
+        "file_path": "training/nefta_faith/46.wav",
+        "text": "kanwe ko gɔ́ nú atɔn"
+    },
+    {
+        "file_path": "training/nefta_faith/47.wav",
+        "text": "kantɔn gɔ́ nú ɛnɛ"
+    },
+    {
+        "file_path": "training/nefta_faith/48.wav",
+        "text": "kɛnnɛ gɔ́ nú atɔ́ɔ́n"
+    },
+    {
+        "file_path": "training/nefta_faith/49.wav",
+        "text": "afɔɖé gɔ́ nú ayizɛ́n"
+    },
+    {
+        "file_path": "training/nefta_faith/5.wav",
+        "text": "kantɔn donu ɛnɛ"
+    },
+    {
+        "file_path": "training/nefta_faith/50.wav",
+        "text": "afɔwe gɔ́ nú tɛ́nwe"
+    },
+    {
+        "file_path": "training/nefta_faith/51.wav",
+        "text": "nǔwɔntɔn gɔ́ nú tántɔn"
+    },
+    {
+        "file_path": "training/nefta_faith/52.wav",
+        "text": "afɛnɛ gɔ́ nú tɛ́nnɛ"
+    },
+    {
+        "file_path": "training/nefta_faith/53.wav",
+        "text": "wǒ-ɖokpó  gɔ́ nú wǒ"
+    },
+    {
+        "file_path": "training/nefta_faith/54.wav",
+        "text": "wěwe  gɔ́ nú wǎtɔn"
+    },
+    {
+        "file_path": "training/nefta_faith/55.wav",
+        "text": "wɛnɛ  gɔ́ nú afɔtɔn"
+    },
+    {
+        "file_path": "training/nefta_faith/56.wav",
+        "text": "ko gɔ́ nú ko -nukún- ɖokpó"
+    },
+    {
+        "file_path": "training/nefta_faith/57.wav",
+        "text": "koatɔ́n gɔ́ nú gban"
+    },
+    {
+        "file_path": "training/nefta_faith/58.wav",
+        "text": "gbantɔ́n gɔ́ nú gban"
+    },
+    {
+        "file_path": "training/nefta_faith/59.wav",
+        "text": "afatɔ́n gɔ́ nú afayizɛ́n"
+    },
+    {
+        "file_path": "training/nefta_faith/6.wav",
+        "text": "kɛnnɛ donu atɔ́ɔ́n"
+    },
+    {
+        "file_path": "training/nefta_faith/60.wav",
+        "text": "afɔtɛ́nwe gɔ́ nú afɔtántɔn"
+    },
+    {
+        "file_path": "training/nefta_faith/61.wav",
+        "text": "afɔtɛ́nnɛ gɔ́ nú afɔwó"
+    },
+    {
+        "file_path": "training/nefta_faith/62.wav",
+        "text": "děgba ɖokpó  gɔ́ nú adɔ̌kpo ɖokpó"
+    },
+    {
+        "file_path": "training/nefta_faith/63.wav",
+        "text": "lǐvi kanwe ko   gɔ́ nú lǐva wǒ"
+    },
+    {
+        "file_path": "training/nefta_faith/64.wav",
+        "text": "vɔ̌ vlɔ ɖó vɔ̌"
+    },
+    {
+        "file_path": "training/nefta_faith/65.wav",
+        "text": "kanɖé vlɔ ɖó ɖokpó"
+    },
+    {
+        "file_path": "training/nefta_faith/66.wav",
+        "text": "kanwe vlɔ ɖó we"
+    },
+    {
+        "file_path": "training/nefta_faith/67.wav",
+        "text": "kanwe ko vlɔ ɖó atɔn"
+    },
+    {
+        "file_path": "training/nefta_faith/68.wav",
+        "text": "kantɔn vlɔ ɖó ɛnɛ"
+    },
+    {
+        "file_path": "training/nefta_faith/69.wav",
+        "text": "kɛnnɛ vlɔ ɖó atɔ́ɔ́n"
+    },
+    {
+        "file_path": "training/nefta_faith/7.wav",
+        "text": "afɔɖé donu ayizɛ́n"
+    },
+    {
+        "file_path": "training/nefta_faith/70.wav",
+        "text": "afɔɖé vlɔ ɖó ayizɛ́n"
+    },
+    {
+        "file_path": "training/nefta_faith/71.wav",
+        "text": "afɔwe vlɔ ɖó tɛ́nwe"
+    },
+    {
+        "file_path": "training/nefta_faith/72.wav",
+        "text": "nǔwɔntɔn vlɔ ɖó tántɔn"
+    },
+    {
+        "file_path": "training/nefta_faith/73.wav",
+        "text": "afɛnɛ vlɔ ɖó tɛ́nnɛ"
+    },
+    {
+        "file_path": "training/nefta_faith/74.wav",
+        "text": "wǒ-ɖokpó  vlɔ ɖó wǒ"
+    },
+    {
+        "file_path": "training/nefta_faith/75.wav",
+        "text": "wěwe  vlɔ ɖó wǎtɔn"
+    },
+    {
+        "file_path": "training/nefta_faith/76.wav",
+        "text": "wɛnɛ  vlɔ ɖó afɔtɔn"
+    },
+    {
+        "file_path": "training/nefta_faith/77.wav",
+        "text": "ko vlɔ ɖó ko -nukún- ɖokpó"
+    },
+    {
+        "file_path": "training/nefta_faith/78.wav",
+        "text": "koatɔ́n vlɔ ɖó gban"
+    },
+    {
+        "file_path": "training/nefta_faith/79.wav",
+        "text": "gbantɔ́n vlɔ ɖó gban"
+    },
+    {
+        "file_path": "training/nefta_faith/8.wav",
+        "text": "afɔwe donu tɛ́nwe"
+    },
+    {
+        "file_path": "training/nefta_faith/80.wav",
+        "text": "afatɔ́n vlɔ ɖó afayizɛ́n"
+    },
+    {
+        "file_path": "training/nefta_faith/81.wav",
+        "text": "afɔtɛ́nwe vlɔ ɖó afɔtántɔn"
+    },
+    {
+        "file_path": "training/nefta_faith/82.wav",
+        "text": "afɔtɛ́nnɛ vlɔ ɖó afɔwó"
+    },
+    {
+        "file_path": "training/nefta_faith/83.wav",
+        "text": "děgba ɖokpó  vlɔ ɖó adɔ̌kpo ɖokpó"
+    },
+    {
+        "file_path": "training/nefta_faith/84.wav",
+        "text": "lǐvi kanwe ko   vlɔ ɖó lǐva wǒ"
+    },
+    {
+        "file_path": "training/nefta_faith/9.wav",
+        "text": "nǔwɔntɔn donu tántɔn"
+    },
+    {
+        "file_path": "training/peace_tessy/1.wav",
+        "text": "vɔ̌ donu vɔ̌"
+    },
+    {
+        "file_path": "training/peace_tessy/10.wav",
+        "text": "afɛnɛ donu tɛ́nnɛ"
+    },
+    {
+        "file_path": "training/peace_tessy/11.wav",
+        "text": "wǒ-ɖokpó  donu wǒ"
+    },
+    {
+        "file_path": "training/peace_tessy/12.wav",
+        "text": "wěwe  donu wǎtɔn"
+    },
+    {
+        "file_path": "training/peace_tessy/13.wav",
+        "text": "wɛnɛ  donu afɔtɔn"
+    },
+    {
+        "file_path": "training/peace_tessy/14.wav",
+        "text": "ko donu ko -nukún- ɖokpó"
+    },
+    {
+        "file_path": "training/peace_tessy/15.wav",
+        "text": "koatɔ́n donu gban"
+    },
+    {
+        "file_path": "training/peace_tessy/16.wav",
+        "text": "gbantɔ́n donu gban"
+    },
+    {
+        "file_path": "training/peace_tessy/17.wav",
+        "text": "afatɔ́n donu afayizɛ́n"
+    },
+    {
+        "file_path": "training/peace_tessy/18.wav",
+        "text": "afɔtɛ́nwe donu afɔtántɔn"
+    },
+    {
+        "file_path": "training/peace_tessy/19.wav",
+        "text": "afɔtɛ́nnɛ donu afɔwó"
+    },
+    {
+        "file_path": "training/peace_tessy/2.wav",
+        "text": "kanɖé donu ɖokpó"
+    },
+    {
+        "file_path": "training/peace_tessy/20.wav",
+        "text": "děgba ɖokpó  donu adɔ̌kpo ɖokpó"
+    },
+    {
+        "file_path": "training/peace_tessy/21.wav",
+        "text": "lǐvi kanwe ko   donu lǐva wǒ"
+    },
+    {
+        "file_path": "training/peace_tessy/22.wav",
+        "text": "vɔ̌ ɖè vɔ̌ sín mɛ"
+    },
+    {
+        "file_path": "training/peace_tessy/23.wav",
+        "text": "kanɖé ɖè ɖokpó  sín mɛ"
+    },
+    {
+        "file_path": "training/peace_tessy/24.wav",
+        "text": "kanwe ɖè we  sín mɛ"
+    },
+    {
+        "file_path": "training/peace_tessy/25.wav",
+        "text": "kanwe ko ɖè atɔn  sín mɛ"
+    },
+    {
+        "file_path": "training/peace_tessy/26.wav",
+        "text": "kantɔn ɖè ɛnɛ  sín mɛ"
+    },
+    {
+        "file_path": "training/peace_tessy/27.wav",
+        "text": "kɛnnɛ ɖè atɔ́ɔ́n  sín mɛ"
+    },
+    {
+        "file_path": "training/peace_tessy/28.wav",
+        "text": "afɔɖé ɖè ayizɛ́n  sín mɛ"
+    },
+    {
+        "file_path": "training/peace_tessy/29.wav",
+        "text": "afɔwe ɖè tɛ́nwe  sín mɛ"
+    },
+    {
+        "file_path": "training/peace_tessy/3.wav",
+        "text": "kanwe donu we"
+    },
+    {
+        "file_path": "training/peace_tessy/30.wav",
+        "text": "nǔwɔntɔn ɖè tántɔn  sín mɛ"
+    },
+    {
+        "file_path": "training/peace_tessy/31.wav",
+        "text": "afɛnɛ ɖè tɛ́nnɛ  sín mɛ"
+    },
+    {
+        "file_path": "training/peace_tessy/32.wav",
+        "text": "wǒ-ɖokpó  ɖè wǒ  sín mɛ"
+    },
+    {
+        "file_path": "training/peace_tessy/33.wav",
+        "text": "wěwe  ɖè wǎtɔn  sín mɛ"
+    },
+    {
+        "file_path": "training/peace_tessy/34.wav",
+        "text": "wɛnɛ  ɖè afɔtɔn  sín mɛ"
+    },
+    {
+        "file_path": "training/peace_tessy/35.wav",
+        "text": "ko ɖè ko -nukún- ɖokpó sín mɛ"
+    },
+    {
+        "file_path": "training/peace_tessy/36.wav",
+        "text": "koatɔ́n ɖè gban sín mɛ"
+    },
+    {
+        "file_path": "training/peace_tessy/37.wav",
+        "text": "gbantɔ́n ɖè gban sín mɛ"
+    },
+    {
+        "file_path": "training/peace_tessy/38.wav",
+        "text": "afatɔ́n ɖè afayizɛ́n sín mɛ"
+    },
+    {
+        "file_path": "training/peace_tessy/39.wav",
+        "text": "afɔtɛ́nwe ɖè afɔtántɔn  sín mɛ"
+    },
+    {
+        "file_path": "training/peace_tessy/4.wav",
+        "text": "kanwe ko donu atɔn"
+    },
+    {
+        "file_path": "training/peace_tessy/40.wav",
+        "text": "afɔtɛ́nnɛ ɖè afɔwó sín mɛ"
+    },
+    {
+        "file_path": "training/peace_tessy/41.wav",
+        "text": "děgba ɖokpó  ɖè adɔ̌kpo ɖokpó  sín mɛ"
+    },
+    {
+        "file_path": "training/peace_tessy/42.wav",
+        "text": "lǐvi kanwe ko   ɖè lǐva wǒ    sín mɛ"
+    },
+    {
+        "file_path": "training/peace_tessy/43.wav",
+        "text": "vɔ̌ gɔ́ nú vɔ̌"
+    },
+    {
+        "file_path": "training/peace_tessy/44.wav",
+        "text": "kanɖé gɔ́ nú ɖokpó"
+    },
+    {
+        "file_path": "training/peace_tessy/45.wav",
+        "text": "kanwe gɔ́ nú we"
+    },
+    {
+        "file_path": "training/peace_tessy/46.wav",
+        "text": "kanwe ko gɔ́ nú atɔn"
+    },
+    {
+        "file_path": "training/peace_tessy/47.wav",
+        "text": "kantɔn gɔ́ nú ɛnɛ"
+    },
+    {
+        "file_path": "training/peace_tessy/48.wav",
+        "text": "kɛnnɛ gɔ́ nú atɔ́ɔ́n"
+    },
+    {
+        "file_path": "training/peace_tessy/49.wav",
+        "text": "afɔɖé gɔ́ nú ayizɛ́n"
+    },
+    {
+        "file_path": "training/peace_tessy/5.wav",
+        "text": "kantɔn donu ɛnɛ"
+    },
+    {
+        "file_path": "training/peace_tessy/50.wav",
+        "text": "afɔwe gɔ́ nú tɛ́nwe"
+    },
+    {
+        "file_path": "training/peace_tessy/51.wav",
+        "text": "nǔwɔntɔn gɔ́ nú tántɔn"
+    },
+    {
+        "file_path": "training/peace_tessy/52.wav",
+        "text": "afɛnɛ gɔ́ nú tɛ́nnɛ"
+    },
+    {
+        "file_path": "training/peace_tessy/53.wav",
+        "text": "wǒ-ɖokpó  gɔ́ nú wǒ"
+    },
+    {
+        "file_path": "training/peace_tessy/54.wav",
+        "text": "wěwe  gɔ́ nú wǎtɔn"
+    },
+    {
+        "file_path": "training/peace_tessy/55.wav",
+        "text": "wɛnɛ  gɔ́ nú afɔtɔn"
+    },
+    {
+        "file_path": "training/peace_tessy/56.wav",
+        "text": "ko gɔ́ nú ko -nukún- ɖokpó"
+    },
+    {
+        "file_path": "training/peace_tessy/57.wav",
+        "text": "koatɔ́n gɔ́ nú gban"
+    },
+    {
+        "file_path": "training/peace_tessy/58.wav",
+        "text": "gbantɔ́n gɔ́ nú gban"
+    },
+    {
+        "file_path": "training/peace_tessy/59.wav",
+        "text": "afatɔ́n gɔ́ nú afayizɛ́n"
+    },
+    {
+        "file_path": "training/peace_tessy/6.wav",
+        "text": "kɛnnɛ donu atɔ́ɔ́n"
+    },
+    {
+        "file_path": "training/peace_tessy/60.wav",
+        "text": "afɔtɛ́nwe gɔ́ nú afɔtántɔn"
+    },
+    {
+        "file_path": "training/peace_tessy/61.wav",
+        "text": "afɔtɛ́nnɛ gɔ́ nú afɔwó"
+    },
+    {
+        "file_path": "training/peace_tessy/62.wav",
+        "text": "děgba ɖokpó  gɔ́ nú adɔ̌kpo ɖokpó"
+    },
+    {
+        "file_path": "training/peace_tessy/63.wav",
+        "text": "lǐvi kanwe ko   gɔ́ nú lǐva wǒ"
+    },
+    {
+        "file_path": "training/peace_tessy/64.wav",
+        "text": "vɔ̌ vlɔ ɖó vɔ̌"
+    },
+    {
+        "file_path": "training/peace_tessy/65.wav",
+        "text": "kanɖé vlɔ ɖó ɖokpó"
+    },
+    {
+        "file_path": "training/peace_tessy/66.wav",
+        "text": "kanwe vlɔ ɖó we"
+    },
+    {
+        "file_path": "training/peace_tessy/67.wav",
+        "text": "kanwe ko vlɔ ɖó atɔn"
+    },
+    {
+        "file_path": "training/peace_tessy/69.wav",
+        "text": "kɛnnɛ vlɔ ɖó atɔ́ɔ́n"
+    },
+    {
+        "file_path": "training/peace_tessy/7.wav",
+        "text": "afɔɖé donu ayizɛ́n"
+    },
+    {
+        "file_path": "training/peace_tessy/70.wav",
+        "text": "afɔɖé vlɔ ɖó ayizɛ́n"
+    },
+    {
+        "file_path": "training/peace_tessy/71.wav",
+        "text": "afɔwe vlɔ ɖó tɛ́nwe"
+    },
+    {
+        "file_path": "training/peace_tessy/72.wav",
+        "text": "nǔwɔntɔn vlɔ ɖó tántɔn"
+    },
+    {
+        "file_path": "training/peace_tessy/73.wav",
+        "text": "afɛnɛ vlɔ ɖó tɛ́nnɛ"
+    },
+    {
+        "file_path": "training/peace_tessy/74.wav",
+        "text": "wǒ-ɖokpó  vlɔ ɖó wǒ"
+    },
+    {
+        "file_path": "training/peace_tessy/75.wav",
+        "text": "wěwe  vlɔ ɖó wǎtɔn"
+    },
+    {
+        "file_path": "training/peace_tessy/76.wav",
+        "text": "wɛnɛ  vlɔ ɖó afɔtɔn"
+    },
+    {
+        "file_path": "training/peace_tessy/77.wav",
+        "text": "ko vlɔ ɖó ko -nukún- ɖokpó"
+    },
+    {
+        "file_path": "training/peace_tessy/78.wav",
+        "text": "koatɔ́n vlɔ ɖó gban"
+    },
+    {
+        "file_path": "training/peace_tessy/8.wav",
+        "text": "afɔwe donu tɛ́nwe"
+    },
+    {
+        "file_path": "training/peace_tessy/81.wav",
+        "text": "afɔtɛ́nwe vlɔ ɖó afɔtántɔn"
+    },
+    {
+        "file_path": "training/peace_tessy/84.wav",
+        "text": "lǐvi kanwe ko   vlɔ ɖó lǐva wǒ"
+    },
+    {
+        "file_path": "training/peace_tessy/9.wav",
+        "text": "nǔwɔntɔn donu tántɔn"
+    },
+    {
+        "file_path": "training/ttn_orlane/1.wav",
+        "text": "vɔ̌ donu vɔ̌"
+    },
+    {
+        "file_path": "training/ttn_orlane/2.wav",
+        "text": "kanɖé donu ɖokpó"
+    },
+    {
+        "file_path": "training/tt_gael/1.wav",
+        "text": "vɔ̌ donu vɔ̌"
+    },
+    {
+        "file_path": "training/tt_gael/10.wav",
+        "text": "afɛnɛ donu tɛ́nnɛ"
+    },
+    {
+        "file_path": "training/tt_gael/11.wav",
+        "text": "wǒ-ɖokpó  donu wǒ"
+    },
+    {
+        "file_path": "training/tt_gael/12.wav",
+        "text": "wěwe  donu wǎtɔn"
+    },
+    {
+        "file_path": "training/tt_gael/13.wav",
+        "text": "wɛnɛ  donu afɔtɔn"
+    },
+    {
+        "file_path": "training/tt_gael/14.wav",
+        "text": "ko donu ko -nukún- ɖokpó"
+    },
+    {
+        "file_path": "training/tt_gael/15.wav",
+        "text": "koatɔ́n donu gban"
+    },
+    {
+        "file_path": "training/tt_gael/16.wav",
+        "text": "gbantɔ́n donu gban"
+    },
+    {
+        "file_path": "training/tt_gael/17.wav",
+        "text": "afatɔ́n donu afayizɛ́n"
+    },
+    {
+        "file_path": "training/tt_gael/18.wav",
+        "text": "afɔtɛ́nwe donu afɔtántɔn"
+    },
+    {
+        "file_path": "training/tt_gael/19.wav",
+        "text": "afɔtɛ́nnɛ donu afɔwó"
+    },
+    {
+        "file_path": "training/tt_gael/2.wav",
+        "text": "kanɖé donu ɖokpó"
+    },
+    {
+        "file_path": "training/tt_gael/20.wav",
+        "text": "děgba ɖokpó  donu adɔ̌kpo ɖokpó"
+    },
+    {
+        "file_path": "training/tt_gael/20a.wav",
+        "text": "děgba ɖokpó  donu adɔ̌kpo ɖokpó"
+    },
+    {
+        "file_path": "training/tt_gael/21.wav",
+        "text": "lǐvi kanwe ko   donu lǐva wǒ"
+    },
+    {
+        "file_path": "training/tt_gael/22.wav",
+        "text": "vɔ̌ ɖè vɔ̌ sín mɛ"
+    },
+    {
+        "file_path": "training/tt_gael/23.wav",
+        "text": "kanɖé ɖè ɖokpó  sín mɛ"
+    },
+    {
+        "file_path": "training/tt_gael/24.wav",
+        "text": "kanwe ɖè we  sín mɛ"
+    },
+    {
+        "file_path": "training/tt_gael/25.wav",
+        "text": "kanwe ko ɖè atɔn  sín mɛ"
+    },
+    {
+        "file_path": "training/tt_gael/26.wav",
+        "text": "kantɔn ɖè ɛnɛ  sín mɛ"
+    },
+    {
+        "file_path": "training/tt_gael/27.wav",
+        "text": "kɛnnɛ ɖè atɔ́ɔ́n  sín mɛ"
+    },
+    {
+        "file_path": "training/tt_gael/28.wav",
+        "text": "afɔɖé ɖè ayizɛ́n  sín mɛ"
+    },
+    {
+        "file_path": "training/tt_gael/29.wav",
+        "text": "afɔwe ɖè tɛ́nwe  sín mɛ"
+    },
+    {
+        "file_path": "training/tt_gael/30.wav",
+        "text": "nǔwɔntɔn ɖè tántɔn  sín mɛ"
+    },
+    {
+        "file_path": "training/tt_gael/31.wav",
+        "text": "afɛnɛ ɖè tɛ́nnɛ  sín mɛ"
+    },
+    {
+        "file_path": "training/tt_gael/32.wav",
+        "text": "wǒ-ɖokpó  ɖè wǒ  sín mɛ"
+    },
+    {
+        "file_path": "training/tt_gael/33.wav",
+        "text": "wěwe  ɖè wǎtɔn  sín mɛ"
+    },
+    {
+        "file_path": "training/tt_gael/34.wav",
+        "text": "wɛnɛ  ɖè afɔtɔn  sín mɛ"
+    },
+    {
+        "file_path": "training/tt_gael/35.wav",
+        "text": "ko ɖè ko -nukún- ɖokpó sín mɛ"
+    },
+    {
+        "file_path": "training/tt_gael/36.wav",
+        "text": "koatɔ́n ɖè gban sín mɛ"
+    },
+    {
+        "file_path": "training/tt_gael/37.wav",
+        "text": "gbantɔ́n ɖè gban sín mɛ"
+    },
+    {
+        "file_path": "training/tt_gael/38.wav",
+        "text": "afatɔ́n ɖè afayizɛ́n sín mɛ"
+    },
+    {
+        "file_path": "training/tt_gael/39.wav",
+        "text": "afɔtɛ́nwe ɖè afɔtántɔn  sín mɛ"
+    },
+    {
+        "file_path": "training/tt_gael/4.wav",
+        "text": "kanwe ko donu atɔn"
+    },
+    {
+        "file_path": "training/tt_gael/40.wav",
+        "text": "afɔtɛ́nnɛ ɖè afɔwó sín mɛ"
+    },
+    {
+        "file_path": "training/tt_gael/41.wav",
+        "text": "děgba ɖokpó  ɖè adɔ̌kpo ɖokpó  sín mɛ"
+    },
+    {
+        "file_path": "training/tt_gael/42.wav",
+        "text": "lǐvi kanwe ko   ɖè lǐva wǒ    sín mɛ"
+    },
+    {
+        "file_path": "training/tt_gael/43.wav",
+        "text": "vɔ̌ gɔ́ nú vɔ̌"
+    },
+    {
+        "file_path": "training/tt_gael/44.wav",
+        "text": "kanɖé gɔ́ nú ɖokpó"
+    },
+    {
+        "file_path": "training/tt_gael/45.wav",
+        "text": "kanwe gɔ́ nú we"
+    },
+    {
+        "file_path": "training/tt_gael/46.wav",
+        "text": "kanwe ko gɔ́ nú atɔn"
+    },
+    {
+        "file_path": "training/tt_gael/47.wav",
+        "text": "kantɔn gɔ́ nú ɛnɛ"
+    },
+    {
+        "file_path": "training/tt_gael/48.wav",
+        "text": "kɛnnɛ gɔ́ nú atɔ́ɔ́n"
+    },
+    {
+        "file_path": "training/tt_gael/49.wav",
+        "text": "afɔɖé gɔ́ nú ayizɛ́n"
+    },
+    {
+        "file_path": "training/tt_gael/5.wav",
+        "text": "kantɔn donu ɛnɛ"
+    },
+    {
+        "file_path": "training/tt_gael/50.wav",
+        "text": "afɔwe gɔ́ nú tɛ́nwe"
+    },
+    {
+        "file_path": "training/tt_gael/51.wav",
+        "text": "nǔwɔntɔn gɔ́ nú tántɔn"
+    },
+    {
+        "file_path": "training/tt_gael/52.wav",
+        "text": "afɛnɛ gɔ́ nú tɛ́nnɛ"
+    },
+    {
+        "file_path": "training/tt_gael/53.wav",
+        "text": "wǒ-ɖokpó  gɔ́ nú wǒ"
+    },
+    {
+        "file_path": "training/tt_gael/54.wav",
+        "text": "wěwe  gɔ́ nú wǎtɔn"
+    },
+    {
+        "file_path": "training/tt_gael/55.wav",
+        "text": "wɛnɛ  gɔ́ nú afɔtɔn"
+    },
+    {
+        "file_path": "training/tt_gael/56.wav",
+        "text": "ko gɔ́ nú ko -nukún- ɖokpó"
+    },
+    {
+        "file_path": "training/tt_gael/57.wav",
+        "text": "koatɔ́n gɔ́ nú gban"
+    },
+    {
+        "file_path": "training/tt_gael/58.wav",
+        "text": "gbantɔ́n gɔ́ nú gban"
+    },
+    {
+        "file_path": "training/tt_gael/59.wav",
+        "text": "afatɔ́n gɔ́ nú afayizɛ́n"
+    },
+    {
+        "file_path": "training/tt_gael/6.wav",
+        "text": "kɛnnɛ donu atɔ́ɔ́n"
+    },
+    {
+        "file_path": "training/tt_gael/60.wav",
+        "text": "afɔtɛ́nwe gɔ́ nú afɔtántɔn"
+    },
+    {
+        "file_path": "training/tt_gael/61.wav",
+        "text": "afɔtɛ́nnɛ gɔ́ nú afɔwó"
+    },
+    {
+        "file_path": "training/tt_gael/62.wav",
+        "text": "děgba ɖokpó  gɔ́ nú adɔ̌kpo ɖokpó"
+    },
+    {
+        "file_path": "training/tt_gael/63.wav",
+        "text": "lǐvi kanwe ko   gɔ́ nú lǐva wǒ"
+    },
+    {
+        "file_path": "training/tt_gael/64.wav",
+        "text": "vɔ̌ vlɔ ɖó vɔ̌"
+    },
+    {
+        "file_path": "training/tt_gael/65.wav",
+        "text": "kanɖé vlɔ ɖó ɖokpó"
+    },
+    {
+        "file_path": "training/tt_gael/66.wav",
+        "text": "kanwe vlɔ ɖó we"
+    },
+    {
+        "file_path": "training/tt_gael/67.wav",
+        "text": "kanwe ko vlɔ ɖó atɔn"
+    },
+    {
+        "file_path": "training/tt_gael/68.wav",
+        "text": "kantɔn vlɔ ɖó ɛnɛ"
+    },
+    {
+        "file_path": "training/tt_gael/69.wav",
+        "text": "kɛnnɛ vlɔ ɖó atɔ́ɔ́n"
+    },
+    {
+        "file_path": "training/tt_gael/7.wav",
+        "text": "afɔɖé donu ayizɛ́n"
+    },
+    {
+        "file_path": "training/tt_gael/71.wav",
+        "text": "afɔwe vlɔ ɖó tɛ́nwe"
+    },
+    {
+        "file_path": "training/tt_gael/72.wav",
+        "text": "nǔwɔntɔn vlɔ ɖó tántɔn"
+    },
+    {
+        "file_path": "training/tt_gael/73.wav",
+        "text": "afɛnɛ vlɔ ɖó tɛ́nnɛ"
+    },
+    {
+        "file_path": "training/tt_gael/74.wav",
+        "text": "wǒ-ɖokpó  vlɔ ɖó wǒ"
+    },
+    {
+        "file_path": "training/tt_gael/75.wav",
+        "text": "wěwe  vlɔ ɖó wǎtɔn"
+    },
+    {
+        "file_path": "training/tt_gael/76.wav",
+        "text": "wɛnɛ  vlɔ ɖó afɔtɔn"
+    },
+    {
+        "file_path": "training/tt_gael/77.wav",
+        "text": "ko vlɔ ɖó ko -nukún- ɖokpó"
+    },
+    {
+        "file_path": "training/tt_gael/78.wav",
+        "text": "koatɔ́n vlɔ ɖó gban"
+    },
+    {
+        "file_path": "training/tt_gael/79.wav",
+        "text": "gbantɔ́n vlɔ ɖó gban"
+    },
+    {
+        "file_path": "training/tt_gael/8.wav",
+        "text": "afɔwe donu tɛ́nwe"
+    },
+    {
+        "file_path": "training/tt_gael/80.wav",
+        "text": "afatɔ́n vlɔ ɖó afayizɛ́n"
+    },
+    {
+        "file_path": "training/tt_gael/81.wav",
+        "text": "afɔtɛ́nwe vlɔ ɖó afɔtántɔn"
+    },
+    {
+        "file_path": "training/tt_gael/82.wav",
+        "text": "afɔtɛ́nnɛ vlɔ ɖó afɔwó"
+    },
+    {
+        "file_path": "training/tt_gael/83.wav",
+        "text": "děgba ɖokpó  vlɔ ɖó adɔ̌kpo ɖokpó"
+    },
+    {
+        "file_path": "training/tt_gael/84.wav",
+        "text": "lǐvi kanwe ko   vlɔ ɖó lǐva wǒ"
+    },
+    {
+        "file_path": "training/tt_gael/9.wav",
+        "text": "nǔwɔntɔn donu tántɔn"
+    },
+    {
+        "file_path": "training/tt_lizo/1.wav",
+        "text": "vɔ̌ donu vɔ̌"
+    },
+    {
+        "file_path": "training/tt_lizo/10.wav",
+        "text": "afɛnɛ donu tɛ́nnɛ"
+    },
+    {
+        "file_path": "training/tt_lizo/11.wav",
+        "text": "wǒ-ɖokpó  donu wǒ"
+    },
+    {
+        "file_path": "training/tt_lizo/12.wav",
+        "text": "wěwe  donu wǎtɔn"
+    },
+    {
+        "file_path": "training/tt_lizo/13.wav",
+        "text": "wɛnɛ  donu afɔtɔn"
+    },
+    {
+        "file_path": "training/tt_lizo/14.wav",
+        "text": "ko donu ko -nukún- ɖokpó"
+    },
+    {
+        "file_path": "training/tt_lizo/15.wav",
+        "text": "koatɔ́n donu gban"
+    },
+    {
+        "file_path": "training/tt_lizo/16.wav",
+        "text": "gbantɔ́n donu gban"
+    },
+    {
+        "file_path": "training/tt_lizo/17.wav",
+        "text": "afatɔ́n donu afayizɛ́n"
+    },
+    {
+        "file_path": "training/tt_lizo/18.wav",
+        "text": "afɔtɛ́nwe donu afɔtántɔn"
+    },
+    {
+        "file_path": "training/tt_lizo/19.wav",
+        "text": "afɔtɛ́nnɛ donu afɔwó"
+    },
+    {
+        "file_path": "training/tt_lizo/2.wav",
+        "text": "kanɖé donu ɖokpó"
+    },
+    {
+        "file_path": "training/tt_lizo/20.wav",
+        "text": "děgba ɖokpó  donu adɔ̌kpo ɖokpó"
+    },
+    {
+        "file_path": "training/tt_lizo/21.wav",
+        "text": "lǐvi kanwe ko   donu lǐva wǒ"
+    },
+    {
+        "file_path": "training/tt_lizo/25.wav",
+        "text": "kanwe ko ɖè atɔn  sín mɛ"
+    },
+    {
+        "file_path": "training/tt_lizo/34.wav",
+        "text": "wɛnɛ  ɖè afɔtɔn  sín mɛ"
+    },
+    {
+        "file_path": "training/tt_lizo/36.wav",
+        "text": "koatɔ́n ɖè gban sín mɛ"
+    },
+    {
+        "file_path": "training/tt_lizo/37.wav",
+        "text": "gbantɔ́n ɖè gban sín mɛ"
+    },
+    {
+        "file_path": "training/tt_lizo/38.wav",
+        "text": "afatɔ́n ɖè afayizɛ́n sín mɛ"
+    },
+    {
+        "file_path": "training/tt_lizo/39.wav",
+        "text": "afɔtɛ́nwe ɖè afɔtántɔn  sín mɛ"
+    },
+    {
+        "file_path": "training/tt_lizo/40.wav",
+        "text": "afɔtɛ́nnɛ ɖè afɔwó sín mɛ"
+    },
+    {
+        "file_path": "training/tt_lizo/41.wav",
+        "text": "děgba ɖokpó  ɖè adɔ̌kpo ɖokpó  sín mɛ"
+    },
+    {
+        "file_path": "training/tt_lizo/42.wav",
+        "text": "lǐvi kanwe ko   ɖè lǐva wǒ    sín mɛ"
+    },
+    {
+        "file_path": "training/tt_lizo/43.wav",
+        "text": "vɔ̌ gɔ́ nú vɔ̌"
+    },
+    {
+        "file_path": "training/tt_lizo/44.wav",
+        "text": "kanɖé gɔ́ nú ɖokpó"
+    },
+    {
+        "file_path": "training/tt_lizo/45.wav",
+        "text": "kanwe gɔ́ nú we"
+    },
+    {
+        "file_path": "training/tt_lizo/46.wav",
+        "text": "kanwe ko gɔ́ nú atɔn"
+    },
+    {
+        "file_path": "training/tt_lizo/47.wav",
+        "text": "kantɔn gɔ́ nú ɛnɛ"
+    },
+    {
+        "file_path": "training/tt_lizo/48.wav",
+        "text": "kɛnnɛ gɔ́ nú atɔ́ɔ́n"
+    },
+    {
+        "file_path": "training/tt_lizo/49.wav",
+        "text": "afɔɖé gɔ́ nú ayizɛ́n"
+    },
+    {
+        "file_path": "training/tt_lizo/5.wav",
+        "text": "kantɔn donu ɛnɛ"
+    },
+    {
+        "file_path": "training/tt_lizo/50.wav",
+        "text": "afɔwe gɔ́ nú tɛ́nwe"
+    },
+    {
+        "file_path": "training/tt_lizo/51.wav",
+        "text": "nǔwɔntɔn gɔ́ nú tántɔn"
+    },
+    {
+        "file_path": "training/tt_lizo/6.wav",
+        "text": "kɛnnɛ donu atɔ́ɔ́n"
+    },
+    {
+        "file_path": "training/tt_lizo/7.wav",
+        "text": "afɔɖé donu ayizɛ́n"
+    },
+    {
+        "file_path": "training/tt_lizo/8.wav",
+        "text": "afɔwe donu tɛ́nwe"
+    },
+    {
+        "file_path": "training/tt_lizo/9.wav",
+        "text": "nǔwɔntɔn donu tántɔn"
+    },
+    {
+        "file_path": "training/tt_orlane/1.wav",
+        "text": "vɔ̌ donu vɔ̌"
+    },
+    {
+        "file_path": "training/tt_orlane/10.wav",
+        "text": "afɛnɛ donu tɛ́nnɛ"
+    },
+    {
+        "file_path": "training/tt_orlane/11.wav",
+        "text": "wǒ-ɖokpó  donu wǒ"
+    },
+    {
+        "file_path": "training/tt_orlane/13.wav",
+        "text": "wɛnɛ  donu afɔtɔn"
+    },
+    {
+        "file_path": "training/tt_orlane/14.wav",
+        "text": "ko donu ko -nukún- ɖokpó"
+    },
+    {
+        "file_path": "training/tt_orlane/15.wav",
+        "text": "koatɔ́n donu gban"
+    },
+    {
+        "file_path": "training/tt_orlane/17.wav",
+        "text": "afatɔ́n donu afayizɛ́n"
+    },
+    {
+        "file_path": "training/tt_orlane/18.wav",
+        "text": "afɔtɛ́nwe donu afɔtántɔn"
+    },
+    {
+        "file_path": "training/tt_orlane/19.wav",
+        "text": "afɔtɛ́nnɛ donu afɔwó"
+    },
+    {
+        "file_path": "training/tt_orlane/2.wav",
+        "text": "kanɖé donu ɖokpó"
+    },
+    {
+        "file_path": "training/tt_orlane/20.wav",
+        "text": "děgba ɖokpó  donu adɔ̌kpo ɖokpó"
+    },
+    {
+        "file_path": "training/tt_orlane/21.wav",
+        "text": "lǐvi kanwe ko   donu lǐva wǒ"
+    },
+    {
+        "file_path": "training/tt_orlane/22.wav",
+        "text": "vɔ̌ ɖè vɔ̌ sín mɛ"
+    },
+    {
+        "file_path": "training/tt_orlane/23.wav",
+        "text": "kanɖé ɖè ɖokpó  sín mɛ"
+    },
+    {
+        "file_path": "training/tt_orlane/24.wav",
+        "text": "kanwe ɖè we  sín mɛ"
+    },
+    {
+        "file_path": "training/tt_orlane/25.wav",
+        "text": "kanwe ko ɖè atɔn  sín mɛ"
+    },
+    {
+        "file_path": "training/tt_orlane/26.wav",
+        "text": "kantɔn ɖè ɛnɛ  sín mɛ"
+    },
+    {
+        "file_path": "training/tt_orlane/27.wav",
+        "text": "kɛnnɛ ɖè atɔ́ɔ́n  sín mɛ"
+    },
+    {
+        "file_path": "training/tt_orlane/28.wav",
+        "text": "afɔɖé ɖè ayizɛ́n  sín mɛ"
+    },
+    {
+        "file_path": "training/tt_orlane/29.wav",
+        "text": "afɔwe ɖè tɛ́nwe  sín mɛ"
+    },
+    {
+        "file_path": "training/tt_orlane/30.wav",
+        "text": "nǔwɔntɔn ɖè tántɔn  sín mɛ"
+    },
+    {
+        "file_path": "training/tt_orlane/31.wav",
+        "text": "afɛnɛ ɖè tɛ́nnɛ  sín mɛ"
+    },
+    {
+        "file_path": "training/tt_orlane/32.wav",
+        "text": "wǒ-ɖokpó  ɖè wǒ  sín mɛ"
+    },
+    {
+        "file_path": "training/tt_orlane/33.wav",
+        "text": "wěwe  ɖè wǎtɔn  sín mɛ"
+    },
+    {
+        "file_path": "training/tt_orlane/34.wav",
+        "text": "wɛnɛ  ɖè afɔtɔn  sín mɛ"
+    },
+    {
+        "file_path": "training/tt_orlane/35.wav",
+        "text": "ko ɖè ko -nukún- ɖokpó sín mɛ"
+    },
+    {
+        "file_path": "training/tt_orlane/36.wav",
+        "text": "koatɔ́n ɖè gban sín mɛ"
+    },
+    {
+        "file_path": "training/tt_orlane/37.wav",
+        "text": "gbantɔ́n ɖè gban sín mɛ"
+    },
+    {
+        "file_path": "training/tt_orlane/38.wav",
+        "text": "afatɔ́n ɖè afayizɛ́n sín mɛ"
+    },
+    {
+        "file_path": "training/tt_orlane/39.wav",
+        "text": "afɔtɛ́nwe ɖè afɔtántɔn  sín mɛ"
+    },
+    {
+        "file_path": "training/tt_orlane/40.wav",
+        "text": "afɔtɛ́nnɛ ɖè afɔwó sín mɛ"
+    },
+    {
+        "file_path": "training/tt_orlane/41.wav",
+        "text": "děgba ɖokpó  ɖè adɔ̌kpo ɖokpó  sín mɛ"
+    },
+    {
+        "file_path": "training/tt_orlane/42.wav",
+        "text": "lǐvi kanwe ko   ɖè lǐva wǒ    sín mɛ"
+    },
+    {
+        "file_path": "training/tt_orlane/43.wav",
+        "text": "vɔ̌ gɔ́ nú vɔ̌"
+    },
+    {
+        "file_path": "training/tt_orlane/44.wav",
+        "text": "kanɖé gɔ́ nú ɖokpó"
+    },
+    {
+        "file_path": "training/tt_orlane/45.wav",
+        "text": "kanwe gɔ́ nú we"
+    },
+    {
+        "file_path": "training/tt_orlane/46.wav",
+        "text": "kanwe ko gɔ́ nú atɔn"
+    },
+    {
+        "file_path": "training/tt_orlane/47.wav",
+        "text": "kantɔn gɔ́ nú ɛnɛ"
+    },
+    {
+        "file_path": "training/tt_orlane/48.wav",
+        "text": "kɛnnɛ gɔ́ nú atɔ́ɔ́n"
+    },
+    {
+        "file_path": "training/tt_orlane/49.wav",
+        "text": "afɔɖé gɔ́ nú ayizɛ́n"
+    },
+    {
+        "file_path": "training/tt_orlane/5.wav",
+        "text": "kantɔn donu ɛnɛ"
+    },
+    {
+        "file_path": "training/tt_orlane/50.wav",
+        "text": "afɔwe gɔ́ nú tɛ́nwe"
+    },
+    {
+        "file_path": "training/tt_orlane/51.wav",
+        "text": "nǔwɔntɔn gɔ́ nú tántɔn"
+    },
+    {
+        "file_path": "training/tt_orlane/52.wav",
+        "text": "afɛnɛ gɔ́ nú tɛ́nnɛ"
+    },
+    {
+        "file_path": "training/tt_orlane/53.wav",
+        "text": "wǒ-ɖokpó  gɔ́ nú wǒ"
+    },
+    {
+        "file_path": "training/tt_orlane/54.wav",
+        "text": "wěwe  gɔ́ nú wǎtɔn"
+    },
+    {
+        "file_path": "training/tt_orlane/55.wav",
+        "text": "wɛnɛ  gɔ́ nú afɔtɔn"
+    },
+    {
+        "file_path": "training/tt_orlane/56.wav",
+        "text": "ko gɔ́ nú ko -nukún- ɖokpó"
+    },
+    {
+        "file_path": "training/tt_orlane/57.wav",
+        "text": "koatɔ́n gɔ́ nú gban"
+    },
+    {
+        "file_path": "training/tt_orlane/58.wav",
+        "text": "gbantɔ́n gɔ́ nú gban"
+    },
+    {
+        "file_path": "training/tt_orlane/59.wav",
+        "text": "afatɔ́n gɔ́ nú afayizɛ́n"
+    },
+    {
+        "file_path": "training/tt_orlane/6.wav",
+        "text": "kɛnnɛ donu atɔ́ɔ́n"
+    },
+    {
+        "file_path": "training/tt_orlane/60.wav",
+        "text": "afɔtɛ́nwe gɔ́ nú afɔtántɔn"
+    },
+    {
+        "file_path": "training/tt_orlane/61.wav",
+        "text": "afɔtɛ́nnɛ gɔ́ nú afɔwó"
+    },
+    {
+        "file_path": "training/tt_orlane/62.wav",
+        "text": "děgba ɖokpó  gɔ́ nú adɔ̌kpo ɖokpó"
+    },
+    {
+        "file_path": "training/tt_orlane/63.wav",
+        "text": "lǐvi kanwe ko   gɔ́ nú lǐva wǒ"
+    },
+    {
+        "file_path": "training/tt_orlane/64.wav",
+        "text": "vɔ̌ vlɔ ɖó vɔ̌"
+    },
+    {
+        "file_path": "training/tt_orlane/65.wav",
+        "text": "kanɖé vlɔ ɖó ɖokpó"
+    },
+    {
+        "file_path": "training/tt_orlane/66.wav",
+        "text": "kanwe vlɔ ɖó we"
+    },
+    {
+        "file_path": "training/tt_orlane/67.wav",
+        "text": "kanwe ko vlɔ ɖó atɔn"
+    },
+    {
+        "file_path": "training/tt_orlane/68.wav",
+        "text": "kantɔn vlɔ ɖó ɛnɛ"
+    },
+    {
+        "file_path": "training/tt_orlane/69.wav",
+        "text": "kɛnnɛ vlɔ ɖó atɔ́ɔ́n"
+    },
+    {
+        "file_path": "training/tt_orlane/7.wav",
+        "text": "afɔɖé donu ayizɛ́n"
+    },
+    {
+        "file_path": "training/tt_orlane/70.wav",
+        "text": "afɔɖé vlɔ ɖó ayizɛ́n"
+    },
+    {
+        "file_path": "training/tt_orlane/71.wav",
+        "text": "afɔwe vlɔ ɖó tɛ́nwe"
+    },
+    {
+        "file_path": "training/tt_orlane/72.wav",
+        "text": "nǔwɔntɔn vlɔ ɖó tántɔn"
+    },
+    {
+        "file_path": "training/tt_orlane/73.wav",
+        "text": "afɛnɛ vlɔ ɖó tɛ́nnɛ"
+    },
+    {
+        "file_path": "training/tt_orlane/74.wav",
+        "text": "wǒ-ɖokpó  vlɔ ɖó wǒ"
+    },
+    {
+        "file_path": "training/tt_orlane/75.wav",
+        "text": "wěwe  vlɔ ɖó wǎtɔn"
+    },
+    {
+        "file_path": "training/tt_orlane/76.wav",
+        "text": "wɛnɛ  vlɔ ɖó afɔtɔn"
+    },
+    {
+        "file_path": "training/tt_orlane/77.wav",
+        "text": "ko vlɔ ɖó ko -nukún- ɖokpó"
+    },
+    {
+        "file_path": "training/tt_orlane/78.wav",
+        "text": "koatɔ́n vlɔ ɖó gban"
+    },
+    {
+        "file_path": "training/tt_orlane/79.wav",
+        "text": "gbantɔ́n vlɔ ɖó gban"
+    },
+    {
+        "file_path": "training/tt_orlane/8.wav",
+        "text": "afɔwe donu tɛ́nwe"
+    },
+    {
+        "file_path": "training/tt_orlane/80.wav",
+        "text": "afatɔ́n vlɔ ɖó afayizɛ́n"
+    },
+    {
+        "file_path": "training/tt_orlane/81.wav",
+        "text": "afɔtɛ́nwe vlɔ ɖó afɔtántɔn"
+    },
+    {
+        "file_path": "training/tt_orlane/82.wav",
+        "text": "afɔtɛ́nnɛ vlɔ ɖó afɔwó"
+    },
+    {
+        "file_path": "training/tt_orlane/83.wav",
+        "text": "děgba ɖokpó  vlɔ ɖó adɔ̌kpo ɖokpó"
+    },
+    {
+        "file_path": "training/tt_orlane/84.wav",
+        "text": "lǐvi kanwe ko   vlɔ ɖó lǐva wǒ"
+    }
+]
