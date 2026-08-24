@@ -13,7 +13,6 @@ Entrées : **phrase**, **fichier texte**, ou **sous-titres `.srt`** (pour doubla
 ## Installation
 
 ```bash
-cd fr-fon-translator
 python3 -m venv .venv && source .venv/bin/activate      # optionnel
 pip install -r requirements.txt
 cp .env.example .env          # puis renseigner GEMINI_API_KEY
@@ -114,20 +113,61 @@ python translate.py --srt "mon_film.srt" --batch-size 40    # taille de la fenê
 
 ## Contenu
 
+Arborescence du **dossier racine** du projet :
+
 ```
 fr-fon-translator/
-├── translate.py            # CLI
-├── requirements.txt
-├── .env.example
+├── translate.py                 # CLI : phrase | --file | --srt | --dry-run
+├── requirements.txt             # dépendance unique : google-genai
+├── .env.example                 # gabarit de config (GEMINI_API_KEY, HF_TOKEN)
+├── README.md
+├── .gitignore
+├── dict_duplicates_report.txt   # sortie de utils/dict_duplicates.py
+│
+├── fr_fon/                      # le paquet importable — cœur du traducteur
+│   ├── numbers.py               # entier ↔ mots (fon & français), base 20
+│   ├── dates.py                 # 12 mois fon + gabarit de date
+│   ├── rules.py                 # FR→entier + détection/masquage nombres & dates
+│   ├── srt.py                   # sous-titres .srt (parse + traduction contextuelle)
+│   └── translator.py            # ancres dictionnaire + Gemini + masquage/réinjection
+│
+├── utils/                       # scripts hors paquet : dataset, dictionnaire, TTS
+│   ├── NumbersReading.py        # entier → mots fon (référence vigésimale)
+│   ├── fr_rules.py              # règles nombres/dates pour la chaîne dataset
+│   ├── fon_dates.py             # composants de dates fon ↔ français
+│   ├── fr_to_fon.py             # FR→Fon des phrases porteuses (placeholders intacts)
+│   ├── carriers.py              # génère les phrases porteuses FR via Gemini
+│   ├── gen_fon_dataset.py       # triplets (entier, fon, français) par règles
+│   ├── assemble.py              # assemble le dataset de traduction
+│   ├── assemble_splits.py       # fusion + dédup + splits train/dev/test stratifiés
+│   ├── test_date_assembly.py    # test d'assemblage d'une date de bout en bout
+│   ├── enrich_dict.py           # enrichit le dictionnaire (lexique num., mois)
+│   ├── audit_dict.py            # audite les entrées-nombres (lecture seule)
+│   ├── dict_duplicates.py       # rapport des doublons de graphie tonale
+│   ├── relecture_to_srt.py      # relecture corrigée à la main → .srt fon
+│   ├── srt_to_audio.py          # .srt fon → piste audio alignée + doublage
+│   └── tts_probe.py             # diagnostic du TTS facebook/mms-tts-fon
+│
 ├── data/
-│   └── dictionnaire_fon_french.json
-└── fr_fon/
-    ├── numbers.py          # entier ↔ mots (fon & français)
-    ├── dates.py            # 12 mois fon + gabarit de date
-    ├── rules.py            # FR→entier + détection/masquage nombres & dates
-    ├── srt.py              # sous-titres .srt (parse + traduction contextuelle)
-    └── translator.py       # ancres dictionnaire + Gemini + masquage/réinjection
+│   ├── dictionnaire_fon_french.json   # ≈ 15 800 entrées fon↔français (7,8 Mo)
+│   ├── synth/                         # jeux synthétiques nombres & dates (.jsonl)
+│   │                                  #   carriers / dataset / train-dev-test
+│   ├── similitude/                    # corpus parallèle fon · dendi · bariba
+│   │   ├── text_fon/ text_bariba/     #   scripts à lire (171 fichiers texte)
+│   │   ├── audio_fon/ audio_dendi/ audio_bariba/   #   enregistrements ⚠ hors git
+│   │   └── resample.py
+│   └── asr_scripts/                   # audio pour l'ASR ⚠ hors git
+│
+└── demo doublage/               # démo doublage bout en bout ⚠ hors git
+    ├── *.srt, *.txt             #   sous-titres FR, fon, fichier de relecture
+    └── output/                  #   .wav synthétisés + .mp4 doublés (v1 → v3)
 ```
+
+⚠ **Hors dépôt git** (voir `.gitignore`) : les médias — ≈ 330 Mo de `.wav`/`.ogg`
+sous `data/` et ≈ 91 Mo sous `demo doublage/` — ainsi que `.env` (clés API), les
+caches Python et les `.DS_Store`. Ces fichiers restent sur le disque, ils ne sont
+simplement pas versionnés ; le dépôt ne contient que le code, le dictionnaire et
+les corpus texte.
 
 ## Notes
 
